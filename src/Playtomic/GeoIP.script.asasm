@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "Playtomic:GeoIP/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("GeoIP", [PackageNamespace("Playtomic")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "Playtomic:GeoIP"
+    popscope
+    initproperty        QName(PackageNamespace("Playtomic"), "GeoIP")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("Playtomic"), "GeoIP")
+  #include "GeoIP.class.asasm"
+ end ; trait
+end ; script

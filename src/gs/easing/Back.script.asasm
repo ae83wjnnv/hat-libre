@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "gs.easing:Back/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("Back", [PackageNamespace("gs.easing")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "gs.easing:Back"
+    popscope
+    initproperty        QName(PackageNamespace("gs.easing"), "Back")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("gs.easing"), "Back")
+  #include "Back.class.asasm"
+ end ; trait
+end ; script

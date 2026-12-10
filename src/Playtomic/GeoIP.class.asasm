@@ -1,0 +1,179 @@
+class
+ refid "Playtomic:GeoIP"
+ instance QName(PackageNamespace("Playtomic"), "GeoIP")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag FINAL
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("Playtomic:GeoIP")
+  iinit
+   refid "Playtomic:GeoIP/instance/init"
+   body
+    maxstack 1
+    localcount 1
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "Playtomic:GeoIP/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait method QName(PackageNamespace(""), "Lookup") flag FINAL dispid 4
+  method
+   refid "Playtomic:GeoIP/class/Lookup"
+   param QName(PackageNamespace(""), "Function")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 5
+    localcount 2
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     getlocal0
+     pushscope
+
+     getlex              QName(PackageInternalNs("Playtomic"), "PRequest")
+     getlex              QName(PrivateNamespace(null, "Playtomic:GeoIP/class"), "SECTION")
+     getlex              QName(PrivateNamespace(null, "Playtomic:GeoIP/class"), "LOAD")
+     getlex              QName(PrivateNamespace(null, "Playtomic:GeoIP/class"), "LookupComplete")
+     getlocal1
+     callpropvoid        QName(PackageNamespace(""), "Load"), 4
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PrivateNamespace(null, "Playtomic:GeoIP/class"), "LookupComplete") flag FINAL dispid 5
+  method
+   refid "Playtomic:GeoIP/class/Playtomic:GeoIP/class/LookupComplete"
+   param QName(PackageNamespace(""), "Function")
+   param QName(PackageNamespace(""), "Object")
+   param QName(PackageNamespace(""), "XML")
+   param QName(PackageNamespace("Playtomic"), "Response")
+   returns QName(PackageNamespace(""), "void")
+   flag HAS_OPTIONAL
+   optional Null()
+   optional Null()
+   body
+    maxstack 4
+    localcount 6
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     getlocal0
+     pushscope
+
+     getlocal1
+     pushnull
+     ifne                L6
+
+     returnvoid
+
+L6:
+     pushstring          "Code"
+     pushstring          "N/A"
+     pushstring          "Name"
+     pushstring          "UNKNOWN"
+     newobject           2
+     coerce              QName(PackageNamespace(""), "Object")
+     setlocal            5
+
+     getlocal            4
+     getproperty         QName(PackageNamespace(""), "Success")
+     iffalse             L32
+
+     getlocal            5
+     pushstring          "Code"
+     getlocal3
+     pushstring          "location"
+     getproperty         MultinameL([PrivateNamespace(null, "Playtomic:GeoIP/class"), PackageInternalNs("Playtomic"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:GeoIP/class/Playtomic:GeoIP/class/LookupComplete"), PackageNamespace("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:GeoIP"), StaticProtectedNs("Playtomic:GeoIP"), StaticProtectedNs("Object")])
+     pushstring          "code"
+     getproperty         MultinameL([PrivateNamespace(null, "Playtomic:GeoIP/class"), PackageInternalNs("Playtomic"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:GeoIP/class/Playtomic:GeoIP/class/LookupComplete"), PackageNamespace("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:GeoIP"), StaticProtectedNs("Playtomic:GeoIP"), StaticProtectedNs("Object")])
+     setproperty         MultinameL([PrivateNamespace(null, "Playtomic:GeoIP/class"), PackageInternalNs("Playtomic"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:GeoIP/class/Playtomic:GeoIP/class/LookupComplete"), PackageNamespace("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:GeoIP"), StaticProtectedNs("Playtomic:GeoIP"), StaticProtectedNs("Object")])
+
+     getlocal            5
+     pushstring          "Name"
+     getlocal3
+     pushstring          "location"
+     getproperty         MultinameL([PrivateNamespace(null, "Playtomic:GeoIP/class"), PackageInternalNs("Playtomic"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:GeoIP/class/Playtomic:GeoIP/class/LookupComplete"), PackageNamespace("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:GeoIP"), StaticProtectedNs("Playtomic:GeoIP"), StaticProtectedNs("Object")])
+     pushstring          "name"
+     getproperty         MultinameL([PrivateNamespace(null, "Playtomic:GeoIP/class"), PackageInternalNs("Playtomic"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:GeoIP/class/Playtomic:GeoIP/class/LookupComplete"), PackageNamespace("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:GeoIP"), StaticProtectedNs("Playtomic:GeoIP"), StaticProtectedNs("Object")])
+     setproperty         MultinameL([PrivateNamespace(null, "Playtomic:GeoIP/class"), PackageInternalNs("Playtomic"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:GeoIP/class/Playtomic:GeoIP/class/LookupComplete"), PackageNamespace("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:GeoIP"), StaticProtectedNs("Playtomic:GeoIP"), StaticProtectedNs("Object")])
+
+L32:
+     getlocal1
+     getglobalscope
+     getlocal            5
+     getlocal            4
+     call                2
+     pop
+     getlocal2
+     coerce              QName(PackageNamespace(""), "Object")
+     setlocal2
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait slot QName(PrivateNamespace(null, "Playtomic:GeoIP/class"), "SECTION") slotid 1 type QName(PackageNamespace(""), "String") end
+ trait slot QName(PrivateNamespace(null, "Playtomic:GeoIP/class"), "LOAD") slotid 2 type QName(PackageNamespace(""), "String") end
+ trait method QName(PackageInternalNs("Playtomic"), "Initialise") flag FINAL dispid 3
+  method
+   refid "Playtomic:GeoIP/class/Playtomic:Initialise"
+   param QName(PackageNamespace(""), "String")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 4
+    localcount 2
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     getlocal0
+     pushscope
+
+     findproperty        QName(PrivateNamespace(null, "Playtomic:GeoIP/class"), "SECTION")
+     getlex              QName(PackageInternalNs("Playtomic"), "Encode")
+     pushstring          "geoip-"
+     getlocal1
+     add
+     callproperty        QName(PackageInternalNs("Playtomic"), "MD5"), 1
+     setproperty         QName(PrivateNamespace(null, "Playtomic:GeoIP/class"), "SECTION")
+
+     findproperty        QName(PrivateNamespace(null, "Playtomic:GeoIP/class"), "LOAD")
+     getlex              QName(PackageInternalNs("Playtomic"), "Encode")
+     pushstring          "geoip-lookup-"
+     getlocal1
+     add
+     callproperty        QName(PackageInternalNs("Playtomic"), "MD5"), 1
+     setproperty         QName(PrivateNamespace(null, "Playtomic:GeoIP/class"), "LOAD")
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

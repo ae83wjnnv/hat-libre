@@ -1,0 +1,177 @@
+class
+ refid "A1_MAIN_fla:toggleSoundGP_bt_28"
+ instance QName(PackageNamespace("A1_MAIN_fla"), "toggleSoundGP_bt_28")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("A1_MAIN_fla:toggleSoundGP_bt_28")
+  iinit
+   refid "A1_MAIN_fla:toggleSoundGP_bt_28/instance/init"
+   body
+    maxstack 3
+    localcount 1
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     findpropstrict      QName(PackageNamespace(""), "addFrameScript")
+     pushbyte            0
+     getlocal0
+     getproperty         QName(PackageInternalNs("A1_MAIN_fla"), "frame1")
+     callpropvoid        QName(PackageNamespace(""), "addFrameScript"), 2
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "r") end
+  trait slot QName(PackageNamespace(""), "ico") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait method QName(PackageNamespace(""), "overHandler")
+   method
+    refid "A1_MAIN_fla:toggleSoundGP_bt_28/instance/overHandler"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 3
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace(""), "ToolTip")
+      constructprop       QName(PackageNamespace(""), "ToolTip"), 0
+      coerce              QName(PackageNamespace(""), "ToolTip")
+      setlocal2
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "i")
+      pushbyte            1
+      ifne                L17
+
+      getlocal2
+      getlocal0
+      pushstring          "Turn Sounds Off (music opions on Main Menu)"
+      pushshort           300
+      pushshort           535
+      callpropvoid        QName(PackageNamespace(""), "show"), 4
+
+      jump                L23
+
+L17:
+      getlocal2
+      getlocal0
+      pushstring          "Turn Sounds On (music opions on Main Menu)"
+      pushshort           300
+      pushshort           535
+      callpropvoid        QName(PackageNamespace(""), "show"), 4
+
+L23:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "i") end
+  trait method QName(PackageInternalNs("A1_MAIN_fla"), "frame1")
+   method
+    refid "A1_MAIN_fla:toggleSoundGP_bt_28/instance/A1_MAIN_fla:frame1"
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace(""), "stop")
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "root")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      initproperty        QName(PackageNamespace(""), "r")
+
+      getlocal0
+      pushbyte            1
+      initproperty        QName(PackageNamespace(""), "i")
+
+      findproperty        QName(PackageNamespace(""), "buttonMode")
+      pushtrue
+      initproperty        QName(PackageNamespace(""), "buttonMode")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "ico")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "i")
+      pushbyte            1
+      add
+      callpropvoid        QName(PackageNamespace(""), "gotoAndStop"), 1
+
+      findpropstrict      QName(PackageNamespace(""), "addEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+      getproperty         QName(PackageNamespace(""), "ROLL_OVER")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "overHandler")
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+      findpropstrict      QName(PackageNamespace(""), "addEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+      getproperty         QName(PackageNamespace(""), "CLICK")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "clickHandler")
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "clickHandler")
+   method
+    refid "A1_MAIN_fla:toggleSoundGP_bt_28/instance/clickHandler"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 2
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "root")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      callpropvoid        Multiname("togSound", [PrivateNamespace(null, "A1_MAIN_fla:toggleSoundGP_bt_28/instance/clickHandler#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageNamespace("flash.display"), PrivateNamespace(null, "A1_MAIN_fla:toggleSoundGP_bt_28/instance/clickHandler#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:toggleSoundGP_bt_28"), StaticProtectedNs("A1_MAIN_fla:toggleSoundGP_bt_28"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "A1_MAIN_fla:toggleSoundGP_bt_28/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

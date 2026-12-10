@@ -1,0 +1,537 @@
+class
+ refid "gs.plugins:TweenPlugin"
+ instance QName(PackageNamespace("gs.plugins"), "TweenPlugin")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("gs.plugins:TweenPlugin")
+  iinit
+   refid "gs.plugins:TweenPlugin/instance/init"
+   body
+    maxstack 2
+    localcount 1
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     newarray            0
+     initproperty        QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_tweens")
+
+     getlocal0
+     constructsuper      0
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait method QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "updateTweens")
+   method
+    refid "gs.plugins:TweenPlugin/instance/gs.plugins:TweenPlugin:updateTweens"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 6
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      pushbyte            0
+      setlocal2
+
+      pushnull
+      coerce              QName(PackageNamespace("gs.utils.tween"), "TweenInfo")
+      setlocal3
+
+      pushnan
+      setlocal            4
+
+      pushbyte            0
+      setlocal            5
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "round")
+      iffalse             L75
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_tweens")
+      getproperty         QName(PackageNamespace(""), "length")
+      decrement
+      convert_i
+      setlocal2
+
+      jump                L71
+
+L21:
+      label
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_tweens")
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TweenPlugin#0"), PackageNamespace(""), PrivateNamespace(null, "gs.plugins:TweenPlugin#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), PackageNamespace("gs.utils.tween"), ProtectedNamespace("gs.plugins:TweenPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      coerce              QName(PackageNamespace("gs.utils.tween"), "TweenInfo")
+      setlocal3
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "start")
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "change")
+      getlocal1
+      multiply
+      add
+      convert_d
+      dup
+      setlocal            4
+
+      pushbyte            0
+      ifnlt               L42
+
+      pushbyte            -1
+      jump                L43
+
+L42:
+      pushbyte            1
+L43:
+      convert_i
+      setlocal            5
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "property")
+      getlocal            4
+      pushbyte            1
+      modulo
+      getlocal            5
+      multiply
+      pushdouble          0.5
+      ifngt               L63
+
+      findpropstrict      QName(PackageNamespace(""), "int")
+      getlocal            4
+      callproperty        QName(PackageNamespace(""), "int"), 1
+      getlocal            5
+      add
+      coerce_a
+      jump                L67
+
+L63:
+      findpropstrict      QName(PackageNamespace(""), "int")
+      getlocal            4
+      callproperty        QName(PackageNamespace(""), "int"), 1
+      coerce_a
+L67:
+      setproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TweenPlugin#0"), PackageNamespace(""), PrivateNamespace(null, "gs.plugins:TweenPlugin#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), PackageNamespace("gs.utils.tween"), ProtectedNamespace("gs.plugins:TweenPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+      getlocal2
+      decrement_i
+      setlocal2
+
+L71:
+      getlocal2
+      pushbyte            -1
+      ifgt                L21
+
+      jump                L107
+
+L75:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_tweens")
+      getproperty         QName(PackageNamespace(""), "length")
+      decrement
+      convert_i
+      setlocal2
+
+      jump                L104
+
+L82:
+      label
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_tweens")
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TweenPlugin#0"), PackageNamespace(""), PrivateNamespace(null, "gs.plugins:TweenPlugin#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), PackageNamespace("gs.utils.tween"), ProtectedNamespace("gs.plugins:TweenPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      coerce              QName(PackageNamespace("gs.utils.tween"), "TweenInfo")
+      setlocal3
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "property")
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "start")
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "change")
+      getlocal1
+      multiply
+      add
+      setproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TweenPlugin#0"), PackageNamespace(""), PrivateNamespace(null, "gs.plugins:TweenPlugin#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), PackageNamespace("gs.utils.tween"), ProtectedNamespace("gs.plugins:TweenPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+      getlocal2
+      decrement_i
+      setlocal2
+
+L104:
+      getlocal2
+      pushbyte            -1
+      ifgt                L82
+
+L107:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "overwriteProps") type QName(PackageNamespace(""), "Array") end
+  trait slot QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_tweens") type QName(PackageNamespace(""), "Array") end
+  trait setter QName(PackageNamespace(""), "changeFactor")
+   method
+    refid "gs.plugins:TweenPlugin/instance/changeFactor/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 2
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal1
+      callpropvoid        QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "updateTweens"), 1
+
+      getlocal0
+      getlocal1
+      initproperty        QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_changeFactor")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "addTween")
+   method
+    refid "gs.plugins:TweenPlugin/instance/gs.plugins:TweenPlugin:addTween"
+    param QName(PackageNamespace(""), "Object")
+    param QName(PackageNamespace(""), "String")
+    param QName(PackageNamespace(""), "Number")
+    param null
+    param QName(PackageNamespace(""), "String")
+    returns QName(PackageNamespace(""), "void")
+    flag HAS_OPTIONAL
+    optional Null()
+    body
+     maxstack 9
+     localcount 7
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      pushnan
+      setlocal            6
+
+      getlocal            4
+      pushnull
+      ifeq                L45
+
+      getlocal            4
+      typeof
+      pushstring          "number"
+      ifne                L16
+
+      getlocal            4
+      getlocal3
+      subtract
+      convert_d
+      jump                L20
+
+L16:
+      findpropstrict      QName(PackageNamespace(""), "Number")
+      getlocal            4
+      callproperty        QName(PackageNamespace(""), "Number"), 1
+      convert_d
+L20:
+      convert_d
+      dup
+      setlocal            6
+
+      pushbyte            0
+      ifeq                L45
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_tweens")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_tweens")
+      getproperty         QName(PackageNamespace(""), "length")
+      findpropstrict      QName(PackageNamespace("gs.utils.tween"), "TweenInfo")
+      getlocal1
+      getlocal2
+      getlocal3
+      getlocal            6
+      getlocal            5
+      coerce_s
+      dup
+      iftrue              L42
+
+      pop
+      getlocal2
+      coerce_s
+L42:
+      pushfalse
+      constructprop       QName(PackageNamespace("gs.utils.tween"), "TweenInfo"), 6
+      setproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TweenPlugin#0"), PackageNamespace(""), PrivateNamespace(null, "gs.plugins:TweenPlugin#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), PackageNamespace("gs.utils.tween"), ProtectedNamespace("gs.plugins:TweenPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+L45:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "killProps")
+   method
+    refid "gs.plugins:TweenPlugin/instance/killProps"
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 3
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      pushbyte            0
+      setlocal2
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "overwriteProps")
+      getproperty         QName(PackageNamespace(""), "length")
+      decrement
+      convert_i
+      setlocal2
+
+      jump                L27
+
+L11:
+      label
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "overwriteProps")
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TweenPlugin#0"), PackageNamespace(""), PrivateNamespace(null, "gs.plugins:TweenPlugin#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), PackageNamespace("gs.utils.tween"), ProtectedNamespace("gs.plugins:TweenPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      getlocal1
+      in
+      iffalse             L24
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "overwriteProps")
+      getlocal2
+      pushbyte            1
+      callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "splice"), 2
+
+L24:
+      getlocal2
+      decrement_i
+      setlocal2
+
+L27:
+      getlocal2
+      pushbyte            -1
+      ifgt                L11
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_tweens")
+      getproperty         QName(PackageNamespace(""), "length")
+      decrement
+      convert_i
+      setlocal2
+
+      jump                L54
+
+L37:
+      label
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_tweens")
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TweenPlugin#0"), PackageNamespace(""), PrivateNamespace(null, "gs.plugins:TweenPlugin#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), PackageNamespace("gs.utils.tween"), ProtectedNamespace("gs.plugins:TweenPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      getproperty         Multiname("name", [PrivateNamespace(null, "gs.plugins:TweenPlugin#0"), PackageNamespace(""), PrivateNamespace(null, "gs.plugins:TweenPlugin#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), PackageNamespace("gs.utils.tween"), ProtectedNamespace("gs.plugins:TweenPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      getlocal1
+      in
+      iffalse             L51
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_tweens")
+      getlocal2
+      pushbyte            1
+      callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "splice"), 2
+
+L51:
+      getlocal2
+      decrement_i
+      setlocal2
+
+L54:
+      getlocal2
+      pushbyte            -1
+      ifgt                L37
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "onInitTween")
+   method
+    refid "gs.plugins:TweenPlugin/instance/onInitTween"
+    param QName(PackageNamespace(""), "Object")
+    param null
+    param QName(PackageNamespace("gs"), "TweenLite")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 6
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "propName")
+      getlocal1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "propName")
+      getproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TweenPlugin#0"), PackageNamespace(""), PrivateNamespace(null, "gs.plugins:TweenPlugin#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), PackageNamespace("gs.utils.tween"), ProtectedNamespace("gs.plugins:TweenPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      getlocal2
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "propName")
+      callpropvoid        QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "addTween"), 5
+
+      pushtrue
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "propName") type QName(PackageNamespace(""), "String") end
+  trait slot QName(PackageNamespace(""), "onComplete") type QName(PackageNamespace(""), "Function") end
+  trait slot QName(PackageNamespace(""), "round") type QName(PackageNamespace(""), "Boolean") end
+  trait slot QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_changeFactor") type QName(PackageNamespace(""), "Number") value Integer(0) end
+  trait getter QName(PackageNamespace(""), "changeFactor")
+   method
+    refid "gs.plugins:TweenPlugin/instance/changeFactor/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_changeFactor")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "gs.plugins:TweenPlugin/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    findproperty        QName(PackageNamespace(""), "VERSION")
+    pushdouble          1.03
+    initproperty        QName(PackageNamespace(""), "VERSION")
+
+    findproperty        QName(PackageNamespace(""), "API")
+    pushbyte            1
+    initproperty        QName(PackageNamespace(""), "API")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "VERSION") slotid 1 type QName(PackageNamespace(""), "Number") value Double(1.03) end
+ trait const QName(PackageNamespace(""), "API") slotid 2 type QName(PackageNamespace(""), "Number") value Double(1) end
+ trait method QName(PackageNamespace(""), "activate") flag FINAL dispid 3
+  method
+   refid "gs.plugins:TweenPlugin/class/activate"
+   param QName(PackageNamespace(""), "Array")
+   returns QName(PackageNamespace(""), "Boolean")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     getlocal0
+     pushscope
+
+     pushbyte            0
+     setlocal2
+
+     pushnull
+     coerce              QName(PackageNamespace(""), "Object")
+     setlocal3
+
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "length")
+     decrement
+     convert_i
+     setlocal2
+
+     jump                L31
+
+L13:
+     label
+     getlocal1
+     getlocal2
+     getproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TweenPlugin#0"), PackageNamespace(""), PrivateNamespace(null, "gs.plugins:TweenPlugin#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), PackageNamespace("gs.utils.tween"), ProtectedNamespace("gs.plugins:TweenPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+     construct           0
+     coerce              QName(PackageNamespace(""), "Object")
+     setlocal3
+
+     getlex              QName(PackageNamespace("gs"), "TweenLite")
+     getproperty         QName(PackageNamespace(""), "plugins")
+     getlocal3
+     getproperty         Multiname("propName", [PrivateNamespace(null, "gs.plugins:TweenPlugin#0"), PackageNamespace(""), PrivateNamespace(null, "gs.plugins:TweenPlugin#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), PackageNamespace("gs.utils.tween"), ProtectedNamespace("gs.plugins:TweenPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+     getlocal1
+     getlocal2
+     getproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TweenPlugin#0"), PackageNamespace(""), PrivateNamespace(null, "gs.plugins:TweenPlugin#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), PackageNamespace("gs.utils.tween"), ProtectedNamespace("gs.plugins:TweenPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+     setproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TweenPlugin#0"), PackageNamespace(""), PrivateNamespace(null, "gs.plugins:TweenPlugin#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), PackageNamespace("gs.utils.tween"), ProtectedNamespace("gs.plugins:TweenPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+     getlocal2
+     decrement_i
+     setlocal2
+
+L31:
+     getlocal2
+     pushbyte            -1
+     ifgt                L13
+
+     pushtrue
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

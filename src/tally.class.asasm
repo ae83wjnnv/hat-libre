@@ -1,0 +1,616 @@
+class
+ refid "tally"
+ instance QName(PackageNamespace(""), "tally")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("tally")
+  iinit
+   refid "tally/instance/init"
+   body
+    maxstack 3
+    localcount 1
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     getlex              QName(PackageNamespace("flash.events"), "Event")
+     getproperty         QName(PackageNamespace(""), "ADDED_TO_STAGE")
+     getlocal0
+     getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "beginClass")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     getlex              QName(PackageNamespace("flash.events"), "Event")
+     getproperty         QName(PackageNamespace(""), "ENTER_FRAME")
+     getlocal0
+     getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "eFrame")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "currScore") value Integer(0) end
+  trait slot QName(PackageNamespace(""), "endBonus") type QName(PackageNamespace("flash.text"), "TextField") end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "startTotal") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "del") value False() end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "hudHid") value False() end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "tallySlow") value Integer(30) end
+  trait method QName(PrivateNamespace(null, "tally/instance#0"), "eFrame")
+   method
+    refid "tally/instance/tally/instance/eFrame"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 2
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "endCoins")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "gotCoins")
+      setproperty         QName(PackageNamespace(""), "text")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "endTotalCoins")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "totalCoins")
+      setproperty         QName(PackageNamespace(""), "text")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "endScore")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "lvlScore")
+      setproperty         QName(PackageNamespace(""), "text")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "endBonus")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "lvlBonus")
+      setproperty         QName(PackageNamespace(""), "text")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "endTotal")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "finalScore")
+      setproperty         QName(PackageNamespace(""), "text")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "bar")
+      getproperty         QName(PackageNamespace(""), "currentFrame")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "percentage")
+      lessequals
+      dup
+      iffalse             L39
+
+      pop
+      getlex              QName(PackageNamespace(""), "y")
+      pushbyte            100
+      equals
+L39:
+      iffalse             L54
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "bar")
+      callpropvoid        QName(PackageNamespace(""), "nextFrame"), 0
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "bar")
+      callpropvoid        QName(PackageNamespace(""), "nextFrame"), 0
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "bar")
+      getproperty         QName(PackageNamespace(""), "currentFrame")
+      pushbyte            100
+      ifeq                L54
+
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      callpropvoid        Multiname("playtallyCount", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+L54:
+      getlex              QName(PackageNamespace(""), "y")
+      pushbyte            100
+      ifne                L57
+
+L57:
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("record", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      coerce_a
+      convert_b
+      dup
+      iffalse             L71
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "tallySlow")
+      pushbyte            50
+      greaterthan
+      coerce_a
+      convert_b
+L71:
+      dup
+      iffalse             L77
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "FourSnd")
+      not
+L77:
+      iffalse             L89
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "recGfx")
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      pushtrue
+      initproperty        QName(PrivateNamespace(null, "tally/instance#0"), "FourSnd")
+
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      pushfalse
+      setproperty         Multiname("record", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+L89:
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "tallyComp")
+      iftrue              L226
+
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "nextCreated")
+      not
+      dup
+      iffalse             L102
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "tallySlow")
+      pushbyte            40
+      greaterthan
+L102:
+      iffalse             L118
+
+      getlocal0
+      pushtrue
+      initproperty        QName(PrivateNamespace(null, "tally/instance#0"), "nextCreated")
+
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("currLvl", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushbyte            24
+      ifeq                L115
+
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      callpropvoid        Multiname("create_Tally_Bt", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+      jump                L118
+
+L115:
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      callpropvoid        Multiname("create_END_Tally_Bt", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+L118:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g1")
+      getproperty         QName(PackageNamespace(""), "currentFrame")
+      pushbyte            1
+      equals
+      dup
+      iffalse             L130
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "finalScore")
+      pushbyte            50
+      greaterequals
+L130:
+      dup
+      iffalse             L137
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "tallySlow")
+      pushbyte            50
+      greaterthan
+L137:
+      iffalse             L143
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "root")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      pushbyte            0
+      setproperty         Multiname("randNote", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+L143:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g2")
+      getproperty         QName(PackageNamespace(""), "currentFrame")
+      pushbyte            1
+      equals
+      dup
+      iffalse             L155
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "finalScore")
+      pushbyte            100
+      greaterequals
+L155:
+      dup
+      iffalse             L162
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "tallySlow")
+      pushbyte            60
+      greaterthan
+L162:
+      iffalse             L163
+
+L163:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g3")
+      getproperty         QName(PackageNamespace(""), "currentFrame")
+      pushbyte            1
+      equals
+      dup
+      iffalse             L175
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "finalScore")
+      pushshort           170
+      greaterequals
+L175:
+      dup
+      iffalse             L182
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "tallySlow")
+      pushbyte            70
+      greaterthan
+L182:
+      iffalse             L183
+
+L183:
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "tallySlow")
+      pushbyte            30
+      greaterthan
+      dup
+      iffalse             L193
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "hudHid")
+      not
+L193:
+      iffalse             L200
+
+      getlocal0
+      pushtrue
+      initproperty        QName(PrivateNamespace(null, "tally/instance#0"), "hudHid")
+
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      callpropvoid        Multiname("hideHud", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+L200:
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("tallyOpen", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      not
+      dup
+      iffalse             L210
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "del")
+      not
+L210:
+      iffalse             L220
+
+      getlocal0
+      callpropvoid        QName(PackageInternalNs(""), "removeThis"), 0
+
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      pushshort           200
+      setproperty         Multiname("lvlBonus", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+      getlocal0
+      pushtrue
+      initproperty        QName(PrivateNamespace(null, "tally/instance#0"), "del")
+
+L220:
+      getlocal0
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "tallySlow")
+      pushbyte            1
+      add
+      initproperty        QName(PrivateNamespace(null, "tally/instance#0"), "tallySlow")
+
+L226:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "lvlScore") value Integer(0) end
+  trait slot QName(PackageNamespace(""), "bar") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "thisDragging") value False() end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "thisMookType") value Integer(0) end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "tallyComp") value False() end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "lvlBonus") value Integer(0) end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "totalCoins") value Integer(0) end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "ThreeSnd") value False() end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "TwoSnd") value False() end
+  trait slot QName(PackageNamespace(""), "g1") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageNamespace(""), "g2") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageNamespace(""), "g3") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageNamespace(""), "endTotal") type QName(PackageNamespace("flash.text"), "TextField") end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "startY") value Integer(0) end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "multi") value Integer(3) end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "finalScore") value Integer(0) end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "startX") value Integer(0) end
+  trait slot QName(PackageInternalNs(""), "_root") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "OneSnd") value False() end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "percentage") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(PackageNamespace(""), "recGfx") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "FourSnd") value False() end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "coinTimer") value Integer(0) end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "MaxScoreToGet") type QName(PackageNamespace(""), "Number") value Integer(0) end
+  trait method QName(PrivateNamespace(null, "tally/instance#0"), "beginClass")
+   method
+    refid "tally/instance/tally/instance/beginClass"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 7
+     localcount 2
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "root")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      initproperty        QName(PackageInternalNs(""), "_root")
+
+      findproperty        QName(PackageNamespace(""), "x")
+      pushshort           640
+      pushbyte            2
+      divide
+      initproperty        QName(PackageNamespace(""), "x")
+
+      findproperty        QName(PackageNamespace(""), "y")
+      pushshort           -700
+      initproperty        QName(PackageNamespace(""), "y")
+
+      getlex              QName(PackageNamespace("gs"), "TweenLite")
+      getlocal0
+      pushdouble          0.7
+      pushstring          "y"
+      pushbyte            100
+      pushstring          "ease"
+      getlex              QName(PackageNamespace("gs.easing"), "Back")
+      getproperty         QName(PackageNamespace(""), "easeOut")
+      newobject           2
+      callpropvoid        QName(PackageNamespace(""), "to"), 3
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("lvlScore", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      initproperty        QName(PrivateNamespace(null, "tally/instance#0"), "lvlScore")
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("lvlBonus", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      initproperty        QName(PrivateNamespace(null, "tally/instance#0"), "lvlBonus")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "bar")
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "lvlBonus")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "lvlScore")
+      add
+      initproperty        QName(PrivateNamespace(null, "tally/instance#0"), "finalScore")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "lvlScore")
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("totalCoinsInLevel", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      ifne                L54
+
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      callpropvoid        Multiname("setGrade", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+L54:
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "finalScore")
+      setproperty         Multiname("finalTimer", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      callpropvoid        Multiname("setScore", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      callpropvoid        Multiname("setBest", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("totalCoinsInLevel", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      initproperty        QName(PrivateNamespace(null, "tally/instance#0"), "MaxScoreToGet")
+
+      getlocal0
+      getlex              QName(PackageNamespace(""), "Math")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "lvlScore")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "MaxScoreToGet")
+      divide
+      pushbyte            100
+      multiply
+      callproperty        QName(PackageNamespace(""), "floor"), 1
+      initproperty        QName(PrivateNamespace(null, "tally/instance#0"), "percentage")
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "MaxScoreToGet")
+      pushbyte            10
+      divide
+      initproperty        QName(PrivateNamespace(null, "tally/instance#0"), "totalCoins")
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "lvlScore")
+      pushbyte            10
+      divide
+      initproperty        QName(PrivateNamespace(null, "tally/instance#0"), "gotCoins")
+
+      findpropstrict      QName(PackageNamespace(""), "trace")
+      pushstring          "percentageFormatted: "
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "percentage")
+      add
+      callpropvoid        QName(PackageNamespace(""), "trace"), 1
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "recGfx")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "root")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      callpropvoid        Multiname("playBreeze2", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "startScore") type QName(PackageNamespace(""), "Number") end
+  trait method QName(PackageInternalNs(""), "removeThis")
+   method
+    refid "tally/instance/removeThis"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("tallyHolder", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      getlocal0
+      callpropvoid        Multiname("removeChild", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 1
+
+      findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "ENTER_FRAME")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "tally/instance#0"), "eFrame")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "startRec") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(PackageNamespace(""), "endTotalCoins") type QName(PackageNamespace("flash.text"), "TextField") end
+  trait slot QName(PackageNamespace(""), "coinTally") type QName(PackageNamespace("flash.text"), "TextField") end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "startBonus") type QName(PackageNamespace(""), "Number") end
+  trait method QName(PackageNamespace(""), "starPing")
+   method
+    refid "tally/instance/starPing"
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g3")
+      pushbyte            2
+      callpropvoid        QName(PackageNamespace(""), "gotoAndPlay"), 1
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "root")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      callpropvoid        Multiname("playStar", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "root")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      callpropvoid        Multiname("checkAllstars", [PrivateNamespace(null, "tally/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PackageNamespace("gs.easing"), PrivateNamespace(null, "tally/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("tally"), StaticProtectedNs("tally"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "gotCoins") value Integer(0) end
+  trait slot QName(PackageNamespace(""), "endCoins") type QName(PackageNamespace("flash.text"), "TextField") end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "nextCreated") value False() end
+  trait slot QName(PackageNamespace(""), "endScore") type QName(PackageNamespace("flash.text"), "TextField") end
+  trait slot QName(PrivateNamespace(null, "tally/instance#0"), "coinTallyNo") type QName(PackageNamespace(""), "Number") end
+ end ; instance
+ cinit
+  refid "tally/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

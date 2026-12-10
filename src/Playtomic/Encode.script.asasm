@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "Playtomic:Encode/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("Encode", [PackageInternalNs("Playtomic")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "Playtomic:Encode"
+    popscope
+    initproperty        QName(PackageInternalNs("Playtomic"), "Encode")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageInternalNs("Playtomic"), "Encode")
+  #include "Encode.class.asasm"
+ end ; trait
+end ; script

@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "misc:FPS/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("FPS", [PackageNamespace("misc")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "misc:FPS"
+    popscope
+    initproperty        QName(PackageNamespace("misc"), "FPS")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("misc"), "FPS")
+  #include "FPS.class.asasm"
+ end ; trait
+end ; script

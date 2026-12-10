@@ -1,0 +1,37 @@
+script
+ sinit
+  refid "Playtomic:PRequest/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("PRequest", [PackageInternalNs("Playtomic")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.net"), "URLLoader")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.net"), "URLLoader")
+    newclass            "Playtomic:PRequest"
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageInternalNs("Playtomic"), "PRequest")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageInternalNs("Playtomic"), "PRequest")
+  #include "PRequest.class.asasm"
+ end ; trait
+end ; script

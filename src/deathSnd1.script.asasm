@@ -1,0 +1,37 @@
+script
+ sinit
+  refid "deathSnd1/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    newclass            "deathSnd1"
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace(""), "deathSnd1")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace(""), "deathSnd1") slotid 1
+  #include "deathSnd1.class.asasm"
+ end ; trait
+end ; script

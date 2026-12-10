@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "gs:TweenLite/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("TweenLite", [PackageNamespace("gs")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "gs:TweenLite"
+    popscope
+    initproperty        QName(PackageNamespace("gs"), "TweenLite")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("gs"), "TweenLite")
+  #include "TweenLite.class.asasm"
+ end ; trait
+end ; script

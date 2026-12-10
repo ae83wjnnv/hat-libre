@@ -1,0 +1,162 @@
+class
+ refid "A1_MAIN_fla:MasamiSpeech1_245"
+ instance QName(PackageNamespace("A1_MAIN_fla"), "MasamiSpeech1_245")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("A1_MAIN_fla:MasamiSpeech1_245")
+  iinit
+   refid "A1_MAIN_fla:MasamiSpeech1_245/instance/init"
+   body
+    maxstack 3
+    localcount 1
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     findpropstrict      QName(PackageNamespace(""), "addFrameScript")
+     pushbyte            0
+     getlocal0
+     getproperty         QName(PackageInternalNs("A1_MAIN_fla"), "frame1")
+     callpropvoid        QName(PackageNamespace(""), "addFrameScript"), 2
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait method QName(PackageNamespace(""), "advance")
+   method
+    refid "A1_MAIN_fla:MasamiSpeech1_245/instance/advance"
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "talked")
+      iffalse             L11
+
+      getlocal0
+      pushfalse
+      initproperty        QName(PackageNamespace(""), "talked")
+
+      findpropstrict      QName(PackageNamespace(""), "gotoAndStop")
+      pushbyte            1
+      callpropvoid        QName(PackageNamespace(""), "gotoAndStop"), 1
+
+L11:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageInternalNs("A1_MAIN_fla"), "frame1")
+   method
+    refid "A1_MAIN_fla:MasamiSpeech1_245/instance/A1_MAIN_fla:frame1"
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace(""), "stop")
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+      getlocal0
+      pushfalse
+      initproperty        QName(PackageNamespace(""), "talked")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "coll")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      pushstring          "TOUCH"
+      initproperty        QName(PackageNamespace(""), "talkType")
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         Multiname("messageArray", [PrivateNamespace(null, "A1_MAIN_fla:MasamiSpeech1_245/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PrivateNamespace(null, "A1_MAIN_fla:MasamiSpeech1_245/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MasamiSpeech1_245"), StaticProtectedNs("A1_MAIN_fla:MasamiSpeech1_245"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      getlocal0
+      callpropvoid        Multiname("push", [PrivateNamespace(null, "A1_MAIN_fla:MasamiSpeech1_245/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PrivateNamespace(null, "A1_MAIN_fla:MasamiSpeech1_245/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MasamiSpeech1_245"), StaticProtectedNs("A1_MAIN_fla:MasamiSpeech1_245"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 1
+
+      getlocal0
+      pushstring          "character"
+      initproperty        QName(PackageNamespace(""), "typeMess")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "talkType") end
+  trait slot QName(PackageNamespace(""), "coll") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait method QName(PackageNamespace(""), "Talk")
+   method
+    refid "A1_MAIN_fla:MasamiSpeech1_245/instance/Talk"
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "root")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      pushtrue
+      setproperty         Multiname("classmateMasami1", [PrivateNamespace(null, "A1_MAIN_fla:MasamiSpeech1_245/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PrivateNamespace(null, "A1_MAIN_fla:MasamiSpeech1_245/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MasamiSpeech1_245"), StaticProtectedNs("A1_MAIN_fla:MasamiSpeech1_245"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "root")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      callpropvoid        Multiname("checkClassMates", [PrivateNamespace(null, "A1_MAIN_fla:MasamiSpeech1_245/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PrivateNamespace(null, "A1_MAIN_fla:MasamiSpeech1_245/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MasamiSpeech1_245"), StaticProtectedNs("A1_MAIN_fla:MasamiSpeech1_245"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+      getlocal0
+      pushtrue
+      initproperty        QName(PackageNamespace(""), "talked")
+
+      findpropstrict      QName(PackageNamespace(""), "gotoAndStop")
+      pushbyte            2
+      callpropvoid        QName(PackageNamespace(""), "gotoAndStop"), 1
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "typeMess") end
+  trait slot QName(PackageNamespace(""), "talked") end
+ end ; instance
+ cinit
+  refid "A1_MAIN_fla:MasamiSpeech1_245/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

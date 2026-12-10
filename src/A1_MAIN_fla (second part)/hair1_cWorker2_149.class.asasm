@@ -1,0 +1,96 @@
+class
+ refid "A1_MAIN_fla:hair1_cWorker2_149"
+ instance QName(PackageNamespace("A1_MAIN_fla"), "hair1_cWorker2_149")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("A1_MAIN_fla:hair1_cWorker2_149")
+  iinit
+   refid "A1_MAIN_fla:hair1_cWorker2_149/instance/init"
+   body
+    maxstack 3
+    localcount 1
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     findpropstrict      QName(PackageNamespace(""), "addFrameScript")
+     pushbyte            0
+     getlocal0
+     getproperty         QName(PackageInternalNs("A1_MAIN_fla"), "frame1")
+     callpropvoid        QName(PackageNamespace(""), "addFrameScript"), 2
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "showThis") end
+  trait method QName(PackageInternalNs("A1_MAIN_fla"), "frame1")
+   method
+    refid "A1_MAIN_fla:hair1_cWorker2_149/instance/A1_MAIN_fla:frame1"
+    body
+     maxstack 5
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      callproperty        QName(PackageNamespace(""), "random"), 0
+      pushbyte            1
+      pushbyte            10
+      add
+      decrement
+      multiply
+      callproperty        QName(PackageNamespace(""), "floor"), 1
+      pushbyte            1
+      add
+      initproperty        QName(PackageNamespace(""), "showThis")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "showThis")
+      pushbyte            8
+      ifnge               L23
+
+      findproperty        QName(PackageNamespace(""), "visible")
+      pushtrue
+      initproperty        QName(PackageNamespace(""), "visible")
+
+      jump                L26
+
+L23:
+      findproperty        QName(PackageNamespace(""), "visible")
+      pushfalse
+      initproperty        QName(PackageNamespace(""), "visible")
+
+L26:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "A1_MAIN_fla:hair1_cWorker2_149/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

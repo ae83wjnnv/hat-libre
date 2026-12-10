@@ -1,0 +1,37 @@
+script
+ sinit
+  refid "totemOverSound/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    newclass            "totemOverSound"
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace(""), "totemOverSound")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace(""), "totemOverSound") slotid 1
+  #include "totemOverSound.class.asasm"
+ end ; trait
+end ; script

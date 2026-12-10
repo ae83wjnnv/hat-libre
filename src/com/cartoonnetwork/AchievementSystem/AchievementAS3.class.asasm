@@ -1,0 +1,424 @@
+class
+ refid "com.cartoonnetwork.AchievementSystem:AchievementAS3"
+ instance QName(PackageNamespace("com.cartoonnetwork.AchievementSystem"), "AchievementAS3")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("com.cartoonnetwork.AchievementSystem:AchievementAS3")
+  iinit
+   refid "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance/init"
+   param QName(PackageNamespace("flash.display"), "MovieClip")
+   body
+    maxstack 6
+    localcount 2
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     findpropstrict      QName(PackageNamespace("flash.display"), "Loader")
+     constructprop       QName(PackageNamespace("flash.display"), "Loader"), 0
+     initproperty        QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_swfLoader")
+
+     getlocal0
+     findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+     constructprop       QName(PackageNamespace("flash.display"), "MovieClip"), 0
+     initproperty        QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_mc")
+
+     getlocal0
+     constructsuper      0
+
+     getlocal0
+     getlocal1
+     initproperty        QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_mc")
+
+     getlocal0
+     getproperty         QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_mc")
+     pushbyte            0
+     setproperty         QName(PackageNamespace(""), "x")
+
+     getlocal0
+     getproperty         QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_mc")
+     pushbyte            0
+     setproperty         QName(PackageNamespace(""), "y")
+
+     getlocal0
+     findpropstrict      QName(PackageNamespace("com.cartoonnetwork.connect"), "Connection")
+     pushstring          "fromAchieveModule"
+     pushstring          "toAchieveModule"
+     getlocal0
+     pushtrue
+     constructprop       QName(PackageNamespace("com.cartoonnetwork.connect"), "Connection"), 4
+     initproperty        QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_moduleConnection")
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_displayConnection") type QName(PackageNamespace("com.cartoonnetwork.connect"), "Connection") end
+  trait method QName(PackageNamespace(""), "sendStat")
+   method
+    refid "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance/sendStat"
+    param QName(PackageNamespace(""), "String")
+    param QName(PackageNamespace(""), "int")
+    body
+     maxstack 4
+     localcount 3
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_moduleConnection")
+      pushstring          "updateStat"
+      getlocal1
+      getlocal2
+      callpropvoid        QName(PackageNamespace(""), "send"), 3
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "achievementEarned")
+   method
+    refid "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance/achievementEarned"
+    param QName(PackageNamespace(""), "Array")
+    body
+     maxstack 4
+     localcount 2
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal1
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), PackageNamespace(""), PackageNamespace("flash.events"), PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance/achievementEarned"), PackageNamespace("com.cartoonnetwork.AchievementSystem"), PackageInternalNs("com.cartoonnetwork.AchievementSystem"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("com.cartoonnetwork.AchievementSystem:AchievementAS3"), StaticProtectedNs("com.cartoonnetwork.AchievementSystem:AchievementAS3"), StaticProtectedNs("Object")])
+      getlocal1
+      pushbyte            1
+      getproperty         MultinameL([PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), PackageNamespace(""), PackageNamespace("flash.events"), PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance/achievementEarned"), PackageNamespace("com.cartoonnetwork.AchievementSystem"), PackageInternalNs("com.cartoonnetwork.AchievementSystem"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("com.cartoonnetwork.AchievementSystem:AchievementAS3"), StaticProtectedNs("com.cartoonnetwork.AchievementSystem:AchievementAS3"), StaticProtectedNs("Object")])
+      callpropvoid        QName(PackageNamespace(""), "showAchievement"), 2
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_moduleConnection") type QName(PackageNamespace("com.cartoonnetwork.connect"), "Connection") end
+  trait method QName(PackageNamespace(""), "achievementNotificationFinished")
+   method
+    refid "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance/achievementNotificationFinished"
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlex              QName(PackageNamespace("com.cartoonnetwork.AchievementSystem"), "AchievementAS3")
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "_achievementNotificationFinished")
+
+      findpropstrict      QName(PackageNamespace(""), "trace")
+      pushstring          "<< Notification Finished"
+      callpropvoid        QName(PackageNamespace(""), "trace"), 1
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "_status") type QName(PackageNamespace(""), "int") end
+  trait method QName(PackageNamespace(""), "achievementNotificationGameStarted")
+   method
+    refid "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance/achievementNotificationGameStarted"
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_moduleConnection")
+      pushstring          "achievementNotificationGameStarted"
+      callpropvoid        QName(PackageNamespace(""), "send"), 1
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "isAchievmentNotificationFinished")
+   method
+    refid "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance/isAchievmentNotificationFinished"
+    body
+     maxstack 2
+     localcount 2
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlex              QName(PackageNamespace(""), "_achievementNotificationFinished")
+      coerce_a
+      setlocal1
+
+      findproperty        QName(PackageNamespace(""), "_achievementNotificationFinished")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "_achievementNotificationFinished")
+
+      getlocal1
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_connectTimer") type QName(PackageNamespace("flash.utils"), "Timer") end
+  trait method QName(PackageNamespace(""), "achievementNotificationGameEnded")
+   method
+    refid "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance/achievementNotificationGameEnded"
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_moduleConnection")
+      pushstring          "achievementNotificationGameEnded"
+      callpropvoid        QName(PackageNamespace(""), "send"), 1
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "_containerLoaded") value False() end
+  trait method QName(PackageNamespace(""), "achievementNotificationGameLoaded")
+   method
+    refid "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance/achievementNotificationGameLoaded"
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_moduleConnection")
+      pushstring          "achievementNotificationGameLoaded"
+      callpropvoid        QName(PackageNamespace(""), "send"), 1
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "onCompleteHandler")
+   method
+    refid "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance/com.cartoonnetwork.AchievementSystem:AchievementAS3/instance/onCompleteHandler"
+    param QName(PackageNamespace("flash.events"), "Event")
+    body
+     maxstack 6
+     localcount 2
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      pushtrue
+      initproperty        QName(PackageNamespace(""), "_containerLoaded")
+
+      findpropstrict      QName(PackageNamespace(""), "trace")
+      pushstring          "container added"
+      callpropvoid        QName(PackageNamespace(""), "trace"), 1
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("com.cartoonnetwork.connect"), "Connection")
+      pushstring          "fromDisplayModule"
+      pushstring          "toDisplayModule"
+      getlocal0
+      pushfalse
+      constructprop       QName(PackageNamespace("com.cartoonnetwork.connect"), "Connection"), 4
+      initproperty        QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_displayConnection")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_mc") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_swfLoader") type QName(PackageNamespace("flash.display"), "Loader") end
+  trait slot QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_connectedToModule") type QName(PackageNamespace(""), "Boolean") end
+  trait method QName(PackageNamespace(""), "showAchievement")
+   method
+    refid "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance/showAchievement"
+    param QName(PackageNamespace(""), "String")
+    param QName(PackageNamespace(""), "String")
+    body
+     maxstack 4
+     localcount 3
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_containerLoaded")
+      iftrue              L9
+
+      findpropstrict      QName(PackageNamespace(""), "trace")
+      pushstring          "<< container not loaded"
+      callpropvoid        QName(PackageNamespace(""), "trace"), 1
+
+      returnvoid
+
+L9:
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_displayConnection")
+      pushstring          "displayAchievement"
+      getlocal1
+      getlocal2
+      callpropvoid        QName(PackageNamespace(""), "send"), 3
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "toString")
+   method
+    refid "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance/toString"
+    returns QName(PackageNamespace(""), "String")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      pushstring          "<< AchievementAS3 >>"
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "xmlLoaded")
+   method
+    refid "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance/xmlLoaded"
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      pushtrue
+      initproperty        QName(PackageNamespace(""), "_xmlLoaded")
+
+      findpropstrict      QName(PackageNamespace(""), "trace")
+      pushstring          "xmlLoaded()"
+      callpropvoid        QName(PackageNamespace(""), "trace"), 1
+
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_swfLoader")
+      getproperty         QName(PackageNamespace(""), "contentLoaderInfo")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "COMPLETE")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "onCompleteHandler")
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_swfLoader")
+      findpropstrict      QName(PackageNamespace("flash.net"), "URLRequest")
+      pushstring          "AchieveDisplay.swf"
+      constructprop       QName(PackageNamespace("flash.net"), "URLRequest"), 1
+      callpropvoid        QName(PackageNamespace(""), "load"), 1
+
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_swfLoader")
+      pushshort           2000
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_swfLoader")
+      pushshort           2000
+      setproperty         QName(PackageNamespace(""), "y")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_mc")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "com.cartoonnetwork.AchievementSystem:AchievementAS3/instance"), "_swfLoader")
+      callpropvoid        QName(PackageNamespace(""), "addChild"), 1
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "_xmlLoaded") type QName(PackageNamespace(""), "Boolean") value False() end
+ end ; instance
+ cinit
+  refid "com.cartoonnetwork.AchievementSystem:AchievementAS3/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    findproperty        QName(PackageNamespace(""), "STATUS_CONNECTING")
+    pushbyte            0
+    setproperty         QName(PackageNamespace(""), "STATUS_CONNECTING")
+
+    findproperty        QName(PackageNamespace(""), "STATUS_SHOWING_ACHIEVEMENT")
+    pushbyte            1
+    setproperty         QName(PackageNamespace(""), "STATUS_SHOWING_ACHIEVEMENT")
+
+    findproperty        QName(PackageNamespace(""), "STATUS_READY")
+    pushbyte            2
+    setproperty         QName(PackageNamespace(""), "STATUS_READY")
+
+    findproperty        QName(PackageNamespace(""), "_uniqueVal")
+    pushbyte            -1
+    setproperty         QName(PackageNamespace(""), "_uniqueVal")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait slot QName(PackageNamespace(""), "STATUS_CONNECTING") slotid 1 type QName(PackageNamespace(""), "int") value Integer(0) end
+ trait slot QName(PackageNamespace(""), "STATUS_READY") slotid 3 type QName(PackageNamespace(""), "int") value Integer(2) end
+ trait slot QName(PackageNamespace(""), "STATUS_SHOWING_ACHIEVEMENT") slotid 2 type QName(PackageNamespace(""), "int") value Integer(1) end
+ trait slot QName(PackageNamespace(""), "_uniqueVal") slotid 5 type QName(PackageNamespace(""), "int") value Integer(-1) end
+ trait slot QName(PackageNamespace(""), "_achievementNotificationFinished") slotid 4 type QName(PackageNamespace(""), "Boolean") end
+end ; class

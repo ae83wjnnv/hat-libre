@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "gs.utils.tween:ArrayTweenInfo/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("ArrayTweenInfo", [PackageNamespace("gs.utils.tween")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "gs.utils.tween:ArrayTweenInfo"
+    popscope
+    initproperty        QName(PackageNamespace("gs.utils.tween"), "ArrayTweenInfo")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("gs.utils.tween"), "ArrayTweenInfo")
+  #include "ArrayTweenInfo.class.asasm"
+ end ; trait
+end ; script

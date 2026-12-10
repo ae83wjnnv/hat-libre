@@ -1,0 +1,254 @@
+class
+ refid "gs.plugins:AutoAlphaPlugin"
+ instance QName(PackageNamespace("gs.plugins"), "AutoAlphaPlugin")
+  extends QName(PackageNamespace("gs.plugins"), "TweenPlugin")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("gs.plugins:AutoAlphaPlugin")
+  iinit
+   refid "gs.plugins:AutoAlphaPlugin/instance/init"
+   body
+    maxstack 3
+    localcount 1
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     getlocal0
+     pushstring          "autoAlpha"
+     initproperty        QName(PackageNamespace(""), "propName")
+
+     getlocal0
+     pushstring          "alpha"
+     pushstring          "visible"
+     newarray            2
+     initproperty        QName(PackageNamespace(""), "overwriteProps")
+
+     getlocal0
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "onCompleteTween")
+     initproperty        QName(PackageNamespace(""), "onComplete")
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_tweenVisible") type QName(PackageNamespace(""), "Boolean") end
+  trait slot QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_target") type QName(PackageNamespace(""), "Object") end
+  trait method QName(PackageNamespace(""), "killProps") flag OVERRIDE
+   method
+    refid "gs.plugins:AutoAlphaPlugin/instance/killProps"
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal1
+      callsupervoid       QName(PackageNamespace(""), "killProps"), 1
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Boolean")
+      pushstring          "visible"
+      getlocal1
+      in
+      callproperty        QName(PackageNamespace(""), "Boolean"), 1
+      not
+      initproperty        QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_tweenVisible")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_visible") type QName(PackageNamespace(""), "Boolean") end
+  trait method QName(PackageNamespace(""), "onCompleteTween")
+   method
+    refid "gs.plugins:AutoAlphaPlugin/instance/onCompleteTween"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_tweenVisible")
+      convert_b
+      dup
+      iffalse             L15
+
+      pop
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_tween")
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("runBackwards", [PrivateNamespace(null, "gs.plugins:AutoAlphaPlugin/instance#0"), PackageNamespace(""), ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), PrivateNamespace(null, "gs.plugins:AutoAlphaPlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), PackageNamespace("gs"), StaticProtectedNs("gs.plugins:AutoAlphaPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      pushtrue
+      equals
+      not
+L15:
+      dup
+      iffalse             L26
+
+      pop
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_tween")
+      getproperty         QName(PackageNamespace(""), "ease")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_tween")
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("ease", [PrivateNamespace(null, "gs.plugins:AutoAlphaPlugin/instance#0"), PackageNamespace(""), ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), PrivateNamespace(null, "gs.plugins:AutoAlphaPlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), PackageNamespace("gs"), StaticProtectedNs("gs.plugins:AutoAlphaPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      equals
+L26:
+      iffalse             L32
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_target")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_visible")
+      setproperty         Multiname("visible", [PrivateNamespace(null, "gs.plugins:AutoAlphaPlugin/instance#0"), PackageNamespace(""), ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), PrivateNamespace(null, "gs.plugins:AutoAlphaPlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), PackageNamespace("gs"), StaticProtectedNs("gs.plugins:AutoAlphaPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+L32:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_tween") type QName(PackageNamespace("gs"), "TweenLite") end
+  trait method QName(PackageNamespace(""), "onInitTween") flag OVERRIDE
+   method
+    refid "gs.plugins:AutoAlphaPlugin/instance/onInitTween"
+    param QName(PackageNamespace(""), "Object")
+    param null
+    param QName(PackageNamespace("gs"), "TweenLite")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 6
+     localcount 4
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal1
+      initproperty        QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_target")
+
+      getlocal0
+      getlocal3
+      initproperty        QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_tween")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Boolean")
+      getlocal2
+      pushbyte            0
+      equals
+      not
+      callproperty        QName(PackageNamespace(""), "Boolean"), 1
+      initproperty        QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_visible")
+
+      getlocal0
+      pushtrue
+      initproperty        QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_tweenVisible")
+
+      findpropstrict      QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "addTween")
+      getlocal1
+      pushstring          "alpha"
+      getlocal1
+      getproperty         Multiname("alpha", [PrivateNamespace(null, "gs.plugins:AutoAlphaPlugin/instance#0"), PackageNamespace(""), ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), PrivateNamespace(null, "gs.plugins:AutoAlphaPlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), PackageNamespace("gs"), StaticProtectedNs("gs.plugins:AutoAlphaPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      getlocal2
+      pushstring          "alpha"
+      callpropvoid        QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "addTween"), 5
+
+      pushtrue
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "changeFactor") flag OVERRIDE
+   method
+    refid "gs.plugins:AutoAlphaPlugin/instance/changeFactor/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "updateTweens")
+      getlocal1
+      callpropvoid        QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "updateTweens"), 1
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_target")
+      getproperty         Multiname("visible", [PrivateNamespace(null, "gs.plugins:AutoAlphaPlugin/instance#0"), PackageNamespace(""), ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), PrivateNamespace(null, "gs.plugins:AutoAlphaPlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), PackageNamespace("gs"), StaticProtectedNs("gs.plugins:AutoAlphaPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      pushtrue
+      equals
+      not
+      dup
+      iffalse             L17
+
+      pop
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_tweenVisible")
+      convert_b
+L17:
+      iffalse             L22
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), "_target")
+      pushtrue
+      setproperty         Multiname("visible", [PrivateNamespace(null, "gs.plugins:AutoAlphaPlugin/instance#0"), PackageNamespace(""), ProtectedNamespace("gs.plugins:AutoAlphaPlugin"), PrivateNamespace(null, "gs.plugins:AutoAlphaPlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), PackageNamespace("gs"), StaticProtectedNs("gs.plugins:AutoAlphaPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+L22:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "gs.plugins:AutoAlphaPlugin/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findproperty        QName(PackageNamespace(""), "VERSION")
+    pushbyte            1
+    initproperty        QName(PackageNamespace(""), "VERSION")
+
+    findproperty        QName(PackageNamespace(""), "API")
+    pushbyte            1
+    initproperty        QName(PackageNamespace(""), "API")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "VERSION") slotid 1 type QName(PackageNamespace(""), "Number") value Double(1) end
+ trait const QName(PackageNamespace(""), "API") slotid 2 type QName(PackageNamespace(""), "Number") value Double(1) end
+end ; class

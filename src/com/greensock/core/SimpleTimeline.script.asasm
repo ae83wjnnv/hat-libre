@@ -1,0 +1,33 @@
+script
+ sinit
+  refid "com.greensock.core:SimpleTimeline/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("SimpleTimeline", [PackageNamespace("com.greensock.core")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("com.greensock.core"), "TweenCore")
+    pushscope
+
+    getlex              QName(PackageNamespace("com.greensock.core"), "TweenCore")
+    newclass            "com.greensock.core:SimpleTimeline"
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("com.greensock.core"), "SimpleTimeline")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("com.greensock.core"), "SimpleTimeline")
+  #include "SimpleTimeline.class.asasm"
+ end ; trait
+end ; script

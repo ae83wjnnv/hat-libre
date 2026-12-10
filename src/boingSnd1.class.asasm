@@ -1,0 +1,41 @@
+class
+ refid "boingSnd1"
+ instance QName(PackageNamespace(""), "boingSnd1")
+  extends QName(PackageNamespace("flash.media"), "Sound")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("boingSnd1")
+  iinit
+   refid "boingSnd1/instance/init"
+   body
+    maxstack 1
+    localcount 1
+    initscopedepth 6
+    maxscopedepth 7
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "boingSnd1/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 5
+   maxscopedepth 6
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

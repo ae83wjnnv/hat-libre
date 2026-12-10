@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "Playtomic:Leaderboards/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("Leaderboards", [PackageNamespace("Playtomic")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "Playtomic:Leaderboards"
+    popscope
+    initproperty        QName(PackageNamespace("Playtomic"), "Leaderboards")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("Playtomic"), "Leaderboards")
+  #include "Leaderboards.class.asasm"
+ end ; trait
+end ; script

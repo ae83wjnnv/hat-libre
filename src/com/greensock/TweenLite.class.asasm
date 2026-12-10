@@ -1,0 +1,2187 @@
+class
+ refid "com.greensock:TweenLite"
+ instance QName(PackageNamespace("com.greensock"), "TweenLite")
+  extends QName(PackageNamespace("com.greensock.core"), "TweenCore")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("com.greensock:TweenLite")
+  iinit
+   refid "com.greensock:TweenLite/instance/init"
+   param QName(PackageNamespace(""), "Object")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Object")
+   body
+    maxstack 4
+    localcount 8
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     pushnull
+     coerce              QName(PackageNamespace("com.greensock"), "TweenLite")
+     setlocal            5
+
+     getlocal0
+     getlocal2
+     getlocal3
+     constructsuper      2
+
+     getlocal1
+     pushnull
+     ifne                L16
+
+     findpropstrict      QName(PackageNamespace(""), "Error")
+     pushstring          "Cannot tween a null object."
+     constructprop       QName(PackageNamespace(""), "Error"), 1
+     throw
+
+L16:
+     getlocal0
+     getlocal1
+     initproperty        QName(PackageNamespace(""), "target")
+
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "target")
+     getlex              QName(PackageNamespace("com.greensock.core"), "TweenCore")
+     istypelate
+     dup
+     iffalse             L30
+
+     pop
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "vars")
+     getproperty         Multiname("timeScale", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     convert_b
+L30:
+     iffalse             L34
+
+     getlocal0
+     pushbyte            1
+     initproperty        QName(PackageNamespace(""), "cachedTimeScale")
+
+L34:
+     getlocal0
+     newobject           0
+     initproperty        QName(PackageNamespace(""), "propTweenLookup")
+
+     getlocal0
+     getlex              QName(PackageNamespace(""), "defaultEase")
+     initproperty        QName(ProtectedNamespace("com.greensock:TweenLite"), "_ease")
+
+     getlocal0
+     findpropstrict      QName(PackageNamespace(""), "Number")
+     getlocal3
+     getproperty         Multiname("overwrite", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     callproperty        QName(PackageNamespace(""), "Number"), 1
+     pushbyte            -1
+     greaterthan
+     not
+     dup
+     iftrue              L61
+
+     pop
+     getlex              QName(PackageNamespace(""), "overwriteManager")
+     getproperty         Multiname("enabled", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     not
+     dup
+     iffalse             L61
+
+     pop
+     getlocal3
+     getproperty         Multiname("overwrite", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     pushbyte            1
+     greaterthan
+L61:
+     iffalse             L66
+
+     getlex              QName(PackageNamespace(""), "overwriteManager")
+     getproperty         Multiname("mode", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     convert_i
+     jump                L71
+
+L66:
+     findpropstrict      QName(PackageNamespace(""), "int")
+     getlocal3
+     getproperty         Multiname("overwrite", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     callproperty        QName(PackageNamespace(""), "int"), 1
+     convert_i
+L71:
+     initproperty        QName(ProtectedNamespace("com.greensock:TweenLite"), "_overwrite")
+
+     getlex              QName(PackageNamespace(""), "masterList")
+     getlocal1
+     getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     coerce              QName(PackageNamespace(""), "Array")
+     dup
+     setlocal            4
+
+     iftrue              L85
+
+     getlex              QName(PackageNamespace(""), "masterList")
+     getlocal1
+     getlocal0
+     newarray            1
+     setproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+
+     jump                L123
+
+L85:
+     getlocal0
+     getproperty         QName(ProtectedNamespace("com.greensock:TweenLite"), "_overwrite")
+     pushbyte            1
+     ifne                L118
+
+     pushbyte            0
+     setlocal            6
+
+     getlocal            4
+     coerce_a
+     setlocal            7
+
+     jump                L108
+
+L95:
+     label
+     getlocal            7
+     getlocal            6
+     nextvalue
+     coerce              QName(PackageNamespace("com.greensock"), "TweenLite")
+     dup
+     setlocal            5
+
+     getproperty         QName(PackageNamespace(""), "gc")
+     iftrue              L108
+
+     getlocal            5
+     pushfalse
+     pushfalse
+     callpropvoid        QName(PackageNamespace(""), "setEnabled"), 2
+
+L108:
+     hasnext2            7, 6
+     iftrue              L95
+
+     kill                7
+     kill                6
+     getlex              QName(PackageNamespace(""), "masterList")
+     getlocal1
+     getlocal0
+     newarray            1
+     setproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+
+     jump                L123
+
+L118:
+     getlocal            4
+     getlocal            4
+     getproperty         QName(PackageNamespace(""), "length")
+     getlocal0
+     setproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+
+L123:
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "active")
+     convert_b
+     dup
+     iftrue              L133
+
+     pop
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "vars")
+     getproperty         Multiname("immediateRender", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     convert_b
+L133:
+     iffalse             L139
+
+     getlocal0
+     pushbyte            0
+     pushfalse
+     pushtrue
+     callpropvoid        QName(PackageNamespace(""), "renderTime"), 3
+
+L139:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait method QName(ProtectedNamespace("com.greensock:TweenLite"), "easeProxy")
+   method
+    refid "com.greensock:TweenLite/instance/com.greensock:TweenLite:easeProxy"
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "Number")
+    flag NEED_ARGUMENTS
+    body
+     maxstack 4
+     localcount 6
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("proxiedEase", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      pushnull
+      getlocal            5
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("easeParams", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "concat"), 1
+      callproperty        Multiname("apply", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")]), 2
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "renderTime") flag OVERRIDE
+   method
+    refid "com.greensock:TweenLite/instance/renderTime"
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Boolean")
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "void")
+    flag HAS_OPTIONAL
+    optional False()
+    optional False()
+    body
+     maxstack 6
+     localcount 8
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushfalse
+      setlocal            4
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      convert_d
+      setlocal            5
+
+      getlocal1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedDuration")
+      ifnge               L54
+
+      getlocal0
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedDuration")
+      dup
+      setlocal            7
+
+      setproperty         QName(PackageNamespace(""), "cachedTime")
+
+      getlocal            7
+      kill                7
+      setproperty         QName(PackageNamespace(""), "cachedTotalTime")
+
+      getlocal0
+      pushbyte            1
+      setproperty         QName(PackageNamespace(""), "ratio")
+
+      pushtrue
+      setlocal            4
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedDuration")
+      pushbyte            0
+      ifne                L53
+
+      getlocal1
+      pushbyte            0
+      equals
+      dup
+      iftrue              L40
+
+      pop
+      getlex              QName(ProtectedNamespace("com.greensock.core:TweenCore"), "_rawPrevTime")
+      pushbyte            0
+      lessthan
+L40:
+      dup
+      iffalse             L47
+
+      pop
+      getlex              QName(ProtectedNamespace("com.greensock.core:TweenCore"), "_rawPrevTime")
+      getlocal1
+      equals
+      not
+L47:
+      iffalse             L50
+
+      pushtrue
+      setlocal3
+
+L50:
+      findproperty        QName(ProtectedNamespace("com.greensock.core:TweenCore"), "_rawPrevTime")
+      getlocal1
+      initproperty        QName(ProtectedNamespace("com.greensock.core:TweenCore"), "_rawPrevTime")
+
+L53:
+      jump                L124
+
+L54:
+      getlocal1
+      pushbyte            0
+      ifnle               L106
+
+      getlocal0
+      getlocal0
+      getlocal0
+      pushbyte            0
+      dup
+      setlocal            7
+
+      setproperty         QName(PackageNamespace(""), "ratio")
+
+      getlocal            7
+      kill                7
+      dup
+      setlocal            7
+
+      setproperty         QName(PackageNamespace(""), "cachedTime")
+
+      getlocal            7
+      kill                7
+      setproperty         QName(PackageNamespace(""), "cachedTotalTime")
+
+      getlocal1
+      pushbyte            0
+      ifnlt               L92
+
+      getlocal0
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "active")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedDuration")
+      pushbyte            0
+      ifne                L92
+
+      getlex              QName(ProtectedNamespace("com.greensock.core:TweenCore"), "_rawPrevTime")
+      pushbyte            0
+      ifnge               L89
+
+      pushtrue
+      setlocal3
+
+      pushtrue
+      setlocal            4
+
+L89:
+      findproperty        QName(ProtectedNamespace("com.greensock.core:TweenCore"), "_rawPrevTime")
+      getlocal1
+      initproperty        QName(ProtectedNamespace("com.greensock.core:TweenCore"), "_rawPrevTime")
+
+L92:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedReversed")
+      convert_b
+      dup
+      iffalse             L102
+
+      pop
+      getlocal            5
+      pushbyte            0
+      equals
+      not
+L102:
+      iffalse             L105
+
+      pushtrue
+      setlocal            4
+
+L105:
+      jump                L124
+
+L106:
+      getlocal0
+      getlocal0
+      getlocal1
+      dup
+      setlocal            7
+
+      setproperty         QName(PackageNamespace(""), "cachedTime")
+
+      getlocal            7
+      kill                7
+      setproperty         QName(PackageNamespace(""), "cachedTotalTime")
+
+      getlocal0
+      getlocal0
+      getlocal1
+      pushbyte            0
+      pushbyte            1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedDuration")
+      callproperty        QName(ProtectedNamespace("com.greensock:TweenLite"), "_ease"), 4
+      setproperty         QName(PackageNamespace(""), "ratio")
+
+L124:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      getlocal            5
+      equals
+      dup
+      iffalse             L133
+
+      pop
+      getlocal3
+      not
+L133:
+      iffalse             L135
+
+      returnvoid
+
+L135:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "initted")
+      iftrue              L159
+
+      getlocal0
+      callpropvoid        QName(ProtectedNamespace("com.greensock:TweenLite"), "init"), 0
+
+      getlocal            4
+      not
+      dup
+      iffalse             L148
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      convert_b
+L148:
+      iffalse             L159
+
+      getlocal0
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      pushbyte            0
+      pushbyte            1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedDuration")
+      callproperty        QName(ProtectedNamespace("com.greensock:TweenLite"), "_ease"), 4
+      setproperty         QName(PackageNamespace(""), "ratio")
+
+L159:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "active")
+      not
+      dup
+      iffalse             L168
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPaused")
+      not
+L168:
+      iffalse             L172
+
+      getlocal0
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "active")
+
+L172:
+      getlocal            5
+      pushbyte            0
+      equals
+      coerce_a
+      dup
+      iffalse             L183
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onStart", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      coerce_a
+L183:
+      coerce_a
+      convert_b
+      dup
+      iffalse             L202
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      pushbyte            0
+      equals
+      not
+      dup
+      iftrue              L200
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedDuration")
+      pushbyte            0
+      equals
+L200:
+      coerce_a
+      convert_b
+L202:
+      dup
+      iffalse             L207
+
+      pop
+      getlocal2
+      not
+L207:
+      iffalse             L216
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onStart", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      pushnull
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onStartParams", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      callpropvoid        Multiname("apply", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")]), 2
+
+L216:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      coerce              QName(PackageNamespace("com.greensock.core"), "PropTween")
+      setlocal            6
+
+      jump                L239
+
+L221:
+      label
+      getlocal            6
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal            6
+      getproperty         QName(PackageNamespace(""), "property")
+      getlocal            6
+      getproperty         QName(PackageNamespace(""), "start")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "ratio")
+      getlocal            6
+      getproperty         QName(PackageNamespace(""), "change")
+      multiply
+      add
+      setproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+
+      getlocal            6
+      getproperty         QName(PackageNamespace(""), "nextNode")
+      coerce              QName(PackageNamespace("com.greensock.core"), "PropTween")
+      setlocal            6
+
+L239:
+      getlocal            6
+      iftrue              L221
+
+      getlex              QName(ProtectedNamespace("com.greensock.core:TweenCore"), "_hasUpdate")
+      convert_b
+      dup
+      iffalse             L248
+
+      pop
+      getlocal2
+      not
+L248:
+      iffalse             L257
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onUpdate", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      pushnull
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onUpdateParams", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      callpropvoid        Multiname("apply", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")]), 2
+
+L257:
+      getlocal            4
+      convert_b
+      dup
+      iffalse             L265
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "gc")
+      not
+L265:
+      iffalse             L284
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock:TweenLite"), "_hasPlugins")
+      convert_b
+      dup
+      iffalse             L275
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      convert_b
+L275:
+      iffalse             L280
+
+      findpropstrict      QName(PackageNamespace(""), "onPluginEvent")
+      pushstring          "onComplete"
+      getlocal0
+      callpropvoid        QName(PackageNamespace(""), "onPluginEvent"), 2
+
+L280:
+      findpropstrict      QName(PackageNamespace(""), "complete")
+      pushtrue
+      getlocal2
+      callpropvoid        QName(PackageNamespace(""), "complete"), 2
+
+L284:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(ProtectedNamespace("com.greensock:TweenLite"), "_hasPlugins") type QName(PackageNamespace(""), "Boolean") end
+  trait method QName(PackageNamespace(""), "setEnabled") flag OVERRIDE
+   method
+    refid "com.greensock:TweenLite/instance/setEnabled"
+    param QName(PackageNamespace(""), "Boolean")
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "Boolean")
+    flag HAS_OPTIONAL
+    optional False()
+    body
+     maxstack 3
+     localcount 4
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal3
+
+      getlocal1
+      iffalse             L29
+
+      getlex              QName(PackageNamespace("com.greensock"), "TweenLite")
+      getproperty         QName(PackageNamespace(""), "masterList")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "target")
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal3
+
+      getlocal3
+      iftrue              L24
+
+      getlex              QName(PackageNamespace("com.greensock"), "TweenLite")
+      getproperty         QName(PackageNamespace(""), "masterList")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal0
+      newarray            1
+      setproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+
+      jump                L29
+
+L24:
+      getlocal3
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "length")
+      getlocal0
+      setproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+
+L29:
+      getlocal0
+      getlocal1
+      getlocal2
+      callsupervoid       QName(PackageNamespace(""), "setEnabled"), 2
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock:TweenLite"), "_notifyPluginsOfEnabled")
+      convert_b
+      dup
+      iffalse             L42
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      convert_b
+L42:
+      iffalse             L54
+
+      findpropstrict      QName(PackageNamespace(""), "onPluginEvent")
+      getlocal1
+      iffalse             L49
+
+      pushstring          "onEnable"
+      coerce_a
+      jump                L51
+
+L49:
+      pushstring          "onDisable"
+      coerce_a
+L51:
+      getlocal0
+      callproperty        QName(PackageNamespace(""), "onPluginEvent"), 2
+      returnvalue
+
+L54:
+      pushfalse
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "propTweenLookup") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(PackageNamespace(""), "cachedPT1") type QName(PackageNamespace("com.greensock.core"), "PropTween") end
+  trait slot QName(ProtectedNamespace("com.greensock:TweenLite"), "_overwrite") type QName(PackageNamespace(""), "int") end
+  trait slot QName(ProtectedNamespace("com.greensock:TweenLite"), "_ease") type QName(PackageNamespace(""), "Function") end
+  trait method QName(ProtectedNamespace("com.greensock:TweenLite"), "init")
+   method
+    refid "com.greensock:TweenLite/instance/com.greensock:TweenLite:init"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 9
+     localcount 10
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce_s
+      setlocal1
+
+      pushbyte            0
+      setlocal2
+
+      pushundefined
+      coerce_a
+      setlocal3
+
+      pushfalse
+      setlocal            4
+
+      pushnull
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal            5
+
+      pushnull
+      coerce              QName(PackageNamespace("com.greensock.core"), "PropTween")
+      setlocal            6
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onInit", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      iffalse             L30
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onInit", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      pushnull
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onInitParams", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      callpropvoid        Multiname("apply", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")]), 2
+
+L30:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("ease", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      typeof
+      pushstring          "function"
+      ifne                L41
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("ease", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      initproperty        QName(ProtectedNamespace("com.greensock:TweenLite"), "_ease")
+
+L41:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("easeParams", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      iffalse             L54
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock:TweenLite"), "_ease")
+      setproperty         Multiname("proxiedEase", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+
+      getlocal0
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock:TweenLite"), "easeProxy")
+      initproperty        QName(ProtectedNamespace("com.greensock:TweenLite"), "_ease")
+
+L54:
+      getlocal0
+      pushnull
+      setproperty         QName(PackageNamespace(""), "cachedPT1")
+
+      getlocal0
+      newobject           0
+      setproperty         QName(PackageNamespace(""), "propTweenLookup")
+
+      pushbyte            0
+      setlocal            7
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      coerce_a
+      setlocal            8
+
+      jump                L257
+
+L67:
+      label
+      getlocal            8
+      getlocal            7
+      nextname
+      coerce_s
+      setlocal1
+
+      getlocal1
+      getlex              QName(StaticProtectedNs("com.greensock:TweenLite"), "_reservedProps")
+      in
+      dup
+      iffalse             L90
+
+      pop
+      getlocal1
+      pushstring          "timeScale"
+      equals
+      dup
+      iffalse             L89
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "target")
+      getlex              QName(PackageNamespace("com.greensock.core"), "TweenCore")
+      istypelate
+L89:
+      not
+L90:
+      iffalse             L92
+
+      jump                L257
+
+L92:
+      getlocal1
+      getlex              QName(PackageNamespace(""), "plugins")
+      in
+      dup
+      iffalse             L119
+
+      pop
+      getlex              QName(PackageNamespace(""), "plugins")
+      getlocal1
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      getlex              QName(PackageNamespace(""), "Class")
+      astypelate
+      construct           0
+      dup
+      setlocal            9
+
+      coerce_a
+      setlocal3
+
+      getlocal            9
+      kill                9
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getlocal1
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      getlocal0
+      callproperty        Multiname("onInitTween", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")]), 3
+      convert_b
+L119:
+      iffalse             L207
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("com.greensock.core"), "PropTween")
+      getlocal3
+      pushstring          "changeFactor"
+      pushbyte            0
+      pushbyte            1
+      getlocal3
+      getproperty         Multiname("overwriteProps", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      getproperty         Multiname("length", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      pushbyte            1
+      ifne                L137
+
+      getlocal3
+      getproperty         Multiname("overwriteProps", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      coerce_s
+      jump                L138
+
+L137:
+      pushstring          "_MULTIPLE_"
+L138:
+      pushtrue
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      constructprop       QName(PackageNamespace("com.greensock.core"), "PropTween"), 7
+      setproperty         QName(PackageNamespace(""), "cachedPT1")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      getproperty         QName(PackageNamespace(""), "name")
+      pushstring          "_MULTIPLE_"
+      ifne                L172
+
+      getlocal3
+      getproperty         Multiname("overwriteProps", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      getproperty         Multiname("length", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      convert_i
+      setlocal2
+
+      jump                L164
+
+L154:
+      label
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "propTweenLookup")
+      getlocal3
+      getproperty         Multiname("overwriteProps", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      setproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+
+L164:
+      getlocal2
+      decrement_i
+      dup
+      convert_i
+      setlocal2
+
+      pushbyte            -1
+      ifgt                L154
+
+      jump                L180
+
+L172:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "propTweenLookup")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      getproperty         QName(PackageNamespace(""), "name")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      setproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+
+L180:
+      getlocal3
+      getproperty         Multiname("priority", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      iffalse             L190
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      getlocal3
+      getproperty         Multiname("priority", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      setproperty         QName(PackageNamespace(""), "priority")
+
+      pushtrue
+      setlocal            4
+
+L190:
+      getlocal3
+      getproperty         Multiname("onDisable", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      convert_b
+      dup
+      iftrue              L199
+
+      pop
+      getlocal3
+      getproperty         Multiname("onEnable", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      convert_b
+L199:
+      iffalse             L203
+
+      getlocal0
+      pushtrue
+      initproperty        QName(ProtectedNamespace("com.greensock:TweenLite"), "_notifyPluginsOfEnabled")
+
+L203:
+      getlocal0
+      pushtrue
+      initproperty        QName(ProtectedNamespace("com.greensock:TweenLite"), "_hasPlugins")
+
+      jump                L257
+
+L207:
+      getlocal0
+      findpropstrict      QName(PackageNamespace("com.greensock.core"), "PropTween")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal1
+      findpropstrict      QName(PackageNamespace(""), "Number")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal1
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      callproperty        QName(PackageNamespace(""), "Number"), 1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getlocal1
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      typeof
+      pushstring          "number"
+      ifne                L238
+
+      findpropstrict      QName(PackageNamespace(""), "Number")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getlocal1
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      callproperty        QName(PackageNamespace(""), "Number"), 1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal1
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      subtract
+      convert_d
+      jump                L245
+
+L238:
+      findpropstrict      QName(PackageNamespace(""), "Number")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getlocal1
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      callproperty        QName(PackageNamespace(""), "Number"), 1
+      convert_d
+L245:
+      getlocal1
+      pushfalse
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      constructprop       QName(PackageNamespace("com.greensock.core"), "PropTween"), 7
+      setproperty         QName(PackageNamespace(""), "cachedPT1")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "propTweenLookup")
+      getlocal1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      setproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+
+L257:
+      hasnext2            8, 7
+      iftrue              L67
+
+      kill                8
+      kill                7
+      getlocal            4
+      iffalse             L267
+
+      findpropstrict      QName(PackageNamespace(""), "onPluginEvent")
+      pushstring          "onInitAllProps"
+      getlocal0
+      callpropvoid        QName(PackageNamespace(""), "onPluginEvent"), 2
+
+L267:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("runBackwards", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      iffalse             L295
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      coerce              QName(PackageNamespace("com.greensock.core"), "PropTween")
+      setlocal            6
+
+      jump                L293
+
+L276:
+      label
+      getlocal            6
+      getlocal            6
+      getproperty         QName(PackageNamespace(""), "start")
+      getlocal            6
+      getproperty         QName(PackageNamespace(""), "change")
+      add
+      setproperty         QName(PackageNamespace(""), "start")
+
+      getlocal            6
+      getlocal            6
+      getproperty         QName(PackageNamespace(""), "change")
+      negate
+      setproperty         QName(PackageNamespace(""), "change")
+
+      getlocal            6
+      getproperty         QName(PackageNamespace(""), "nextNode")
+      coerce              QName(PackageNamespace("com.greensock.core"), "PropTween")
+      setlocal            6
+
+L293:
+      getlocal            6
+      iftrue              L276
+
+L295:
+      findproperty        QName(ProtectedNamespace("com.greensock.core:TweenCore"), "_hasUpdate")
+      findpropstrict      QName(PackageNamespace(""), "Boolean")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onUpdate", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      pushnull
+      equals
+      not
+      callproperty        QName(PackageNamespace(""), "Boolean"), 1
+      initproperty        QName(ProtectedNamespace("com.greensock.core:TweenCore"), "_hasUpdate")
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock:TweenLite"), "_overwrittenProps")
+      iffalse             L320
+
+      getlocal0
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock:TweenLite"), "_overwrittenProps")
+      callpropvoid        QName(PackageNamespace(""), "killVars"), 1
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      pushnull
+      ifne                L320
+
+      getlocal0
+      pushfalse
+      pushfalse
+      callpropvoid        QName(PackageNamespace(""), "setEnabled"), 2
+
+L320:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock:TweenLite"), "_overwrite")
+      pushbyte            1
+      greaterthan
+      coerce_a
+      dup
+      iffalse             L331
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      coerce_a
+L331:
+      coerce_a
+      convert_b
+      dup
+      iffalse             L348
+
+      pop
+      getlex              QName(PackageNamespace(""), "masterList")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "target")
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      dup
+      setlocal            7
+
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal            5
+
+      getlocal            7
+      kill                7
+      coerce_a
+      convert_b
+L348:
+      dup
+      iffalse             L355
+
+      pop
+      getlocal            5
+      getproperty         QName(PackageNamespace(""), "length")
+      pushbyte            1
+      greaterthan
+L355:
+      iffalse             L367
+
+      getlex              QName(PackageNamespace(""), "overwriteManager")
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "propTweenLookup")
+      getlocal            5
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock:TweenLite"), "_overwrite")
+      callproperty        Multiname("manageOverwrites", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")]), 4
+      iffalse             L367
+
+      getlocal0
+      callpropvoid        QName(ProtectedNamespace("com.greensock:TweenLite"), "init"), 0
+
+L367:
+      getlocal0
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "initted")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "target") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(PackageNamespace(""), "ratio") type QName(PackageNamespace(""), "Number") value Integer(0) end
+  trait slot QName(ProtectedNamespace("com.greensock:TweenLite"), "_overwrittenProps") type QName(PackageNamespace(""), "Object") end
+  trait method QName(PackageNamespace(""), "killVars")
+   method
+    refid "com.greensock:TweenLite/instance/killVars"
+    param QName(PackageNamespace(""), "Object")
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "Boolean")
+    flag HAS_OPTIONAL
+    optional True()
+    body
+     maxstack 3
+     localcount 8
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce_s
+      setlocal3
+
+      pushnull
+      coerce              QName(PackageNamespace("com.greensock.core"), "PropTween")
+      setlocal            4
+
+      pushfalse
+      setlocal            5
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock:TweenLite"), "_overwrittenProps")
+      pushnull
+      ifne                L17
+
+      getlocal0
+      newobject           0
+      initproperty        QName(ProtectedNamespace("com.greensock:TweenLite"), "_overwrittenProps")
+
+L17:
+      pushbyte            0
+      setlocal            6
+
+      getlocal1
+      coerce_a
+      setlocal            7
+
+      jump                L153
+
+L23:
+      label
+      getlocal            7
+      getlocal            6
+      nextname
+      coerce_s
+      setlocal3
+
+      getlocal3
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "propTweenLookup")
+      in
+      iffalse             L137
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "propTweenLookup")
+      getlocal3
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      coerce              QName(PackageNamespace("com.greensock.core"), "PropTween")
+      dup
+      setlocal            4
+
+      getproperty         QName(PackageNamespace(""), "isPlugin")
+      convert_b
+      dup
+      iffalse             L50
+
+      pop
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "name")
+      pushstring          "_MULTIPLE_"
+      equals
+L50:
+      iffalse             L83
+
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal1
+      callpropvoid        Multiname("killProps", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")]), 1
+
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "target")
+      getproperty         Multiname("overwriteProps", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      getproperty         Multiname("length", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      pushbyte            0
+      ifne                L64
+
+      getlocal            4
+      pushstring          ""
+      setproperty         QName(PackageNamespace(""), "name")
+
+L64:
+      getlocal3
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "target")
+      getproperty         Multiname("propName", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      equals
+      not
+      dup
+      iftrue              L77
+
+      pop
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "name")
+      pushstring          ""
+      equals
+L77:
+      iffalse             L83
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "propTweenLookup")
+      getlocal3
+      deleteproperty      MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      pop
+L83:
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "name")
+      pushstring          "_MULTIPLE_"
+      ifeq                L137
+
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "nextNode")
+      iffalse             L95
+
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "nextNode")
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "prevNode")
+      setproperty         QName(PackageNamespace(""), "prevNode")
+
+L95:
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "prevNode")
+      iffalse             L104
+
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "prevNode")
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "nextNode")
+      setproperty         QName(PackageNamespace(""), "nextNode")
+
+      jump                L112
+
+L104:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      getlocal            4
+      ifne                L112
+
+      getlocal0
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "nextNode")
+      setproperty         QName(PackageNamespace(""), "cachedPT1")
+
+L112:
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "isPlugin")
+      convert_b
+      dup
+      iffalse             L122
+
+      pop
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "target")
+      getproperty         Multiname("onDisable", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      convert_b
+L122:
+      iffalse             L132
+
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "target")
+      callpropvoid        Multiname("onDisable", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")]), 0
+
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "target")
+      getproperty         Multiname("activeDisable", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      iffalse             L132
+
+      pushtrue
+      setlocal            5
+
+L132:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "propTweenLookup")
+      getlocal3
+      deleteproperty      MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+      pop
+L137:
+      getlocal2
+      convert_b
+      dup
+      iffalse             L147
+
+      pop
+      getlocal1
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock:TweenLite"), "_overwrittenProps")
+      equals
+      not
+L147:
+      iffalse             L153
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock:TweenLite"), "_overwrittenProps")
+      getlocal3
+      pushbyte            1
+      setproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+
+L153:
+      hasnext2            7, 6
+      iftrue              L23
+
+      kill                7
+      kill                6
+      getlocal            5
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(ProtectedNamespace("com.greensock:TweenLite"), "_notifyPluginsOfEnabled") type QName(PackageNamespace(""), "Boolean") end
+  trait method QName(PackageNamespace(""), "invalidate") flag OVERRIDE
+   method
+    refid "com.greensock:TweenLite/instance/invalidate"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 6
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock:TweenLite"), "_notifyPluginsOfEnabled")
+      convert_b
+      dup
+      iffalse             L11
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedPT1")
+      convert_b
+L11:
+      iffalse             L16
+
+      findpropstrict      QName(PackageNamespace(""), "onPluginEvent")
+      pushstring          "onDisable"
+      getlocal0
+      callpropvoid        QName(PackageNamespace(""), "onPluginEvent"), 2
+
+L16:
+      getlocal0
+      pushnull
+      setproperty         QName(PackageNamespace(""), "cachedPT1")
+
+      getlocal0
+      pushnull
+      initproperty        QName(ProtectedNamespace("com.greensock:TweenLite"), "_overwrittenProps")
+
+      findproperty        QName(ProtectedNamespace("com.greensock.core:TweenCore"), "_hasUpdate")
+      getlocal0
+      getlocal0
+      getlocal0
+      pushfalse
+      dup
+      setlocal1
+
+      initproperty        QName(ProtectedNamespace("com.greensock:TweenLite"), "_notifyPluginsOfEnabled")
+
+      getlocal1
+      kill                1
+      dup
+      setlocal1
+
+      setproperty         QName(PackageNamespace(""), "active")
+
+      getlocal1
+      kill                1
+      dup
+      setlocal1
+
+      setproperty         QName(PackageNamespace(""), "initted")
+
+      getlocal1
+      kill                1
+      initproperty        QName(ProtectedNamespace("com.greensock.core:TweenCore"), "_hasUpdate")
+
+      getlocal0
+      newobject           0
+      setproperty         QName(PackageNamespace(""), "propTweenLookup")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "com.greensock:TweenLite/class/init"
+  body
+   maxstack 69
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findproperty        QName(PackageNamespace(""), "version")
+    pushdouble          11.63
+    initproperty        QName(PackageNamespace(""), "version")
+
+    findproperty        QName(PackageNamespace(""), "plugins")
+    newobject           0
+    setproperty         QName(PackageNamespace(""), "plugins")
+
+    findproperty        QName(PackageNamespace(""), "fastEaseLookup")
+    findpropstrict      QName(PackageNamespace("flash.utils"), "Dictionary")
+    pushfalse
+    constructprop       QName(PackageNamespace("flash.utils"), "Dictionary"), 1
+    setproperty         QName(PackageNamespace(""), "fastEaseLookup")
+
+    findproperty        QName(PackageNamespace(""), "killDelayedCallsTo")
+    getlocal0
+    getproperty         QName(PackageNamespace(""), "killTweensOf")
+    setproperty         QName(PackageNamespace(""), "killDelayedCallsTo")
+
+    findproperty        QName(PackageNamespace(""), "defaultEase")
+    getlocal0
+    getproperty         QName(StaticProtectedNs("com.greensock:TweenLite"), "easeOut")
+    setproperty         QName(PackageNamespace(""), "defaultEase")
+
+    findproperty        QName(PackageNamespace(""), "masterList")
+    findpropstrict      QName(PackageNamespace("flash.utils"), "Dictionary")
+    pushfalse
+    constructprop       QName(PackageNamespace("flash.utils"), "Dictionary"), 1
+    setproperty         QName(PackageNamespace(""), "masterList")
+
+    findproperty        QName(PrivateNamespace(null, "com.greensock:TweenLite#0"), "_shape")
+    findpropstrict      QName(PackageNamespace("flash.display"), "Shape")
+    constructprop       QName(PackageNamespace("flash.display"), "Shape"), 0
+    setproperty         QName(PrivateNamespace(null, "com.greensock:TweenLite#0"), "_shape")
+
+    findproperty        QName(StaticProtectedNs("com.greensock:TweenLite"), "_reservedProps")
+    pushstring          "ease"
+    pushbyte            1
+    pushstring          "delay"
+    pushbyte            1
+    pushstring          "overwrite"
+    pushbyte            1
+    pushstring          "onComplete"
+    pushbyte            1
+    pushstring          "onCompleteParams"
+    pushbyte            1
+    pushstring          "useFrames"
+    pushbyte            1
+    pushstring          "runBackwards"
+    pushbyte            1
+    pushstring          "startAt"
+    pushbyte            1
+    pushstring          "onUpdate"
+    pushbyte            1
+    pushstring          "onUpdateParams"
+    pushbyte            1
+    pushstring          "onStart"
+    pushbyte            1
+    pushstring          "onStartParams"
+    pushbyte            1
+    pushstring          "onInit"
+    pushbyte            1
+    pushstring          "onInitParams"
+    pushbyte            1
+    pushstring          "onReverseComplete"
+    pushbyte            1
+    pushstring          "onReverseCompleteParams"
+    pushbyte            1
+    pushstring          "onRepeat"
+    pushbyte            1
+    pushstring          "onRepeatParams"
+    pushbyte            1
+    pushstring          "proxiedEase"
+    pushbyte            1
+    pushstring          "easeParams"
+    pushbyte            1
+    pushstring          "yoyo"
+    pushbyte            1
+    pushstring          "onCompleteListener"
+    pushbyte            1
+    pushstring          "onUpdateListener"
+    pushbyte            1
+    pushstring          "onStartListener"
+    pushbyte            1
+    pushstring          "onReverseCompleteListener"
+    pushbyte            1
+    pushstring          "onRepeatListener"
+    pushbyte            1
+    pushstring          "orientToBezier"
+    pushbyte            1
+    pushstring          "timeScale"
+    pushbyte            1
+    pushstring          "immediateRender"
+    pushbyte            1
+    pushstring          "repeat"
+    pushbyte            1
+    pushstring          "repeatDelay"
+    pushbyte            1
+    pushstring          "timeline"
+    pushbyte            1
+    pushstring          "data"
+    pushbyte            1
+    pushstring          "paused"
+    pushbyte            1
+    newobject           34
+    setproperty         QName(StaticProtectedNs("com.greensock:TweenLite"), "_reservedProps")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait slot QName(PackageNamespace(""), "rootTimeline") slotid 9 type QName(PackageNamespace("com.greensock.core"), "SimpleTimeline") end
+ trait slot QName(PackageNamespace(""), "fastEaseLookup") slotid 3 type QName(PackageNamespace("flash.utils"), "Dictionary") end
+ trait slot QName(PackageNamespace(""), "onPluginEvent") slotid 4 type QName(PackageNamespace(""), "Function") end
+ trait slot QName(PackageNamespace(""), "rootFramesTimeline") slotid 10 type QName(PackageNamespace("com.greensock.core"), "SimpleTimeline") end
+ trait slot QName(PackageNamespace(""), "defaultEase") slotid 6 type QName(PackageNamespace(""), "Function") end
+ trait method QName(PackageNamespace(""), "initClass") flag FINAL dispid 3
+  method
+   refid "com.greensock:TweenLite/class/initClass"
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 6
+    localcount 1
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     findproperty        QName(PackageNamespace(""), "rootFrame")
+     pushbyte            0
+     setproperty         QName(PackageNamespace(""), "rootFrame")
+
+     findproperty        QName(PackageNamespace(""), "rootTimeline")
+     findpropstrict      QName(PackageNamespace("com.greensock.core"), "SimpleTimeline")
+     pushnull
+     constructprop       QName(PackageNamespace("com.greensock.core"), "SimpleTimeline"), 1
+     setproperty         QName(PackageNamespace(""), "rootTimeline")
+
+     findproperty        QName(PackageNamespace(""), "rootFramesTimeline")
+     findpropstrict      QName(PackageNamespace("com.greensock.core"), "SimpleTimeline")
+     pushnull
+     constructprop       QName(PackageNamespace("com.greensock.core"), "SimpleTimeline"), 1
+     setproperty         QName(PackageNamespace(""), "rootFramesTimeline")
+
+     getlex              QName(PackageNamespace(""), "rootTimeline")
+     findpropstrict      QName(PackageNamespace("flash.utils"), "getTimer")
+     callproperty        QName(PackageNamespace("flash.utils"), "getTimer"), 0
+     pushdouble          0.001
+     multiply
+     setproperty         QName(PackageNamespace(""), "cachedStartTime")
+
+     getlex              QName(PackageNamespace(""), "rootFramesTimeline")
+     getlex              QName(PackageNamespace(""), "rootFrame")
+     setproperty         QName(PackageNamespace(""), "cachedStartTime")
+
+     getlex              QName(PackageNamespace(""), "rootTimeline")
+     pushtrue
+     setproperty         QName(PackageNamespace(""), "autoRemoveChildren")
+
+     getlex              QName(PackageNamespace(""), "rootFramesTimeline")
+     pushtrue
+     setproperty         QName(PackageNamespace(""), "autoRemoveChildren")
+
+     getlex              QName(PrivateNamespace(null, "com.greensock:TweenLite#0"), "_shape")
+     getlex              QName(PackageNamespace("flash.events"), "Event")
+     getproperty         QName(PackageNamespace(""), "ENTER_FRAME")
+     getlex              QName(StaticProtectedNs("com.greensock:TweenLite"), "updateAll")
+     pushfalse
+     pushbyte            0
+     pushtrue
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 5
+
+     getlex              QName(PackageNamespace(""), "overwriteManager")
+     pushnull
+     ifne                L48
+
+     findproperty        QName(PackageNamespace(""), "overwriteManager")
+     pushstring          "mode"
+     pushbyte            1
+     pushstring          "enabled"
+     pushfalse
+     newobject           2
+     setproperty         QName(PackageNamespace(""), "overwriteManager")
+
+L48:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait const QName(PackageNamespace(""), "version") slotid 1 type QName(PackageNamespace(""), "Number") value Double(11.63) end
+ trait slot QName(PackageNamespace(""), "plugins") slotid 2 type QName(PackageNamespace(""), "Object") end
+ trait method QName(PackageNamespace(""), "killTweensOf") flag FINAL dispid 8
+  method
+   refid "com.greensock:TweenLite/class/killTweensOf"
+   param QName(PackageNamespace(""), "Object")
+   param QName(PackageNamespace(""), "Boolean")
+   param QName(PackageNamespace(""), "Object")
+   returns QName(PackageNamespace(""), "void")
+   flag HAS_OPTIONAL
+   optional False()
+   optional Null()
+   body
+    maxstack 3
+    localcount 7
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     pushnull
+     coerce              QName(PackageNamespace(""), "Array")
+     setlocal            4
+
+     pushbyte            0
+     setlocal            5
+
+     pushnull
+     coerce              QName(PackageNamespace("com.greensock"), "TweenLite")
+     setlocal            6
+
+     getlocal1
+     getlex              QName(PackageNamespace(""), "masterList")
+     in
+     iffalse             L80
+
+     getlex              QName(PackageNamespace(""), "masterList")
+     getlocal1
+     getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     coerce              QName(PackageNamespace(""), "Array")
+     dup
+     setlocal            4
+
+     getproperty         QName(PackageNamespace(""), "length")
+     convert_i
+     setlocal            5
+
+     jump                L66
+
+L24:
+     label
+     getlocal            4
+     getlocal            5
+     getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     coerce              QName(PackageNamespace("com.greensock"), "TweenLite")
+     dup
+     setlocal            6
+
+     getproperty         QName(PackageNamespace(""), "gc")
+     iftrue              L66
+
+     getlocal2
+     iffalse             L39
+
+     getlocal            6
+     pushfalse
+     pushfalse
+     callpropvoid        QName(PackageNamespace(""), "complete"), 2
+
+L39:
+     getlocal3
+     pushnull
+     ifeq                L45
+
+     getlocal            6
+     getlocal3
+     callpropvoid        QName(PackageNamespace(""), "killVars"), 1
+
+L45:
+     getlocal3
+     pushnull
+     equals
+     dup
+     iftrue              L61
+
+     pop
+     getlocal            6
+     getproperty         QName(PackageNamespace(""), "cachedPT1")
+     pushnull
+     equals
+     dup
+     iffalse             L61
+
+     pop
+     getlocal            6
+     getproperty         QName(PackageNamespace(""), "initted")
+     convert_b
+L61:
+     iffalse             L66
+
+     getlocal            6
+     pushfalse
+     pushfalse
+     callpropvoid        QName(PackageNamespace(""), "setEnabled"), 2
+
+L66:
+     getlocal            5
+     decrement_i
+     dup
+     convert_i
+     setlocal            5
+
+     pushbyte            -1
+     ifgt                L24
+
+     getlocal3
+     pushnull
+     ifne                L80
+
+     getlex              QName(PackageNamespace(""), "masterList")
+     getlocal1
+     deleteproperty      MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     pop
+L80:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait slot QName(PackageNamespace(""), "masterList") slotid 11 type QName(PackageNamespace("flash.utils"), "Dictionary") end
+ trait slot QName(PackageNamespace(""), "overwriteManager") slotid 7 type QName(PackageNamespace(""), "Object") end
+ trait method QName(PackageNamespace(""), "from") flag FINAL dispid 5
+  method
+   refid "com.greensock:TweenLite/class/from"
+   param QName(PackageNamespace(""), "Object")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Object")
+   returns QName(PackageNamespace("com.greensock"), "TweenLite")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     getlocal3
+     getproperty         Multiname("isGSVars", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     iffalse             L9
+
+     getlocal3
+     getproperty         Multiname("vars", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     coerce              QName(PackageNamespace(""), "Object")
+     setlocal3
+
+L9:
+     getlocal3
+     pushtrue
+     setproperty         Multiname("runBackwards", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+
+     pushstring          "immediateRender"
+     getlocal3
+     in
+     iftrue              L19
+
+     getlocal3
+     pushtrue
+     setproperty         Multiname("immediateRender", [PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+
+L19:
+     getlocal0
+     getlocal1
+     getlocal2
+     getlocal3
+     construct           3
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait slot QName(PackageNamespace(""), "rootFrame") slotid 8 type QName(PackageNamespace(""), "Number") end
+ trait slot QName(PackageNamespace(""), "killDelayedCallsTo") slotid 5 type QName(PackageNamespace(""), "Function") end
+ trait method QName(StaticProtectedNs("com.greensock:TweenLite"), "easeOut") flag FINAL dispid 9
+  method
+   refid "com.greensock:TweenLite/class/com.greensock:TweenLite:easeOut"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 4
+    localcount 6
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     pushbyte            1
+     dup
+     getlocal1
+     getlocal            4
+     divide
+     subtract
+     dup
+     setlocal            5
+
+     convert_d
+     setlocal1
+
+     getlocal            5
+     kill                5
+     getlocal1
+     multiply
+     subtract
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "delayedCall") flag FINAL dispid 6
+  method
+   refid "com.greensock:TweenLite/class/delayedCall"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Function")
+   param QName(PackageNamespace(""), "Array")
+   param QName(PackageNamespace(""), "Boolean")
+   returns QName(PackageNamespace("com.greensock"), "TweenLite")
+   flag HAS_OPTIONAL
+   optional Null()
+   optional False()
+   body
+    maxstack 15
+    localcount 5
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     getlocal2
+     pushbyte            0
+     pushstring          "delay"
+     getlocal1
+     pushstring          "onComplete"
+     getlocal2
+     pushstring          "onCompleteParams"
+     getlocal3
+     pushstring          "immediateRender"
+     pushfalse
+     pushstring          "useFrames"
+     getlocal            4
+     pushstring          "overwrite"
+     pushbyte            0
+     newobject           6
+     construct           3
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait slot QName(PrivateNamespace(null, "com.greensock:TweenLite#0"), "_shape") slotid 12 type QName(PackageNamespace("flash.display"), "Shape") end
+ trait slot QName(StaticProtectedNs("com.greensock:TweenLite"), "_reservedProps") slotid 13 type QName(PackageNamespace(""), "Object") end
+ trait method QName(StaticProtectedNs("com.greensock:TweenLite"), "updateAll") flag FINAL dispid 7
+  method
+   refid "com.greensock:TweenLite/class/com.greensock:TweenLite:updateAll"
+   param QName(PackageNamespace("flash.events"), "Event")
+   returns QName(PackageNamespace(""), "void")
+   flag HAS_OPTIONAL
+   optional Null()
+   body
+    maxstack 4
+    localcount 8
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     pushnull
+     coerce              QName(PackageNamespace("flash.utils"), "Dictionary")
+     setlocal2
+
+     pushnull
+     coerce              QName(PackageNamespace(""), "Object")
+     setlocal3
+
+     pushnull
+     coerce              QName(PackageNamespace(""), "Array")
+     setlocal            4
+
+     pushbyte            0
+     setlocal            5
+
+     getlex              QName(PackageNamespace(""), "rootTimeline")
+     findpropstrict      QName(PackageNamespace("flash.utils"), "getTimer")
+     callproperty        QName(PackageNamespace("flash.utils"), "getTimer"), 0
+     pushdouble          0.001
+     multiply
+     getlex              QName(PackageNamespace(""), "rootTimeline")
+     getproperty         QName(PackageNamespace(""), "cachedStartTime")
+     subtract
+     getlex              QName(PackageNamespace(""), "rootTimeline")
+     getproperty         QName(PackageNamespace(""), "cachedTimeScale")
+     multiply
+     pushfalse
+     pushfalse
+     callpropvoid        QName(PackageNamespace(""), "renderTime"), 3
+
+     findproperty        QName(PackageNamespace(""), "rootFrame")
+     getlex              QName(PackageNamespace(""), "rootFrame")
+     pushbyte            1
+     add
+     setproperty         QName(PackageNamespace(""), "rootFrame")
+
+     getlex              QName(PackageNamespace(""), "rootFramesTimeline")
+     getlex              QName(PackageNamespace(""), "rootFrame")
+     getlex              QName(PackageNamespace(""), "rootFramesTimeline")
+     getproperty         QName(PackageNamespace(""), "cachedStartTime")
+     subtract
+     getlex              QName(PackageNamespace(""), "rootFramesTimeline")
+     getproperty         QName(PackageNamespace(""), "cachedTimeScale")
+     multiply
+     pushfalse
+     pushfalse
+     callpropvoid        QName(PackageNamespace(""), "renderTime"), 3
+
+     getlex              QName(PackageNamespace(""), "rootFrame")
+     pushbyte            60
+     modulo
+     iftrue              L104
+
+     getlex              QName(PackageNamespace(""), "masterList")
+     coerce              QName(PackageNamespace("flash.utils"), "Dictionary")
+     setlocal2
+
+     pushbyte            0
+     setlocal            6
+
+     getlocal2
+     coerce_a
+     setlocal            7
+
+     jump                L100
+
+L56:
+     label
+     getlocal            7
+     getlocal            6
+     nextname
+     coerce              QName(PackageNamespace(""), "Object")
+     setlocal3
+
+     getlocal2
+     getlocal3
+     getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     coerce              QName(PackageNamespace(""), "Array")
+     dup
+     setlocal            4
+
+     getproperty         QName(PackageNamespace(""), "length")
+     convert_i
+     setlocal            5
+
+     jump                L85
+
+L72:
+     label
+     getlocal0
+     getscopeobject      0
+     getlocal            4
+     getlocal            5
+     getproperty         MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     call                1
+     getproperty         QName(PackageNamespace(""), "gc")
+     iffalse             L85
+
+     getlocal            4
+     getlocal            5
+     pushbyte            1
+     callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "splice"), 2
+
+L85:
+     getlocal            5
+     decrement_i
+     dup
+     convert_i
+     setlocal            5
+
+     pushbyte            -1
+     ifgt                L72
+
+     getlocal            4
+     getproperty         QName(PackageNamespace(""), "length")
+     pushbyte            0
+     ifne                L100
+
+     getlocal2
+     getlocal3
+     deleteproperty      MultinameL([PrivateNamespace(null, "com.greensock:TweenLite#0"), PackageNamespace(""), PackageNamespace("flash.utils"), StaticProtectedNs("com.greensock:TweenLite"), PackageNamespace("flash.display"), PackageNamespace("com.greensock.core"), PackageNamespace("flash.events"), PackageNamespace("com.greensock"), PrivateNamespace(null, "com.greensock:TweenLite#1"), PackageInternalNs("com.greensock"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock.plugins"), ProtectedNamespace("com.greensock:TweenLite"), StaticProtectedNs("com.greensock.core:TweenCore"), StaticProtectedNs("Object")])
+     pop
+L100:
+     hasnext2            7, 6
+     iftrue              L56
+
+     kill                7
+     kill                6
+L104:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "to") flag FINAL dispid 4
+  method
+   refid "com.greensock:TweenLite/class/to"
+   param QName(PackageNamespace(""), "Object")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Object")
+   returns QName(PackageNamespace("com.greensock"), "TweenLite")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     getlocal1
+     getlocal2
+     getlocal3
+     construct           3
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

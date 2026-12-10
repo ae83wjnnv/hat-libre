@@ -1,0 +1,52 @@
+class
+ refid "Playtomic:PFObject"
+ instance QName(PackageNamespace("Playtomic"), "PFObject")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("Playtomic:PFObject")
+  iinit
+   refid "Playtomic:PFObject/instance/init"
+   body
+    maxstack 2
+    localcount 1
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     newobject           0
+     initproperty        QName(PackageNamespace(""), "Data")
+
+     getlocal0
+     constructsuper      0
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "Password") type QName(PackageNamespace(""), "String") end
+  trait slot QName(PackageNamespace(""), "ClassName") type QName(PackageNamespace(""), "String") end
+  trait slot QName(PackageNamespace(""), "Data") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(PackageNamespace(""), "UpdatedAt") type QName(PackageNamespace(""), "Date") end
+  trait slot QName(PackageNamespace(""), "ObjectId") type QName(PackageNamespace(""), "String") end
+  trait slot QName(PackageNamespace(""), "CreatedAt") type QName(PackageNamespace(""), "Date") end
+ end ; instance
+ cinit
+  refid "Playtomic:PFObject/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

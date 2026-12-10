@@ -1,0 +1,154 @@
+class
+ refid "gs.plugins:VolumePlugin"
+ instance QName(PackageNamespace("gs.plugins"), "VolumePlugin")
+  extends QName(PackageNamespace("gs.plugins"), "TweenPlugin")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("gs.plugins:VolumePlugin")
+  iinit
+   refid "gs.plugins:VolumePlugin/instance/init"
+   body
+    maxstack 2
+    localcount 1
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     getlocal0
+     pushstring          "volume"
+     initproperty        QName(PackageNamespace(""), "propName")
+
+     getlocal0
+     pushstring          "volume"
+     newarray            1
+     initproperty        QName(PackageNamespace(""), "overwriteProps")
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(ProtectedNamespace("gs.plugins:VolumePlugin"), "_target") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(ProtectedNamespace("gs.plugins:VolumePlugin"), "_st") type QName(PackageNamespace("flash.media"), "SoundTransform") end
+  trait method QName(PackageNamespace(""), "onInitTween") flag OVERRIDE
+   method
+    refid "gs.plugins:VolumePlugin/instance/onInitTween"
+    param QName(PackageNamespace(""), "Object")
+    param null
+    param QName(PackageNamespace("gs"), "TweenLite")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 6
+     localcount 4
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace(""), "isNaN")
+      getlocal2
+      callproperty        QName(PackageNamespace(""), "isNaN"), 1
+      convert_b
+      dup
+      iftrue              L13
+
+      pop
+      getlocal1
+      pushstring          "soundTransform"
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "hasOwnProperty"), 1
+      not
+L13:
+      iffalse             L16
+
+      pushfalse
+      returnvalue
+
+L16:
+      getlocal0
+      getlocal1
+      initproperty        QName(ProtectedNamespace("gs.plugins:VolumePlugin"), "_target")
+
+      getlocal0
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:VolumePlugin"), "_target")
+      getproperty         Multiname("soundTransform", [PrivateNamespace(null, "gs.plugins:VolumePlugin/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("gs.plugins:VolumePlugin"), PrivateNamespace(null, "gs.plugins:VolumePlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), PackageNamespace("flash.display"), PackageNamespace("gs"), StaticProtectedNs("gs.plugins:VolumePlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      initproperty        QName(ProtectedNamespace("gs.plugins:VolumePlugin"), "_st")
+
+      findpropstrict      QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "addTween")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:VolumePlugin"), "_st")
+      pushstring          "volume"
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:VolumePlugin"), "_st")
+      getproperty         QName(PackageNamespace(""), "volume")
+      getlocal2
+      pushstring          "volume"
+      callpropvoid        QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "addTween"), 5
+
+      pushtrue
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "changeFactor") flag OVERRIDE
+   method
+    refid "gs.plugins:VolumePlugin/instance/changeFactor/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "updateTweens")
+      getlocal1
+      callpropvoid        QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "updateTweens"), 1
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:VolumePlugin"), "_target")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:VolumePlugin"), "_st")
+      setproperty         Multiname("soundTransform", [PrivateNamespace(null, "gs.plugins:VolumePlugin/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("gs.plugins:VolumePlugin"), PrivateNamespace(null, "gs.plugins:VolumePlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), PackageNamespace("flash.display"), PackageNamespace("gs"), StaticProtectedNs("gs.plugins:VolumePlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "gs.plugins:VolumePlugin/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findproperty        QName(PackageNamespace(""), "VERSION")
+    pushdouble          1.01
+    initproperty        QName(PackageNamespace(""), "VERSION")
+
+    findproperty        QName(PackageNamespace(""), "API")
+    pushbyte            1
+    initproperty        QName(PackageNamespace(""), "API")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "VERSION") slotid 1 type QName(PackageNamespace(""), "Number") value Double(1.01) end
+ trait const QName(PackageNamespace(""), "API") slotid 2 type QName(PackageNamespace(""), "Number") value Double(1) end
+end ; class

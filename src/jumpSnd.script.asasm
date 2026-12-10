@@ -1,0 +1,37 @@
+script
+ sinit
+  refid "jumpSnd/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("jumpSnd", [PackageNamespace("")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    newclass            "jumpSnd"
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace(""), "jumpSnd")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace(""), "jumpSnd")
+  #include "jumpSnd.class.asasm"
+ end ; trait
+end ; script

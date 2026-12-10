@@ -1,0 +1,340 @@
+class
+ refid "misc:FPS"
+ instance QName(PackageNamespace("misc"), "FPS")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("misc:FPS")
+  iinit
+   refid "misc:FPS/instance/init"
+   body
+    maxstack 1
+    localcount 1
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "display") type QName(PackageNamespace("flash.text"), "TextField") end
+  trait slot QName(PackageNamespace(""), "lastTime") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "precision") type QName(PackageNamespace(""), "uint") value Integer(2) end
+  trait method QName(PackageNamespace(""), "update")
+   method
+    refid "misc:FPS/instance/update"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 5
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      pushbyte            0
+      convert_u
+      setlocal2
+
+      getlocal0
+      dup
+      setlocal3
+
+      getproperty         QName(PackageNamespace(""), "framesPassed")
+      increment
+      setlocal            4
+
+      getlocal3
+      getlocal            4
+      setproperty         QName(PackageNamespace(""), "framesPassed")
+
+      kill                4
+      kill                3
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "framesPassed")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "resetAfter")
+      ifne                L86
+
+      findpropstrict      QName(PackageNamespace("flash.utils"), "getTimer")
+      callproperty        QName(PackageNamespace("flash.utils"), "getTimer"), 0
+      convert_u
+      setlocal2
+
+      getlocal0
+      pushshort           1000
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "framesPassed")
+      multiply
+      getlocal2
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "lastTime")
+      subtract
+      divide
+      initproperty        QName(PackageNamespace(""), "fps")
+
+      getlocal0
+      getlocal2
+      initproperty        QName(PackageNamespace(""), "lastTime")
+
+      getlocal0
+      pushbyte            0
+      initproperty        QName(PackageNamespace(""), "framesPassed")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "display")
+      iffalse             L55
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "display")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "fps")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "precision")
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "toFixed"), 1
+      pushstring          " fps"
+      add
+      setproperty         QName(PackageNamespace(""), "text")
+
+L55:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "changeQuality")
+      iffalse             L79
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "fps")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "lowFPS")
+      ifnlt               L69
+
+      findpropstrict      QName(PackageNamespace(""), "offsetQuality")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "stage")
+      pushbyte            -1
+      callpropvoid        QName(PackageNamespace(""), "offsetQuality"), 2
+
+      jump                L79
+
+L69:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "fps")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "highFPS")
+      ifngt               L79
+
+      findpropstrict      QName(PackageNamespace(""), "offsetQuality")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "stage")
+      pushbyte            1
+      callpropvoid        QName(PackageNamespace(""), "offsetQuality"), 2
+
+L79:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "traceFPS")
+      iffalse             L86
+
+      findpropstrict      QName(PackageNamespace(""), "trace")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "fps")
+      callpropvoid        QName(PackageNamespace(""), "trace"), 1
+
+L86:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "keepOnTop")
+      convert_b
+      dup
+      iffalse             L95
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "display")
+      convert_b
+L95:
+      iffalse             L102
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "display")
+      getproperty         QName(PackageNamespace(""), "parent")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "display")
+      callpropvoid        QName(PackageNamespace(""), "addChild"), 1
+
+L102:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "resetAfter") type QName(PackageNamespace(""), "uint") value Integer(15) end
+  trait method QName(PackageNamespace(""), "startCalc")
+   method
+    refid "misc:FPS/instance/startCalc"
+    param QName(PackageNamespace("flash.display"), "Stage")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 6
+     localcount 2
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.utils"), "getTimer")
+      callproperty        QName(PackageNamespace("flash.utils"), "getTimer"), 0
+      initproperty        QName(PackageNamespace(""), "lastTime")
+
+      getlocal0
+      pushbyte            0
+      initproperty        QName(PackageNamespace(""), "framesPassed")
+
+      getlocal0
+      getlocal1
+      initproperty        QName(PackageNamespace(""), "stage")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "stage")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "ENTER_FRAME")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "update")
+      pushfalse
+      pushbyte            0
+      pushtrue
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 5
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "traceFPS") type QName(PackageNamespace(""), "Boolean") value False() end
+  trait slot QName(PackageNamespace(""), "highFPS") type QName(PackageNamespace(""), "Number") value Integer(30) end
+  trait slot QName(PackageNamespace(""), "fps") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(PackageNamespace(""), "changeQuality") type QName(PackageNamespace(""), "Boolean") value False() end
+  trait slot QName(PackageNamespace(""), "keepOnTop") type QName(PackageNamespace(""), "Boolean") value True() end
+  trait slot QName(PackageNamespace(""), "lowFPS") type QName(PackageNamespace(""), "Number") value Integer(20) end
+  trait slot QName(PackageNamespace(""), "framesPassed") type QName(PackageNamespace(""), "uint") value Integer(0) end
+  trait method QName(PackageNamespace(""), "stopCalc")
+   method
+    refid "misc:FPS/instance/stopCalc"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "stage")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "ENTER_FRAME")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "update")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "stage") type QName(PackageNamespace("flash.display"), "Stage") end
+ end ; instance
+ cinit
+  refid "misc:FPS/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait method QName(PackageNamespace(""), "offsetQuality") flag FINAL dispid 3
+  method
+   refid "misc:FPS/class/offsetQuality"
+   param QName(PackageNamespace("flash.display"), "Stage")
+   param QName(PackageNamespace(""), "int")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 4
+    localcount 5
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     getlocal0
+     pushscope
+
+     getlex              QName(PackageNamespace("flash.display"), "StageQuality")
+     getproperty         QName(PackageNamespace(""), "LOW")
+     getlex              QName(PackageNamespace("flash.display"), "StageQuality")
+     getproperty         QName(PackageNamespace(""), "MEDIUM")
+     getlex              QName(PackageNamespace("flash.display"), "StageQuality")
+     getproperty         QName(PackageNamespace(""), "HIGH")
+     getlex              QName(PackageNamespace("flash.display"), "StageQuality")
+     getproperty         QName(PackageNamespace(""), "BEST")
+     newarray            4
+     coerce              QName(PackageNamespace(""), "Array")
+     setlocal3
+
+     getlocal3
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "quality")
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "toLowerCase"), 0
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "indexOf"), 1
+     getlocal2
+     add
+     convert_i
+     dup
+     setlocal            4
+
+     getlocal3
+     getproperty         QName(PackageNamespace(""), "length")
+     ifnge               L32
+
+     getlocal3
+     getproperty         QName(PackageNamespace(""), "length")
+     decrement
+     convert_i
+     setlocal            4
+
+     jump                L37
+
+L32:
+     getlocal            4
+     pushbyte            0
+     ifnlt               L37
+
+     pushbyte            0
+     setlocal            4
+
+L37:
+     getlocal1
+     getlocal3
+     getlocal            4
+     getproperty         MultinameL([PrivateNamespace(null, "misc:FPS/class/offsetQuality#0"), PackageNamespace("flash.display"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "misc:FPS/class/offsetQuality#1"), PackageNamespace("misc"), PackageInternalNs("misc"), PackageNamespace("flash.events"), PackageNamespace("flash.utils"), PackageNamespace("flash.geom"), ProtectedNamespace("misc:FPS"), StaticProtectedNs("misc:FPS"), StaticProtectedNs("Object")])
+     setproperty         QName(PackageNamespace(""), "quality")
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

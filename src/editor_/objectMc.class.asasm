@@ -1,0 +1,899 @@
+class
+ refid "editor:objectMc"
+ instance QName(PackageNamespace("editor"), "objectMc")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("editor:objectMc")
+  iinit
+   refid "editor:objectMc/instance/init"
+   body
+    maxstack 4
+    localcount 1
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     getlocal0
+     findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+     getlex              QName(PackageNamespace(""), "root")
+     callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+     initproperty        QName(PackageInternalNs("editor"), "_root")
+
+     getlocal0
+     findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+     getlex              QName(PackageNamespace(""), "parent")
+     callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+     initproperty        QName(PackageInternalNs("editor"), "p")
+
+     getlocal0
+     pushtrue
+     initproperty        QName(PackageInternalNs("editor"), "sel")
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+     getproperty         QName(PackageNamespace(""), "MOUSE_UP")
+     getlocal0
+     getproperty         QName(PrivateNamespace(null, "editor:objectMc/instance#0"), "onUp")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+     getproperty         QName(PackageNamespace(""), "MOUSE_DOWN")
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "onDown")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+     getproperty         QName(PackageNamespace(""), "MOUSE_OVER")
+     getlocal0
+     getproperty         QName(PrivateNamespace(null, "editor:objectMc/instance#0"), "onOver")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+     getproperty         QName(PackageNamespace(""), "MOUSE_OUT")
+     getlocal0
+     getproperty         QName(PrivateNamespace(null, "editor:objectMc/instance#0"), "onOut")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     getlex              QName(PackageNamespace("flash.events"), "Event")
+     getproperty         QName(PackageNamespace(""), "ENTER_FRAME")
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "eFrame")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     findproperty        QName(PackageNamespace(""), "buttonMode")
+     pushtrue
+     initproperty        QName(PackageNamespace(""), "buttonMode")
+
+     getlocal0
+     findpropstrict      QName(PackageNamespace("flash.utils"), "getQualifiedClassName")
+     getlocal0
+     callproperty        QName(PackageNamespace("flash.utils"), "getQualifiedClassName"), 1
+     initproperty        QName(PackageInternalNs("editor"), "nameDef")
+
+     getlocal0
+     getlocal0
+     getproperty         QName(PackageInternalNs("editor"), "nameDef")
+     getlex              QName(PackageNamespace(""), "RegExp")
+     pushstring          "ED"
+     construct           1
+     pushstring          ""
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "replace"), 2
+     initproperty        QName(PackageInternalNs("editor"), "Name")
+
+     getlocal0
+     getproperty         QName(PackageInternalNs("editor"), "Name")
+     pushstring          "snowbody"
+     ifne                L71
+
+     getlocal0
+     pushfalse
+     initproperty        QName(PackageNamespace(""), "canDel")
+
+L71:
+     getlocal0
+     getproperty         QName(PackageInternalNs("editor"), "Name")
+     pushstring          "hero"
+     ifne                L78
+
+     getlocal0
+     pushfalse
+     initproperty        QName(PackageNamespace(""), "canDel")
+
+L78:
+     getlocal0
+     getproperty         QName(PackageInternalNs("editor"), "Name")
+     pushstring          "ground"
+     ifne                L82
+
+L82:
+     findpropstrict      QName(PackageNamespace(""), "trace")
+     getlocal0
+     getproperty         QName(PackageInternalNs("editor"), "Name")
+     callpropvoid        QName(PackageNamespace(""), "trace"), 1
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageInternalNs("editor"), "_root") type QName(PackageNamespace(""), "Object") end
+  trait method QName(PackageNamespace(""), "setPlace")
+   method
+    refid "editor:objectMc/instance/setPlace"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 2
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace(""), "getRect")
+      getlex              QName(PackageNamespace(""), "stage")
+      callproperty        QName(PackageNamespace(""), "getRect"), 1
+      coerce              QName(PackageNamespace("flash.geom"), "Rectangle")
+      setlocal1
+
+      jump                L19
+
+L8:
+      label
+      findproperty        QName(PackageNamespace(""), "x")
+      getlex              QName(PackageNamespace(""), "x")
+      pushbyte            1
+      add
+      initproperty        QName(PackageNamespace(""), "x")
+
+      findpropstrict      QName(PackageNamespace(""), "getRect")
+      getlex              QName(PackageNamespace(""), "stage")
+      callproperty        QName(PackageNamespace(""), "getRect"), 1
+      coerce              QName(PackageNamespace("flash.geom"), "Rectangle")
+      setlocal1
+
+L19:
+      findpropstrict      QName(PackageNamespace(""), "int")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "left")
+      callproperty        QName(PackageNamespace(""), "int"), 1
+      pushbyte            10
+      modulo
+      pushbyte            0
+      ifne                L8
+
+      jump                L39
+
+L28:
+      label
+      findproperty        QName(PackageNamespace(""), "y")
+      getlex              QName(PackageNamespace(""), "y")
+      pushbyte            1
+      add
+      initproperty        QName(PackageNamespace(""), "y")
+
+      findpropstrict      QName(PackageNamespace(""), "getRect")
+      getlex              QName(PackageNamespace(""), "stage")
+      callproperty        QName(PackageNamespace(""), "getRect"), 1
+      coerce              QName(PackageNamespace("flash.geom"), "Rectangle")
+      setlocal1
+
+L39:
+      findpropstrict      QName(PackageNamespace(""), "int")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "top")
+      callproperty        QName(PackageNamespace(""), "int"), 1
+      pushbyte            10
+      modulo
+      pushbyte            0
+      ifne                L28
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "getName")
+   method
+    refid "editor:objectMc/instance/getName"
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getlocal0
+      getproperty         QName(PackageInternalNs("editor"), "Name")
+      setproperty         Multiname("obNewName", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "removeThis")
+   method
+    refid "editor:objectMc/instance/removeThis"
+    body
+     maxstack 3
+     localcount 2
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      pushnan
+      setlocal1
+
+      getlocal0
+      getproperty         QName(PackageInternalNs("editor"), "sel")
+      convert_b
+      dup
+      iffalse             L13
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "canDel")
+      convert_b
+L13:
+      iffalse             L72
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         Multiname("obArray", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      getlocal0
+      callproperty        Multiname("indexOf", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 1
+      convert_d
+      setlocal1
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         Multiname("obArray", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      getlocal1
+      pushbyte            1
+      callpropvoid        Multiname("splice", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 2
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      pushnull
+      setproperty         Multiname("_currentObject", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+      getlocal0
+      pushfalse
+      initproperty        QName(PackageInternalNs("editor"), "sel")
+
+      findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "ENTER_FRAME")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "eFrame")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+      getproperty         QName(PackageNamespace(""), "MOUSE_UP")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "editor:objectMc/instance#0"), "onUp")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+      getproperty         QName(PackageNamespace(""), "MOUSE_DOWN")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "onDown")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+      getproperty         QName(PackageNamespace(""), "MOUSE_OVER")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "editor:objectMc/instance#0"), "onOver")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+      getproperty         QName(PackageNamespace(""), "MOUSE_OUT")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "editor:objectMc/instance#0"), "onOut")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getlocal0
+      callpropvoid        QName(PackageNamespace(""), "removeChild"), 1
+
+L72:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "clearThis")
+   method
+    refid "editor:objectMc/instance/clearThis"
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      pushnull
+      setproperty         Multiname("_currentObject", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+      getlocal0
+      pushfalse
+      initproperty        QName(PackageInternalNs("editor"), "sel")
+
+      findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "ENTER_FRAME")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "eFrame")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+      getproperty         QName(PackageNamespace(""), "MOUSE_UP")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "editor:objectMc/instance#0"), "onUp")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+      getproperty         QName(PackageNamespace(""), "MOUSE_DOWN")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "onDown")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+      getproperty         QName(PackageNamespace(""), "MOUSE_OVER")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "editor:objectMc/instance#0"), "onOver")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+      getproperty         QName(PackageNamespace(""), "MOUSE_OUT")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "editor:objectMc/instance#0"), "onOut")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         Multiname("clearCount", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      decrement
+      setproperty         Multiname("clearCount", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getlocal0
+      callpropvoid        QName(PackageNamespace(""), "removeChild"), 1
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageInternalNs("editor"), "dragging") type QName(PackageNamespace(""), "Boolean") value False() end
+  trait slot QName(PackageInternalNs("editor"), "savedRot") type QName(PackageNamespace(""), "Number") value Integer(0) end
+  trait method QName(PrivateNamespace(null, "editor:objectMc/instance#0"), "onOver")
+   method
+    refid "editor:objectMc/instance/editor:objectMc/instance/onOver"
+    param QName(PackageNamespace("flash.events"), "MouseEvent")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 1
+     localcount 2
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "eFrame")
+   method
+    refid "editor:objectMc/instance/eFrame"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 2
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         Multiname("_currentObject", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      getlocal0
+      ifne                L12
+
+      getlocal0
+      pushtrue
+      initproperty        QName(PackageInternalNs("editor"), "sel")
+
+      jump                L18
+
+L12:
+      getlocal0
+      pushfalse
+      initproperty        QName(PackageInternalNs("editor"), "sel")
+
+      findproperty        QName(PackageNamespace(""), "filters")
+      newarray            0
+      initproperty        QName(PackageNamespace(""), "filters")
+
+L18:
+      getlocal0
+      getproperty         QName(PackageInternalNs("editor"), "dragging")
+      convert_b
+      dup
+      iffalse             L30
+
+      pop
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         Multiname("_currentObject", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      getlocal0
+      equals
+L30:
+      iffalse             L34
+
+      findpropstrict      QName(PackageNamespace(""), "startDrag")
+      pushfalse
+      callpropvoid        QName(PackageNamespace(""), "startDrag"), 1
+
+L34:
+      getlex              QName(PackageNamespace(""), "x")
+      pushshort           300
+      ifnge               L49
+
+      findproperty        QName(PackageNamespace(""), "x")
+      getlex              QName(PackageNamespace(""), "x")
+      getlex              QName(PackageNamespace(""), "width")
+      pushbyte            2
+      divide
+      subtract
+      initproperty        QName(PackageNamespace(""), "x")
+
+      getlocal0
+      pushfalse
+      initproperty        QName(PackageInternalNs("editor"), "dragging")
+
+      findpropstrict      QName(PackageNamespace(""), "stopDrag")
+      callpropvoid        QName(PackageNamespace(""), "stopDrag"), 0
+
+L49:
+      getlex              QName(PackageNamespace(""), "x")
+      pushshort           -300
+      ifnle               L64
+
+      findproperty        QName(PackageNamespace(""), "x")
+      getlex              QName(PackageNamespace(""), "x")
+      getlex              QName(PackageNamespace(""), "width")
+      pushbyte            2
+      divide
+      add
+      initproperty        QName(PackageNamespace(""), "x")
+
+      getlocal0
+      pushfalse
+      initproperty        QName(PackageInternalNs("editor"), "dragging")
+
+      findpropstrict      QName(PackageNamespace(""), "stopDrag")
+      callpropvoid        QName(PackageNamespace(""), "stopDrag"), 0
+
+L64:
+      getlex              QName(PackageNamespace(""), "y")
+      pushshort           -280
+      ifnle               L79
+
+      findproperty        QName(PackageNamespace(""), "y")
+      getlex              QName(PackageNamespace(""), "y")
+      getlex              QName(PackageNamespace(""), "height")
+      pushbyte            2
+      divide
+      add
+      initproperty        QName(PackageNamespace(""), "y")
+
+      getlocal0
+      pushfalse
+      initproperty        QName(PackageInternalNs("editor"), "dragging")
+
+      findpropstrict      QName(PackageNamespace(""), "stopDrag")
+      callpropvoid        QName(PackageNamespace(""), "stopDrag"), 0
+
+L79:
+      getlex              QName(PackageNamespace(""), "y")
+      pushshort           300
+      ifnge               L94
+
+      findproperty        QName(PackageNamespace(""), "y")
+      getlex              QName(PackageNamespace(""), "y")
+      getlex              QName(PackageNamespace(""), "height")
+      pushbyte            2
+      divide
+      subtract
+      initproperty        QName(PackageNamespace(""), "y")
+
+      getlocal0
+      pushfalse
+      initproperty        QName(PackageInternalNs("editor"), "dragging")
+
+      findpropstrict      QName(PackageNamespace(""), "stopDrag")
+      callpropvoid        QName(PackageNamespace(""), "stopDrag"), 0
+
+L94:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageInternalNs("editor"), "sel") type QName(PackageNamespace(""), "Boolean") end
+  trait slot QName(PackageNamespace(""), "canDel") type QName(PackageNamespace(""), "Boolean") value True() end
+  trait slot QName(PackageInternalNs("editor"), "multiSel") type QName(PackageNamespace(""), "Boolean") value False() end
+  trait method QName(PackageNamespace(""), "dropItem")
+   method
+    refid "editor:objectMc/instance/dropItem"
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      pushfalse
+      initproperty        QName(PackageInternalNs("editor"), "dragging")
+
+      findpropstrict      QName(PackageNamespace(""), "stopDrag")
+      callpropvoid        QName(PackageNamespace(""), "stopDrag"), 0
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageInternalNs("editor"), "firstMade") value True() end
+  trait method QName(PackageNamespace(""), "onDown")
+   method
+    refid "editor:objectMc/instance/onDown"
+    param QName(PackageNamespace("flash.events"), "MouseEvent")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace(""), "Class")
+      setlocal2
+
+      pushnull
+      coerce              QName(PackageNamespace("flash.display"), "MovieClip")
+      setlocal3
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         Multiname("canDraw", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushfalse
+      ifne                L121
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      pushbyte            16
+      callproperty        Multiname("isKeyDown", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 1
+      pushfalse
+      ifne                L40
+
+      getlocal0
+      pushtrue
+      initproperty        QName(PackageInternalNs("editor"), "dragging")
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getlocal0
+      setproperty         Multiname("_currentObject", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         QName(PackageNamespace(""), "numChildren")
+      decrement
+      callpropvoid        QName(PackageNamespace(""), "setChildIndex"), 2
+
+      jump                L120
+
+L40:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "canDel")
+      iffalse             L120
+
+      getlocal0
+      pushfalse
+      initproperty        QName(PackageInternalNs("editor"), "sel")
+
+      findproperty        QName(PackageNamespace(""), "filters")
+      newarray            0
+      initproperty        QName(PackageNamespace(""), "filters")
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      pushnull
+      setproperty         Multiname("_currentObject", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+      findpropstrict      QName(PackageNamespace("flash.utils"), "getDefinitionByName")
+      getlocal0
+      getproperty         QName(PackageInternalNs("editor"), "nameDef")
+      callproperty        QName(PackageNamespace("flash.utils"), "getDefinitionByName"), 1
+      getlex              QName(PackageNamespace(""), "Class")
+      astypelate
+      coerce              QName(PackageNamespace(""), "Class")
+      setlocal2
+
+      getlocal2
+      construct           0
+      coerce              QName(PackageNamespace("flash.display"), "MovieClip")
+      setlocal3
+
+      getlocal0
+      getlex              QName(PackageNamespace(""), "rotation")
+      initproperty        QName(PackageInternalNs("editor"), "savedRot")
+
+      findproperty        QName(PackageNamespace(""), "rotation")
+      pushbyte            0
+      initproperty        QName(PackageNamespace(""), "rotation")
+
+      getlocal3
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         QName(PackageNamespace(""), "mouseX")
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal3
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         QName(PackageNamespace(""), "mouseY")
+      setproperty         QName(PackageNamespace(""), "y")
+
+      getlocal3
+      getlex              QName(PackageNamespace(""), "width")
+      setproperty         QName(PackageNamespace(""), "width")
+
+      getlocal3
+      getlex              QName(PackageNamespace(""), "height")
+      setproperty         QName(PackageNamespace(""), "height")
+
+      getlocal3
+      getlocal0
+      getproperty         QName(PackageInternalNs("editor"), "savedRot")
+      setproperty         QName(PackageNamespace(""), "rotation")
+
+      findproperty        QName(PackageNamespace(""), "rotation")
+      getlocal0
+      getproperty         QName(PackageInternalNs("editor"), "savedRot")
+      initproperty        QName(PackageNamespace(""), "rotation")
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getlocal3
+      callpropvoid        QName(PackageNamespace(""), "addChild"), 1
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         Multiname("obArray", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      getlocal3
+      callpropvoid        Multiname("unshift", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 1
+
+      getlocal3
+      pushtrue
+      setproperty         Multiname("dragging", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getlocal3
+      setproperty         Multiname("_currentObject", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+      findpropstrict      QName(PackageNamespace(""), "startDrag")
+      pushfalse
+      callpropvoid        QName(PackageNamespace(""), "startDrag"), 1
+
+L120:
+      jump                L125
+
+L121:
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      callpropvoid        Multiname("drawBoxF", [PrivateNamespace(null, "editor:objectMc/instance#0"), PackageNamespace("flash.display"), PackageNamespace(""), PackageInternalNs("editor"), PackageNamespace("flash.events"), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "editor:objectMc/instance#1"), PackageNamespace("editor"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.net"), PackageNamespace("flash.text"), ProtectedNamespace("editor:objectMc"), StaticProtectedNs("editor:objectMc"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+L125:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace(null, "editor:objectMc/instance#0"), "onUp")
+   method
+    refid "editor:objectMc/instance/editor:objectMc/instance/onUp"
+    param QName(PackageNamespace("flash.events"), "MouseEvent")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 3
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace(""), "stopDrag")
+      callpropvoid        QName(PackageNamespace(""), "stopDrag"), 0
+
+      getlocal0
+      pushfalse
+      initproperty        QName(PackageInternalNs("editor"), "dragging")
+
+      findpropstrict      QName(PackageNamespace(""), "getRect")
+      getlex              QName(PackageNamespace(""), "stage")
+      callproperty        QName(PackageNamespace(""), "getRect"), 1
+      coerce              QName(PackageNamespace("flash.geom"), "Rectangle")
+      setlocal2
+
+      jump                L24
+
+L13:
+      label
+      findproperty        QName(PackageNamespace(""), "x")
+      getlex              QName(PackageNamespace(""), "x")
+      pushbyte            1
+      add
+      initproperty        QName(PackageNamespace(""), "x")
+
+      findpropstrict      QName(PackageNamespace(""), "getRect")
+      getlex              QName(PackageNamespace(""), "stage")
+      callproperty        QName(PackageNamespace(""), "getRect"), 1
+      coerce              QName(PackageNamespace("flash.geom"), "Rectangle")
+      setlocal2
+
+L24:
+      findpropstrict      QName(PackageNamespace(""), "int")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "left")
+      callproperty        QName(PackageNamespace(""), "int"), 1
+      pushbyte            10
+      modulo
+      pushbyte            0
+      ifne                L13
+
+      jump                L44
+
+L33:
+      label
+      findproperty        QName(PackageNamespace(""), "y")
+      getlex              QName(PackageNamespace(""), "y")
+      pushbyte            1
+      add
+      initproperty        QName(PackageNamespace(""), "y")
+
+      findpropstrict      QName(PackageNamespace(""), "getRect")
+      getlex              QName(PackageNamespace(""), "stage")
+      callproperty        QName(PackageNamespace(""), "getRect"), 1
+      coerce              QName(PackageNamespace("flash.geom"), "Rectangle")
+      setlocal2
+
+L44:
+      findpropstrict      QName(PackageNamespace(""), "int")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "top")
+      callproperty        QName(PackageNamespace(""), "int"), 1
+      pushbyte            10
+      modulo
+      pushbyte            0
+      ifne                L33
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageInternalNs("editor"), "Name") type QName(PackageNamespace(""), "String") value Utf8("") end
+  trait method QName(PrivateNamespace(null, "editor:objectMc/instance#0"), "onOut")
+   method
+    refid "editor:objectMc/instance/editor:objectMc/instance/onOut"
+    param QName(PackageNamespace("flash.events"), "MouseEvent")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 1
+     localcount 2
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageInternalNs("editor"), "p") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(PackageNamespace(""), "gfx") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageInternalNs("editor"), "nameDef") type QName(PackageNamespace(""), "String") end
+ end ; instance
+ cinit
+  refid "editor:objectMc/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

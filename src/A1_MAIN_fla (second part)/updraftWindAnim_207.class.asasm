@@ -1,0 +1,125 @@
+class
+ refid "A1_MAIN_fla:updraftWindAnim_207"
+ instance QName(PackageNamespace("A1_MAIN_fla"), "updraftWindAnim_207")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("A1_MAIN_fla:updraftWindAnim_207")
+  iinit
+   refid "A1_MAIN_fla:updraftWindAnim_207/instance/init"
+   body
+    maxstack 3
+    localcount 1
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     findpropstrict      QName(PackageNamespace(""), "addFrameScript")
+     pushbyte            0
+     getlocal0
+     getproperty         QName(PackageInternalNs("A1_MAIN_fla"), "frame1")
+     callpropvoid        QName(PackageNamespace(""), "addFrameScript"), 2
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "high") end
+  trait slot QName(PackageNamespace(""), "low") end
+  trait method QName(PackageInternalNs("A1_MAIN_fla"), "frame1")
+   method
+    refid "A1_MAIN_fla:updraftWindAnim_207/instance/A1_MAIN_fla:frame1"
+    body
+     maxstack 5
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      pushbyte            1
+      initproperty        QName(PackageNamespace(""), "low")
+
+      getlocal0
+      pushbyte            49
+      initproperty        QName(PackageNamespace(""), "high")
+
+      findproperty        QName(PackageNamespace(""), "x")
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      callproperty        QName(PackageNamespace(""), "random"), 0
+      pushbyte            1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "high")
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "low")
+      subtract
+      multiply
+      callproperty        QName(PackageNamespace(""), "floor"), 1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "low")
+      add
+      initproperty        QName(PackageNamespace(""), "x")
+
+      findpropstrict      QName(PackageNamespace(""), "gotoAndPlay")
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      callproperty        QName(PackageNamespace(""), "random"), 0
+      pushbyte            1
+      pushbyte            15
+      add
+      pushbyte            2
+      subtract
+      multiply
+      callproperty        QName(PackageNamespace(""), "floor"), 1
+      pushbyte            2
+      add
+      callpropvoid        QName(PackageNamespace(""), "gotoAndPlay"), 1
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         Multiname("blocked", [PrivateNamespace(null, "A1_MAIN_fla:updraftWindAnim_207/instance/A1_MAIN_fla:frame1#0"), PackageNamespace(""), PackageNamespace("flash.display"), PrivateNamespace(null, "A1_MAIN_fla:updraftWindAnim_207/instance/A1_MAIN_fla:frame1#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:updraftWindAnim_207"), StaticProtectedNs("A1_MAIN_fla:updraftWindAnim_207"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      iffalse             L48
+
+      findproperty        QName(PackageNamespace(""), "visible")
+      pushfalse
+      initproperty        QName(PackageNamespace(""), "visible")
+
+      jump                L51
+
+L48:
+      findproperty        QName(PackageNamespace(""), "visible")
+      pushtrue
+      initproperty        QName(PackageNamespace(""), "visible")
+
+L51:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "A1_MAIN_fla:updraftWindAnim_207/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

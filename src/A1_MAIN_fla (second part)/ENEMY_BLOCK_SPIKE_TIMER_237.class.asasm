@@ -1,0 +1,205 @@
+class
+ refid "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"
+ instance QName(PackageNamespace("A1_MAIN_fla"), "ENEMY_BLOCK_SPIKE_TIMER_237")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237")
+  iinit
+   refid "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/init"
+   body
+    maxstack 9
+    localcount 1
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     findpropstrict      QName(PackageNamespace(""), "addFrameScript")
+     pushbyte            0
+     getlocal0
+     getproperty         QName(PackageInternalNs("A1_MAIN_fla"), "frame1")
+     pushshort           195
+     getlocal0
+     getproperty         QName(PackageInternalNs("A1_MAIN_fla"), "frame196")
+     pushshort           220
+     getlocal0
+     getproperty         QName(PackageInternalNs("A1_MAIN_fla"), "frame221")
+     pushshort           244
+     getlocal0
+     getproperty         QName(PackageInternalNs("A1_MAIN_fla"), "frame245")
+     callpropvoid        QName(PackageNamespace(""), "addFrameScript"), 8
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait method QName(PackageInternalNs("A1_MAIN_fla"), "frame196")
+   method
+    refid "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla:frame196"
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      pushnull
+      ifeq                L9
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "root")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      callpropvoid        Multiname("playSpikeBeepSound", [PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#0"), PackageNamespace(""), PackageNamespace("flash.display"), PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+L9:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "high") end
+  trait method QName(PackageInternalNs("A1_MAIN_fla"), "frame1")
+   method
+    refid "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla:frame1"
+    body
+     maxstack 5
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      pushbyte            2
+      initproperty        QName(PackageNamespace(""), "low")
+
+      getlocal0
+      pushbyte            50
+      initproperty        QName(PackageNamespace(""), "high")
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         Multiname("SPIKE_COLL", [PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#0"), PackageNamespace(""), PackageNamespace("flash.display"), PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushbyte            1
+      setproperty         Multiname("width", [PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#0"), PackageNamespace(""), PackageNamespace("flash.display"), PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         Multiname("SPIKE_COLL", [PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#0"), PackageNamespace(""), PackageNamespace("flash.display"), PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushdouble          19.5
+      setproperty         Multiname("x", [PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#0"), PackageNamespace(""), PackageNamespace("flash.display"), PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+      findpropstrict      QName(PackageNamespace(""), "gotoAndPlay")
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      callproperty        QName(PackageNamespace(""), "random"), 0
+      pushbyte            1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "high")
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "low")
+      subtract
+      multiply
+      callproperty        QName(PackageNamespace(""), "floor"), 1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "low")
+      add
+      callpropvoid        QName(PackageNamespace(""), "gotoAndPlay"), 1
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageInternalNs("A1_MAIN_fla"), "frame245")
+   method
+    refid "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla:frame245"
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace(""), "stop")
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         Multiname("SPIKES", [PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#0"), PackageNamespace(""), PackageNamespace("flash.display"), PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      callpropvoid        Multiname("play", [PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#0"), PackageNamespace(""), PackageNamespace("flash.display"), PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+      getlocal0
+      pushnull
+      ifeq                L16
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "root")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      callpropvoid        Multiname("playSpikeBeepSound2", [PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#0"), PackageNamespace(""), PackageNamespace("flash.display"), PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+L16:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "low") end
+  trait method QName(PackageInternalNs("A1_MAIN_fla"), "frame221")
+   method
+    refid "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla:frame221"
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      pushnull
+      ifeq                L9
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "root")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      callpropvoid        Multiname("playSpikeBeepSound", [PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#0"), PackageNamespace(""), PackageNamespace("flash.display"), PrivateNamespace(null, "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/instance/A1_MAIN_fla#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+L9:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "A1_MAIN_fla:ENEMY_BLOCK_SPIKE_TIMER_237/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

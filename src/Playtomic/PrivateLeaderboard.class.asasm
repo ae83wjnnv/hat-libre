@@ -1,0 +1,134 @@
+class
+ refid "Playtomic:PrivateLeaderboard"
+ instance QName(PackageNamespace("Playtomic"), "PrivateLeaderboard")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("Playtomic:PrivateLeaderboard")
+  iinit
+   refid "Playtomic:PrivateLeaderboard/instance/init"
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "Boolean")
+   param QName(PackageNamespace(""), "String")
+   flag HAS_OPTIONAL
+   optional Null()
+   optional Null()
+   optional Null()
+   optional Null()
+   optional False()
+   optional Null()
+   body
+    maxstack 2
+    localcount 7
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     getlocal0
+     getlocal1
+     initproperty        QName(PackageNamespace(""), "TableId")
+
+     getlocal0
+     getlocal2
+     initproperty        QName(PackageNamespace(""), "Name")
+
+     getlocal0
+     getlocal3
+     initproperty        QName(PackageNamespace(""), "Bitly")
+
+     getlocal0
+     getlocal            4
+     initproperty        QName(PackageNamespace(""), "Permalink")
+
+     getlocal0
+     getlocal            5
+     initproperty        QName(PackageNamespace(""), "Highest")
+
+     getlocal0
+     getlocal            6
+     initproperty        QName(PackageNamespace(""), "RealName")
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "Name") type QName(PackageNamespace(""), "String") end
+  trait slot QName(PackageNamespace(""), "Highest") type QName(PackageNamespace(""), "Boolean") value True() end
+  trait slot QName(PackageNamespace(""), "RealName") type QName(PackageNamespace(""), "String") end
+  trait slot QName(PackageNamespace(""), "Permalink") type QName(PackageNamespace(""), "String") end
+  trait method QName(PackageNamespace(""), "toString")
+   method
+    refid "Playtomic:PrivateLeaderboard/instance/toString"
+    returns QName(PackageNamespace(""), "String")
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      pushstring          "Playtomic.PrivateLeaderboard:"
+      pushstring          "\nTableId: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "TableId")
+      add
+      pushstring          "\nName: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "Name")
+      add
+      pushstring          "\nBitly: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "Bitly")
+      add
+      pushstring          "\nPermalink: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "Permalink")
+      add
+      pushstring          "\nHighest: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "Highest")
+      add
+      pushstring          "\nRealName: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "RealName")
+      add
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "TableId") type QName(PackageNamespace(""), "String") end
+  trait slot QName(PackageNamespace(""), "Bitly") type QName(PackageNamespace(""), "String") end
+ end ; instance
+ cinit
+  refid "Playtomic:PrivateLeaderboard/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

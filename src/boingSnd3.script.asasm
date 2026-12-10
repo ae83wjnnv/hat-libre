@@ -1,0 +1,37 @@
+script
+ sinit
+  refid "boingSnd3/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("boingSnd3", [PackageNamespace("")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    newclass            "boingSnd3"
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace(""), "boingSnd3")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace(""), "boingSnd3")
+  #include "boingSnd3.class.asasm"
+ end ; trait
+end ; script

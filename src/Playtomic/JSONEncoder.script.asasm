@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "Playtomic:JSONEncoder/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("JSONEncoder", [PackageNamespace("Playtomic")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "Playtomic:JSONEncoder"
+    popscope
+    initproperty        QName(PackageNamespace("Playtomic"), "JSONEncoder")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("Playtomic"), "JSONEncoder")
+  #include "JSONEncoder.class.asasm"
+ end ; trait
+end ; script

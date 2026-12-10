@@ -1,0 +1,226 @@
+class
+ refid "A1_MAIN_fla:Level19_252"
+ instance QName(PackageNamespace("A1_MAIN_fla"), "Level19_252")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("A1_MAIN_fla:Level19_252")
+  iinit
+   refid "A1_MAIN_fla:Level19_252/instance/init"
+   body
+    maxstack 3
+    localcount 1
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     findpropstrict      QName(PackageNamespace(""), "addFrameScript")
+     pushbyte            0
+     getlocal0
+     getproperty         QName(PackageInternalNs("A1_MAIN_fla"), "frame1")
+     callpropvoid        QName(PackageNamespace(""), "addFrameScript"), 2
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "oneWayPlatformArray") end
+  trait slot QName(PackageNamespace(""), "climbableArray") end
+  trait slot QName(PackageNamespace(""), "messageArray") end
+  trait slot QName(PackageNamespace(""), "updraftArray") end
+  trait slot QName(PackageNamespace(""), "mcPlayer") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageNamespace(""), "_currentObject") type QName(PackageNamespace("flash.display"), "DisplayObject") end
+  trait slot QName(PackageNamespace(""), "platformArray") end
+  trait slot QName(PackageNamespace(""), "animationsArray") end
+  trait slot QName(PackageNamespace(""), "fryArray") end
+  trait slot QName(PackageNamespace(""), "collectablesArray") end
+  trait slot QName(PackageNamespace(""), "fryerControlArray") end
+  trait slot QName(PackageNamespace(""), "keyArray") end
+  trait slot QName(PackageNamespace(""), "SELECTED_BLOCK") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageNamespace(""), "movingFryerArray") end
+  trait slot QName(PackageNamespace(""), "conveyorArray") end
+  trait slot QName(PackageNamespace(""), "checkPointArray") end
+  trait slot QName(PackageNamespace(""), "ladderArray") end
+  trait method QName(PackageInternalNs("A1_MAIN_fla"), "frame1")
+   method
+    refid "A1_MAIN_fla:Level19_252/instance/A1_MAIN_fla:frame1"
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "platformArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "BLOCKArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "oneWayPlatformArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "slopeArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "fryArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "checkPointArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "oneWayCeilingArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "trampArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "updraftArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "teleportArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "keyArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "conveyorArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "movingPlatformArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "controlArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "animationsArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "climbableArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "ladderArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "collectablesArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "bulletArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "movingFryerArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "fryerControlArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Array")
+      constructprop       QName(PackageNamespace(""), "Array"), 0
+      initproperty        QName(PackageNamespace(""), "messageArray")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      constructprop       QName(PackageNamespace("flash.display"), "MovieClip"), 0
+      initproperty        QName(PackageNamespace(""), "mcPlayer")
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getlocal0
+      setproperty         Multiname("mcLevel", [PrivateNamespace(null, "A1_MAIN_fla:Level19_252/instance/A1_MAIN_fla:frame1#0"), PackageNamespace(""), PackageNamespace("flash.display"), PrivateNamespace(null, "A1_MAIN_fla:Level19_252/instance/A1_MAIN_fla:frame1#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:Level19_252"), StaticProtectedNs("A1_MAIN_fla:Level19_252"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      constructprop       QName(PackageNamespace("flash.display"), "MovieClip"), 0
+      initproperty        QName(PackageNamespace(""), "SELECTED_BLOCK")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      constructprop       QName(PackageNamespace("flash.display"), "MovieClip"), 0
+      initproperty        QName(PackageNamespace(""), "lvlDarwin")
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      callpropvoid        Multiname("newLevel", [PrivateNamespace(null, "A1_MAIN_fla:Level19_252/instance/A1_MAIN_fla:frame1#0"), PackageNamespace(""), PackageNamespace("flash.display"), PrivateNamespace(null, "A1_MAIN_fla:Level19_252/instance/A1_MAIN_fla:frame1#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:Level19_252"), StaticProtectedNs("A1_MAIN_fla:Level19_252"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "oneWayCeilingArray") end
+  trait slot QName(PackageNamespace(""), "lvlDarwin") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageNamespace(""), "trampArray") end
+  trait slot QName(PackageNamespace(""), "slopeArray") end
+  trait slot QName(PackageNamespace(""), "bulletArray") end
+  trait slot QName(PackageNamespace(""), "movingPlatformArray") end
+  trait slot QName(PackageNamespace(""), "BLOCKArray") end
+  trait slot QName(PackageNamespace(""), "controlArray") end
+  trait slot QName(PackageNamespace(""), "teleportArray") end
+ end ; instance
+ cinit
+  refid "A1_MAIN_fla:Level19_252/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

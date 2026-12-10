@@ -1,0 +1,240 @@
+class
+ refid "com.greensock.plugins:ScalePlugin"
+ instance QName(PackageNamespace("com.greensock.plugins"), "ScalePlugin")
+  extends QName(PackageNamespace("com.greensock.plugins"), "TweenPlugin")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("com.greensock.plugins:ScalePlugin")
+  iinit
+   refid "com.greensock.plugins:ScalePlugin/instance/init"
+   body
+    maxstack 5
+    localcount 1
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     getlocal0
+     pushstring          "scale"
+     initproperty        QName(PackageNamespace(""), "propName")
+
+     getlocal0
+     pushstring          "scaleX"
+     pushstring          "scaleY"
+     pushstring          "width"
+     pushstring          "height"
+     newarray            4
+     initproperty        QName(PackageNamespace(""), "overwriteProps")
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_changeX") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_changeY") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_target") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_startX") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_startY") type QName(PackageNamespace(""), "Number") end
+  trait method QName(PackageNamespace(""), "killProps") flag OVERRIDE
+   method
+    refid "com.greensock.plugins:ScalePlugin/instance/killProps"
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 3
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "overwriteProps")
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_i
+      setlocal2
+
+      jump                L20
+
+L8:
+      label
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "overwriteProps")
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:ScalePlugin/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("com.greensock.plugins:ScalePlugin"), PrivateNamespace(null, "com.greensock.plugins:ScalePlugin/instance#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), PackageNamespace("com.greensock"), StaticProtectedNs("com.greensock.plugins:ScalePlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      getlocal1
+      in
+      iffalse             L20
+
+      getlocal0
+      newarray            0
+      setproperty         QName(PackageNamespace(""), "overwriteProps")
+
+      returnvoid
+
+L20:
+      getlocal2
+      dup
+      decrement_i
+      setlocal2
+
+      iftrue              L8
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "onInitTween") flag OVERRIDE
+   method
+    refid "com.greensock.plugins:ScalePlugin/instance/onInitTween"
+    param QName(PackageNamespace(""), "Object")
+    param null
+    param QName(PackageNamespace("com.greensock"), "TweenLite")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 4
+     localcount 5
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal1
+      pushstring          "scaleX"
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "hasOwnProperty"), 1
+      iftrue              L8
+
+      pushfalse
+      returnvalue
+
+L8:
+      getlocal0
+      getlocal1
+      initproperty        QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_target")
+
+      getlocal0
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_target")
+      getproperty         Multiname("scaleX", [PrivateNamespace(null, "com.greensock.plugins:ScalePlugin/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("com.greensock.plugins:ScalePlugin"), PrivateNamespace(null, "com.greensock.plugins:ScalePlugin/instance#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), PackageNamespace("com.greensock"), StaticProtectedNs("com.greensock.plugins:ScalePlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      initproperty        QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_startX")
+
+      getlocal0
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_target")
+      getproperty         Multiname("scaleY", [PrivateNamespace(null, "com.greensock.plugins:ScalePlugin/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("com.greensock.plugins:ScalePlugin"), PrivateNamespace(null, "com.greensock.plugins:ScalePlugin/instance#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), PackageNamespace("com.greensock"), StaticProtectedNs("com.greensock.plugins:ScalePlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      initproperty        QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_startY")
+
+      getlocal2
+      typeof
+      pushstring          "number"
+      ifne                L38
+
+      getlocal0
+      getlocal2
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_startX")
+      subtract
+      initproperty        QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_changeX")
+
+      getlocal0
+      getlocal2
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_startY")
+      subtract
+      initproperty        QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_changeY")
+
+      jump                L49
+
+L38:
+      getlocal0
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Number")
+      getlocal2
+      callproperty        QName(PackageNamespace(""), "Number"), 1
+      dup
+      setlocal            4
+
+      initproperty        QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_changeY")
+
+      getlocal            4
+      kill                4
+      initproperty        QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_changeX")
+
+L49:
+      pushtrue
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "changeFactor") flag OVERRIDE
+   method
+    refid "com.greensock.plugins:ScalePlugin/instance/changeFactor/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_target")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_startX")
+      getlocal1
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_changeX")
+      multiply
+      add
+      setproperty         Multiname("scaleX", [PrivateNamespace(null, "com.greensock.plugins:ScalePlugin/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("com.greensock.plugins:ScalePlugin"), PrivateNamespace(null, "com.greensock.plugins:ScalePlugin/instance#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), PackageNamespace("com.greensock"), StaticProtectedNs("com.greensock.plugins:ScalePlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_target")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_startY")
+      getlocal1
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:ScalePlugin"), "_changeY")
+      multiply
+      add
+      setproperty         Multiname("scaleY", [PrivateNamespace(null, "com.greensock.plugins:ScalePlugin/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("com.greensock.plugins:ScalePlugin"), PrivateNamespace(null, "com.greensock.plugins:ScalePlugin/instance#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), PackageNamespace("com.greensock"), StaticProtectedNs("com.greensock.plugins:ScalePlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "com.greensock.plugins:ScalePlugin/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findproperty        QName(PackageNamespace(""), "API")
+    pushbyte            1
+    initproperty        QName(PackageNamespace(""), "API")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "API") slotid 1 type QName(PackageNamespace(""), "Number") value Double(1) end
+end ; class

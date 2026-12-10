@@ -1,0 +1,1434 @@
+class
+ refid "Playtomic:PRequest"
+ instance QName(PackageInternalNs("Playtomic"), "PRequest")
+  extends QName(PackageNamespace("flash.net"), "URLLoader")
+  flag SEALED
+  flag FINAL
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("Playtomic:PRequest")
+  iinit
+   refid "Playtomic:PRequest/instance/init"
+   body
+    maxstack 3
+    localcount 1
+    initscopedepth 6
+    maxscopedepth 7
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     findpropstrict      QName(PackageNamespace("flash.net"), "URLRequest")
+     constructprop       QName(PackageNamespace("flash.net"), "URLRequest"), 0
+     initproperty        QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+
+     getlocal0
+     constructsuper      0
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     pushstring          "ioError"
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Fail")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     pushstring          "networkError"
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Fail")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     pushstring          "verifyError"
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Fail")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     pushstring          "diskError"
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Fail")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     pushstring          "securityError"
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Fail")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     pushstring          "httpStatus"
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "HTTPStatusIgnore")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     pushstring          "complete"
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Complete")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest") type QName(PackageNamespace("flash.net"), "URLRequest") end
+  trait slot QName(PrivateNamespace(null, "Playtomic:PRequest"), "callback") type QName(PackageNamespace(""), "Function") end
+  trait slot QName(PrivateNamespace(null, "Playtomic:PRequest"), "postdata") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(PrivateNamespace(null, "Playtomic:PRequest"), "time") type QName(PackageNamespace(""), "int") end
+  trait slot QName(PrivateNamespace(null, "Playtomic:PRequest"), "complete") type QName(PackageNamespace(""), "Function") end
+  trait slot QName(PrivateNamespace(null, "Playtomic:PRequest"), "handled") type QName(PackageNamespace(""), "Boolean") end
+  trait slot QName(PrivateNamespace(null, "Playtomic:PRequest"), "logging") type QName(PackageNamespace(""), "Boolean") end
+ end ; instance
+ cinit
+  refid "Playtomic:PRequest/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 5
+   maxscopedepth 6
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait method QName(PackageNamespace(""), "Escape") flag FINAL dispid 8
+  method
+   refid "Playtomic:PRequest/class/Escape"
+   param QName(PackageNamespace(""), "String")
+   returns QName(PackageNamespace(""), "String")
+   body
+    maxstack 2
+    localcount 2
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     getlocal1
+     pushnull
+     ifne                L7
+
+     pushstring          ""
+     returnvalue
+
+L7:
+     getlocal1
+     pushstring          "%"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+     pushstring          "%25"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     coerce_s
+     setlocal1
+
+     getlocal1
+     pushstring          ";"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+     pushstring          "%3B"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     coerce_s
+     setlocal1
+
+     getlocal1
+     pushstring          "?"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+     pushstring          "%3F"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     coerce_s
+     setlocal1
+
+     getlocal1
+     pushstring          "/"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+     pushstring          "%2F"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     coerce_s
+     setlocal1
+
+     getlocal1
+     pushstring          ":"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+     pushstring          "%3A"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     coerce_s
+     setlocal1
+
+     getlocal1
+     pushstring          "#"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+     pushstring          "%23"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     coerce_s
+     setlocal1
+
+     getlocal1
+     pushstring          "&"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+     pushstring          "%26"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     coerce_s
+     setlocal1
+
+     getlocal1
+     pushstring          "="
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+     pushstring          "%3D"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     coerce_s
+     setlocal1
+
+     getlocal1
+     pushstring          "+"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+     pushstring          "%2B"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     coerce_s
+     setlocal1
+
+     getlocal1
+     pushstring          "$"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+     pushstring          "%24"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     coerce_s
+     setlocal1
+
+     getlocal1
+     pushstring          ","
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+     pushstring          "%2C"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     coerce_s
+     setlocal1
+
+     getlocal1
+     pushstring          " "
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+     pushstring          "%20"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     coerce_s
+     setlocal1
+
+     getlocal1
+     pushstring          "<"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+     pushstring          "%3C"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     coerce_s
+     setlocal1
+
+     getlocal1
+     pushstring          ">"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+     pushstring          "%3E"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     coerce_s
+     setlocal1
+
+     getlocal1
+     pushstring          "~"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+     pushstring          "%7E"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     coerce_s
+     setlocal1
+
+     getlocal1
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "Load") flag FINAL dispid 7
+  method
+   refid "Playtomic:PRequest/class/Load"
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "Function")
+   param QName(PackageNamespace(""), "Function")
+   param QName(PackageNamespace(""), "Object")
+   returns QName(PackageNamespace(""), "void")
+   flag NEED_ACTIVATION
+   flag HAS_OPTIONAL
+   optional Null()
+   body
+    maxstack 7
+    localcount 9
+    initscopedepth 6
+    maxscopedepth 11
+    code
+     getlocal0
+     pushscope
+
+     newactivation
+     dup
+     setlocal            6
+
+     pushscope
+
+     getscopeobject      1
+     pushnull
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+     setslot             6
+
+     getscopeobject      1
+     pushnull
+     coerce_s
+     setslot             11
+
+     getscopeobject      1
+     pushnull
+     coerce              QName(PackageNamespace("flash.utils"), "ByteArray")
+     setslot             12
+
+     getscopeobject      1
+     pushnull
+     coerce              QName(PackageNamespace("flash.net"), "URLVariables")
+     setslot             13
+
+     getscopeobject      1
+     getlocal1
+     setslot             1
+
+     getscopeobject      1
+     getlocal2
+     setslot             2
+
+     getscopeobject      1
+     getlocal3
+     setslot             3
+
+     getscopeobject      1
+     getlocal            4
+     setslot             4
+
+     getscopeobject      1
+     getlocal            5
+     setslot             5
+
+     getscopeobject      1
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Pool")
+     getproperty         QName(PackageNamespace(""), "length")
+     pushbyte            0
+     greaterthan
+     iffalse             L47
+
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Pool")
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "pop"), 0
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+     jump                L50
+
+L47:
+     getlocal0
+     construct           0
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+L50:
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+     setslot             6
+
+     getscopeobject      1
+     getslot             6
+     pushbyte            0
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "time")
+
+     getscopeobject      1
+     getslot             6
+     pushfalse
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "handled")
+
+     getscopeobject      1
+     getslot             6
+     getscopeobject      1
+     getslot             3
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "complete")
+
+     getscopeobject      1
+     getslot             6
+     getscopeobject      1
+     getslot             4
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "callback")
+
+     getscopeobject      1
+     getslot             6
+     pushfalse
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "logging")
+
+     getscopeobject      1
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "URL")
+     pushstring          "&r="
+     add
+     getlex              QName(PackageNamespace(""), "Math")
+     callproperty        QName(PackageNamespace(""), "random"), 0
+     add
+     pushstring          "Z"
+     add
+     setslot             7
+
+     getscopeobject      1
+     findpropstrict      QName(PackageNamespace(""), "String")
+     findpropstrict      QName(PackageNamespace(""), "Date")
+     constructprop       QName(PackageNamespace(""), "Date"), 0
+     getproperty         QName(PackageNamespace(""), "time")
+     callproperty        QName(PackageNamespace(""), "String"), 1
+     pushbyte            0
+     pushbyte            10
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "substring"), 2
+     coerce_s
+     setslot             8
+
+     getscopeobject      1
+     getlex              QName(PackageInternalNs("Playtomic"), "Encode")
+     findpropstrict      QName(PackageNamespace(""), "Date")
+     constructprop       QName(PackageNamespace(""), "Date"), 0
+     getproperty         QName(PackageNamespace(""), "time")
+     getlex              QName(PackageNamespace(""), "Math")
+     callproperty        QName(PackageNamespace(""), "random"), 0
+     multiply
+     getlex              QName(PackageNamespace("Playtomic"), "Log")
+     getproperty         QName(PackageInternalNs("Playtomic"), "GUID")
+     add
+     callproperty        QName(PackageInternalNs("Playtomic"), "MD5"), 1
+     coerce_s
+     setslot             9
+
+     getscopeobject      1
+     findpropstrict      QName(PackageNamespace(""), "Array")
+     constructprop       QName(PackageNamespace(""), "Array"), 0
+     coerce              QName(PackageNamespace(""), "Array")
+     setslot             10
+
+     getscopeobject      1
+     getslot             10
+     pushstring          "nonce="
+     getscopeobject      1
+     getslot             9
+     add
+     callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "push"), 1
+
+     getscopeobject      1
+     getslot             10
+     pushstring          "timestamp="
+     getscopeobject      1
+     getslot             8
+     add
+     callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "push"), 1
+
+     pushbyte            0
+     setlocal            7
+
+     getscopeobject      1
+     getslot             5
+     coerce_a
+     setlocal            8
+
+     jump                L157
+
+L135:
+     label
+     getscopeobject      1
+     getlocal            8
+     getlocal            7
+     nextname
+     coerce_s
+     setslot             11
+
+     getscopeobject      1
+     getslot             10
+     getscopeobject      1
+     getslot             11
+     pushstring          "="
+     add
+     findpropstrict      QName(PackageNamespace(""), "Escape")
+     getscopeobject      1
+     getslot             5
+     getscopeobject      1
+     getslot             11
+     getproperty         MultinameL([PrivateNamespace(null, "Playtomic:PRequest"), PrivateNamespace(null, "Playtomic:PRequest/class"), PackageNamespace(""), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:PRequest"), StaticProtectedNs("Playtomic:PRequest"), StaticProtectedNs("flash.net:URLLoader"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+     callproperty        QName(PackageNamespace(""), "Escape"), 1
+     add
+     callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "push"), 1
+
+L157:
+     hasnext2            8, 7
+     iftrue              L135
+
+     kill                8
+     kill                7
+     findpropstrict      QName(PrivateNamespace(null, "Playtomic:PRequest"), "GenerateKey")
+     pushstring          "section"
+     getscopeobject      1
+     getslot             1
+     getscopeobject      1
+     getslot             10
+     callpropvoid        QName(PrivateNamespace(null, "Playtomic:PRequest"), "GenerateKey"), 3
+
+     findpropstrict      QName(PrivateNamespace(null, "Playtomic:PRequest"), "GenerateKey")
+     pushstring          "action"
+     getscopeobject      1
+     getslot             2
+     getscopeobject      1
+     getslot             10
+     callpropvoid        QName(PrivateNamespace(null, "Playtomic:PRequest"), "GenerateKey"), 3
+
+     findpropstrict      QName(PrivateNamespace(null, "Playtomic:PRequest"), "GenerateKey")
+     pushstring          "signature"
+     getscopeobject      1
+     getslot             9
+     getscopeobject      1
+     getslot             8
+     add
+     getscopeobject      1
+     getslot             1
+     add
+     getscopeobject      1
+     getslot             2
+     add
+     getscopeobject      1
+     getslot             7
+     add
+     getlex              QName(PackageNamespace("Playtomic"), "Log")
+     getproperty         QName(PackageInternalNs("Playtomic"), "GUID")
+     add
+     getscopeobject      1
+     getslot             10
+     callpropvoid        QName(PrivateNamespace(null, "Playtomic:PRequest"), "GenerateKey"), 3
+
+     getscopeobject      1
+     findpropstrict      QName(PackageNamespace("flash.utils"), "ByteArray")
+     constructprop       QName(PackageNamespace("flash.utils"), "ByteArray"), 0
+     coerce              QName(PackageNamespace("flash.utils"), "ByteArray")
+     setslot             12
+
+     getscopeobject      1
+     getslot             12
+     getscopeobject      1
+     getslot             10
+     pushstring          "&"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     callpropvoid        QName(PackageNamespace(""), "writeUTFBytes"), 1
+
+     getscopeobject      1
+     getslot             12
+     pushbyte            0
+     setproperty         QName(PackageNamespace(""), "position")
+
+     getscopeobject      1
+     findpropstrict      QName(PackageNamespace("flash.net"), "URLVariables")
+     constructprop       QName(PackageNamespace("flash.net"), "URLVariables"), 0
+     coerce              QName(PackageNamespace("flash.net"), "URLVariables")
+     setslot             13
+
+     getscopeobject      1
+     getslot             13
+     pushstring          "data"
+     findpropstrict      QName(PackageNamespace(""), "Escape")
+     getlex              QName(PackageInternalNs("Playtomic"), "Encode")
+     getscopeobject      1
+     getslot             12
+     callproperty        QName(PackageInternalNs("Playtomic"), "Base64"), 1
+     callproperty        QName(PackageNamespace(""), "Escape"), 1
+     setproperty         MultinameL([PrivateNamespace(null, "Playtomic:PRequest"), PrivateNamespace(null, "Playtomic:PRequest/class"), PackageNamespace(""), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:PRequest"), StaticProtectedNs("Playtomic:PRequest"), StaticProtectedNs("flash.net:URLLoader"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+     getscopeobject      1
+     getslot             6
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     getscopeobject      1
+     getslot             7
+     setproperty         QName(PackageNamespace(""), "url")
+
+     getscopeobject      1
+     getslot             6
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     pushstring          "POST"
+     setproperty         QName(PackageNamespace(""), "method")
+
+     getscopeobject      1
+     getslot             6
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     getscopeobject      1
+     getslot             13
+     setproperty         QName(PackageNamespace(""), "data")
+
+     getscopeobject      1
+     getslot             6
+     getscopeobject      1
+     getslot             5
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "postdata")
+
+L250:
+     getscopeobject      1
+     getslot             6
+     getscopeobject      1
+     getslot             6
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     callpropvoid        QName(PackageNamespace(""), "load"), 1
+
+L256:
+     jump                L284
+
+L257:
+     getlocal0
+     pushscope
+
+     getlocal            6
+     pushscope
+
+     newcatch            0
+     dup
+     setlocal            7
+
+     dup
+     pushscope
+
+     swap
+     setslot             1
+
+     getscopeobject      1
+     getslot             6
+     getscopeobject      1
+     getslot             6
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "callback")
+     getscopeobject      1
+     getslot             6
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "postdata")
+     pushnull
+     findpropstrict      QName(PackageNamespace("Playtomic"), "Response")
+     pushbyte            0
+     pushbyte            1
+     constructprop       QName(PackageNamespace("Playtomic"), "Response"), 2
+     callpropvoid        QName(PrivateNamespace(null, "Playtomic:PRequest"), "complete"), 4
+
+     popscope
+     kill                7
+L284:
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Queue")
+     getscopeobject      1
+     getslot             6
+     callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "push"), 1
+
+     returnvoid
+    end ; code
+    try from L250 to L256 target L257 type QName(PackageNamespace(""), "Error") name QName(PackageNamespace(""), "s") end
+    trait slot QName(PackageInternalNs("Playtomic"), "callback") slotid 4 type QName(PackageNamespace(""), "Function") end
+    trait slot QName(PackageInternalNs("Playtomic"), "nonce") slotid 9 type QName(PackageNamespace(""), "String") end
+    trait slot QName(PackageInternalNs("Playtomic"), "postvars") slotid 13 type QName(PackageNamespace("flash.net"), "URLVariables") end
+    trait slot QName(PackageInternalNs("Playtomic"), "request") slotid 6 type QName(PackageInternalNs("Playtomic"), "PRequest") end
+    trait slot QName(PackageInternalNs("Playtomic"), "timestamp") slotid 8 type QName(PackageNamespace(""), "String") end
+    trait slot QName(PackageInternalNs("Playtomic"), "postdata") slotid 5 type QName(PackageNamespace(""), "Object") value Null() end
+    trait slot QName(PackageInternalNs("Playtomic"), "key") slotid 11 type QName(PackageNamespace(""), "String") end
+    trait slot QName(PackageInternalNs("Playtomic"), "section") slotid 1 type QName(PackageNamespace(""), "String") end
+    trait slot QName(PackageInternalNs("Playtomic"), "url") slotid 7 type QName(PackageNamespace(""), "String") end
+    trait slot QName(PackageInternalNs("Playtomic"), "pd") slotid 10 type QName(PackageNamespace(""), "Array") end
+    trait slot QName(PackageInternalNs("Playtomic"), "action") slotid 2 type QName(PackageNamespace(""), "String") end
+    trait slot QName(PackageInternalNs("Playtomic"), "complete") slotid 3 type QName(PackageNamespace(""), "Function") end
+    trait slot QName(PackageInternalNs("Playtomic"), "pda") slotid 12 type QName(PackageNamespace("flash.utils"), "ByteArray") end
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "SendReferrer") flag FINAL dispid 5
+  method
+   refid "Playtomic:PRequest/class/SendReferrer"
+   param QName(PackageNamespace(""), "String")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     findpropstrict      QName(PackageNamespace(""), "trace")
+     pushstring          "Referral traffic logging is for premium users only, if your account is not premium the data you send will be ignored."
+     callpropvoid        QName(PackageNamespace(""), "trace"), 1
+
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Pool")
+     getproperty         QName(PackageNamespace(""), "length")
+     pushbyte            0
+     greaterthan
+     iffalse             L14
+
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Pool")
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "pop"), 0
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+     jump                L17
+
+L14:
+     getlocal0
+     construct           0
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+L17:
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+     setlocal2
+
+     getlocal2
+     pushbyte            0
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "time")
+
+     getlocal2
+     pushfalse
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "handled")
+
+     getlocal2
+     pushnull
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "complete")
+
+     getlocal2
+     pushnull
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "callback")
+
+     getlocal2
+     pushtrue
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "logging")
+
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "URLStub")
+     pushstring          "/tracker/r.aspx?"
+     add
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "URLTail")
+     add
+     pushstring          "&"
+     add
+     getlex              QName(PackageNamespace(""), "Math")
+     callproperty        QName(PackageNamespace(""), "random"), 0
+     add
+     pushstring          "Z"
+     add
+     setproperty         QName(PackageNamespace(""), "url")
+
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     pushstring          "POST"
+     setproperty         QName(PackageNamespace(""), "method")
+
+     findpropstrict      QName(PackageNamespace("flash.net"), "URLVariables")
+     constructprop       QName(PackageNamespace("flash.net"), "URLVariables"), 0
+     coerce              QName(PackageNamespace("flash.net"), "URLVariables")
+     setlocal3
+
+     getlocal3
+     pushstring          "referrer"
+     findpropstrict      QName(PackageNamespace(""), "Escape")
+     getlocal1
+     callproperty        QName(PackageNamespace(""), "Escape"), 1
+     setproperty         MultinameL([PrivateNamespace(null, "Playtomic:PRequest"), PrivateNamespace(null, "Playtomic:PRequest/class"), PackageNamespace(""), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:PRequest"), StaticProtectedNs("Playtomic:PRequest"), StaticProtectedNs("flash.net:URLLoader"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     getlocal3
+     setproperty         QName(PackageNamespace(""), "data")
+
+     getlocal2
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     callpropvoid        QName(PackageNamespace(""), "load"), 1
+
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Queue")
+     getlocal2
+     callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "push"), 1
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PrivateNamespace(null, "Playtomic:PRequest"), "GenerateKey") flag FINAL dispid 9
+  method
+   refid "Playtomic:PRequest/class/Playtomic:PRequest/GenerateKey"
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "Array")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 5
+    localcount 4
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     getlocal3
+     callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "sort"), 0
+
+     getlocal3
+     getlocal1
+     pushstring          "="
+     add
+     getlex              QName(PackageInternalNs("Playtomic"), "Encode")
+     getlocal3
+     pushstring          "&"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "join"), 1
+     getlocal2
+     add
+     callproperty        QName(PackageInternalNs("Playtomic"), "MD5"), 1
+     add
+     callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "push"), 1
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "SendStatistics") flag FINAL dispid 4
+  method
+   refid "Playtomic:PRequest/class/SendStatistics"
+   param QName(PackageNamespace(""), "Function")
+   param QName(PackageNamespace(""), "String")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Pool")
+     getproperty         QName(PackageNamespace(""), "length")
+     pushbyte            0
+     greaterthan
+     iffalse             L11
+
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Pool")
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "pop"), 0
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+     jump                L14
+
+L11:
+     getlocal0
+     construct           0
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+L14:
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+     setlocal3
+
+     getlocal3
+     pushbyte            0
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "time")
+
+     getlocal3
+     pushfalse
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "handled")
+
+     getlocal3
+     getlocal1
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "complete")
+
+     getlocal3
+     pushnull
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "callback")
+
+     getlocal3
+     pushtrue
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "logging")
+
+     getlocal3
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "URLStub")
+     getlocal2
+     add
+     getlocal2
+     pushstring          "?"
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "indexOf"), 1
+     pushbyte            -1
+     greaterthan
+     iffalse             L45
+
+     pushstring          "&"
+     coerce_a
+     jump                L47
+
+L45:
+     pushstring          "?"
+     coerce_a
+L47:
+     add
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "URLTail")
+     add
+     pushstring          "&"
+     add
+     getlex              QName(PackageNamespace(""), "Math")
+     callproperty        QName(PackageNamespace(""), "random"), 0
+     add
+     pushstring          "Z"
+     add
+     setproperty         QName(PackageNamespace(""), "url")
+
+     getlocal3
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     pushstring          "GET"
+     setproperty         QName(PackageNamespace(""), "method")
+
+     getlocal3
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     pushnull
+     setproperty         QName(PackageNamespace(""), "data")
+
+     getlocal3
+     pushnull
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "postdata")
+
+     getlocal3
+     getlocal3
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     callpropvoid        QName(PackageNamespace(""), "load"), 1
+
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Queue")
+     getlocal3
+     callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "push"), 1
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PrivateNamespace(null, "Playtomic:PRequest"), "HTTPStatusIgnore") flag FINAL dispid 13
+  method
+   refid "Playtomic:PRequest/class/Playtomic:PRequest/HTTPStatusIgnore"
+   param QName(PackageNamespace("flash.events"), "Event")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 1
+    localcount 2
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PrivateNamespace(null, "Playtomic:PRequest"), "Fail") flag FINAL dispid 12
+  method
+   refid "Playtomic:PRequest/class/Playtomic:PRequest/Fail"
+   param QName(PackageNamespace("flash.events"), "Event")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 7
+    localcount 3
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "target")
+     getlex              QName(PackageInternalNs("Playtomic"), "PRequest")
+     astypelate
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+     setlocal2
+
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "handled")
+     iffalse             L12
+
+     returnvoid
+
+L12:
+     getlocal2
+     pushtrue
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "handled")
+
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "complete")
+     pushnull
+     ifne                L20
+
+     returnvoid
+
+L20:
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "logging")
+     iffalse             L27
+
+     getlocal2
+     pushfalse
+     callpropvoid        QName(PrivateNamespace(null, "Playtomic:PRequest"), "complete"), 1
+
+     jump                L38
+
+L27:
+     getlocal2
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "callback")
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "postdata")
+     pushnull
+     findpropstrict      QName(PackageNamespace("Playtomic"), "Response")
+     pushbyte            0
+     pushbyte            1
+     constructprop       QName(PackageNamespace("Playtomic"), "Response"), 2
+     callpropvoid        QName(PrivateNamespace(null, "Playtomic:PRequest"), "complete"), 4
+
+L38:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PrivateNamespace(null, "Playtomic:PRequest"), "Dispose") flag FINAL dispid 14
+  method
+   refid "Playtomic:PRequest/class/Playtomic:PRequest/Dispose"
+   param QName(PackageInternalNs("Playtomic"), "PRequest")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 2
+    localcount 2
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     getlocal1
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "handled")
+     iftrue              L10
+
+     getlocal1
+     pushtrue
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "handled")
+
+     getlocal1
+     callpropvoid        QName(PackageNamespace(""), "close"), 0
+
+L10:
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Pool")
+     getlocal1
+     callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "push"), 1
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait slot QName(PrivateNamespace(null, "Playtomic:PRequest"), "URL") slotid 5 type QName(PackageNamespace(""), "String") end
+ trait method QName(PrivateNamespace(null, "Playtomic:PRequest"), "TimeoutHandler") flag FINAL dispid 10
+  method
+   refid "Playtomic:PRequest/class/Playtomic:PRequest/TimeoutHandler"
+   param QName(PackageNamespace("flash.events"), "Event")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 7
+    localcount 6
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     pushnull
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+     setlocal2
+
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Queue")
+     getproperty         QName(PackageNamespace(""), "length")
+     decrement
+     convert_i
+     setlocal3
+
+     jump                L64
+
+L11:
+     label
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Queue")
+     getlocal3
+     getproperty         MultinameL([PrivateNamespace(null, "Playtomic:PRequest"), PrivateNamespace(null, "Playtomic:PRequest/class"), PackageNamespace(""), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:PRequest"), StaticProtectedNs("Playtomic:PRequest"), StaticProtectedNs("flash.net:URLLoader"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+     setlocal2
+
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "handled")
+     iftrue              L54
+
+     getlocal2
+     dup
+     setlocal            4
+
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "time")
+     increment_i
+     setlocal            5
+
+     getlocal            4
+     getlocal            5
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "time")
+
+     kill                5
+     kill                4
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "time")
+     pushbyte            40
+     ifnlt               L36
+
+     jump                L61
+
+L36:
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "logging")
+     iffalse             L43
+
+     getlocal2
+     pushfalse
+     callpropvoid        QName(PrivateNamespace(null, "Playtomic:PRequest"), "complete"), 1
+
+     jump                L54
+
+L43:
+     getlocal2
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "callback")
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "postdata")
+     pushnull
+     findpropstrict      QName(PackageNamespace("Playtomic"), "Response")
+     pushbyte            0
+     pushbyte            3
+     constructprop       QName(PackageNamespace("Playtomic"), "Response"), 2
+     callpropvoid        QName(PrivateNamespace(null, "Playtomic:PRequest"), "complete"), 4
+
+L54:
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Queue")
+     getlocal3
+     pushbyte            1
+     callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "splice"), 2
+
+     findpropstrict      QName(PrivateNamespace(null, "Playtomic:PRequest"), "Dispose")
+     getlocal2
+     callpropvoid        QName(PrivateNamespace(null, "Playtomic:PRequest"), "Dispose"), 1
+
+L61:
+     getlocal3
+     decrement_i
+     setlocal3
+
+L64:
+     getlocal3
+     pushbyte            -1
+     ifgt                L11
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait slot QName(PrivateNamespace(null, "Playtomic:PRequest"), "Queue") slotid 2 type TypeName(QName(PackageNamespace("__AS3__.vec"), "Vector")<QName(PackageInternalNs("Playtomic"), "PRequest")>) end
+ trait method QName(PackageNamespace(""), "SendPEvent") flag FINAL dispid 6
+  method
+   refid "Playtomic:PRequest/class/SendPEvent"
+   param QName(PackageNamespace(""), "Object")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 5
+    localcount 5
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Pool")
+     getproperty         QName(PackageNamespace(""), "length")
+     pushbyte            0
+     greaterthan
+     iffalse             L11
+
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Pool")
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "pop"), 0
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+     jump                L14
+
+L11:
+     getlocal0
+     construct           0
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+L14:
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+     setlocal2
+
+     getlocal2
+     pushbyte            0
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "time")
+
+     getlocal2
+     pushfalse
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "handled")
+
+     getlocal2
+     pushnull
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "complete")
+
+     getlocal2
+     pushnull
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "callback")
+
+     getlocal2
+     pushtrue
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "logging")
+
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "URLStub")
+     pushstring          "/tracker/p.aspx?"
+     add
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "URLTail")
+     add
+     pushstring          "&"
+     add
+     getlex              QName(PackageNamespace(""), "Math")
+     callproperty        QName(PackageNamespace(""), "random"), 0
+     add
+     pushstring          "Z"
+     add
+     setproperty         QName(PackageNamespace(""), "url")
+
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     pushstring          "POST"
+     setproperty         QName(PackageNamespace(""), "method")
+
+     findpropstrict      QName(PackageNamespace("flash.utils"), "ByteArray")
+     constructprop       QName(PackageNamespace("flash.utils"), "ByteArray"), 0
+     coerce              QName(PackageNamespace("flash.utils"), "ByteArray")
+     setlocal3
+
+     getlocal3
+     findpropstrict      QName(PackageNamespace("Playtomic"), "JSONEncoder")
+     getlocal1
+     constructprop       QName(PackageNamespace("Playtomic"), "JSONEncoder"), 1
+     callproperty        QName(PackageNamespace(""), "getString"), 0
+     callpropvoid        QName(PackageNamespace(""), "writeUTFBytes"), 1
+
+     getlocal3
+     pushbyte            0
+     setproperty         QName(PackageNamespace(""), "position")
+
+     findpropstrict      QName(PackageNamespace("flash.net"), "URLVariables")
+     constructprop       QName(PackageNamespace("flash.net"), "URLVariables"), 0
+     coerce              QName(PackageNamespace("flash.net"), "URLVariables")
+     dup
+     setlocal            4
+
+     pushstring          "data"
+     findpropstrict      QName(PackageNamespace(""), "Escape")
+     getlex              QName(PackageInternalNs("Playtomic"), "Encode")
+     getlocal3
+     callproperty        QName(PackageInternalNs("Playtomic"), "Base64"), 1
+     callproperty        QName(PackageNamespace(""), "Escape"), 1
+     setproperty         MultinameL([PrivateNamespace(null, "Playtomic:PRequest"), PrivateNamespace(null, "Playtomic:PRequest/class"), PackageNamespace(""), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:PRequest"), StaticProtectedNs("Playtomic:PRequest"), StaticProtectedNs("flash.net:URLLoader"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     getlocal            4
+     setproperty         QName(PackageNamespace(""), "data")
+
+     getlocal2
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "urlRequest")
+     callpropvoid        QName(PackageNamespace(""), "load"), 1
+
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Queue")
+     getlocal2
+     callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "push"), 1
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "Initialise") flag FINAL dispid 3
+  method
+   refid "Playtomic:PRequest/class/Initialise"
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     findproperty        QName(PrivateNamespace(null, "Playtomic:PRequest"), "Pool")
+     getlex              Multiname("Vector", [PrivateNamespace(null, "Playtomic:PRequest"), PrivateNamespace(null, "Playtomic:PRequest/class"), PackageNamespace(""), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:PRequest"), StaticProtectedNs("Playtomic:PRequest"), StaticProtectedNs("flash.net:URLLoader"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object"), PackageNamespace("__AS3__.vec")])
+     getlex              QName(PackageInternalNs("Playtomic"), "PRequest")
+     applytype           1
+     construct           0
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "Pool")
+
+     findproperty        QName(PrivateNamespace(null, "Playtomic:PRequest"), "Queue")
+     getlex              Multiname("Vector", [PrivateNamespace(null, "Playtomic:PRequest"), PrivateNamespace(null, "Playtomic:PRequest/class"), PackageNamespace(""), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:PRequest"), StaticProtectedNs("Playtomic:PRequest"), StaticProtectedNs("flash.net:URLLoader"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object"), PackageNamespace("__AS3__.vec")])
+     getlex              QName(PackageInternalNs("Playtomic"), "PRequest")
+     applytype           1
+     construct           0
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "Queue")
+
+     findproperty        QName(PrivateNamespace(null, "Playtomic:PRequest"), "URLStub")
+     getlex              QName(PackageNamespace("Playtomic"), "Log")
+     getproperty         QName(PackageInternalNs("Playtomic"), "UseSSL")
+     iffalse             L21
+
+     pushstring          "https://g"
+     coerce_a
+     jump                L23
+
+L21:
+     pushstring          "http://g"
+     coerce_a
+L23:
+     getlex              QName(PackageNamespace("Playtomic"), "Log")
+     getproperty         QName(PackageInternalNs("Playtomic"), "GUID")
+     add
+     pushstring          ".api.playtomic.com"
+     add
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "URLStub")
+
+     findproperty        QName(PrivateNamespace(null, "Playtomic:PRequest"), "URLTail")
+     pushstring          "swfid="
+     getlex              QName(PackageNamespace("Playtomic"), "Log")
+     getproperty         QName(PackageInternalNs("Playtomic"), "SWFID")
+     add
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "URLTail")
+
+     findproperty        QName(PrivateNamespace(null, "Playtomic:PRequest"), "URL")
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "URLStub")
+     pushstring          "/v3/api.aspx?"
+     add
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "URLTail")
+     add
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "URL")
+
+     findpropstrict      QName(PackageNamespace("flash.utils"), "Timer")
+     pushshort           500
+     constructprop       QName(PackageNamespace("flash.utils"), "Timer"), 1
+     coerce              QName(PackageNamespace("flash.utils"), "Timer")
+     setlocal1
+
+     getlocal1
+     pushstring          "timer"
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "TimeoutHandler")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     getlocal1
+     callpropvoid        QName(PackageNamespace(""), "start"), 0
+
+     pushbyte            0
+     setlocal2
+
+     jump                L62
+
+L56:
+     label
+     getlex              QName(PrivateNamespace(null, "Playtomic:PRequest"), "Pool")
+     getlocal0
+     construct           0
+     callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "push"), 1
+
+     inclocal_i          2
+L62:
+     getlocal2
+     pushbyte            20
+     iflt                L56
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PrivateNamespace(null, "Playtomic:PRequest"), "Complete") flag FINAL dispid 11
+  method
+   refid "Playtomic:PRequest/class/Playtomic:PRequest/Complete"
+   param QName(PackageNamespace("flash.events"), "Event")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 7
+    localcount 6
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "target")
+     getlex              QName(PackageInternalNs("Playtomic"), "PRequest")
+     astypelate
+     coerce              QName(PackageInternalNs("Playtomic"), "PRequest")
+     setlocal2
+
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "handled")
+     iffalse             L12
+
+     returnvoid
+
+L12:
+     getlocal2
+     pushtrue
+     setproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "handled")
+
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "complete")
+     pushnull
+     ifne                L20
+
+     returnvoid
+
+L20:
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "logging")
+     iffalse             L27
+
+     getlocal2
+     pushtrue
+     callpropvoid        QName(PrivateNamespace(null, "Playtomic:PRequest"), "complete"), 1
+
+     returnvoid
+
+L27:
+     findpropstrict      QName(PackageNamespace(""), "XML")
+     getlocal2
+     getproperty         QName(PackageNamespace(""), "data")
+     callproperty        QName(PackageNamespace(""), "XML"), 1
+     coerce              QName(PackageNamespace(""), "XML")
+     setlocal3
+
+     findpropstrict      QName(PackageNamespace(""), "parseInt")
+     getlocal3
+     pushstring          "status"
+     getproperty         MultinameL([PrivateNamespace(null, "Playtomic:PRequest"), PrivateNamespace(null, "Playtomic:PRequest/class"), PackageNamespace(""), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:PRequest"), StaticProtectedNs("Playtomic:PRequest"), StaticProtectedNs("flash.net:URLLoader"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+     callproperty        QName(PackageNamespace(""), "parseInt"), 1
+     convert_i
+     setlocal            4
+
+     findpropstrict      QName(PackageNamespace(""), "parseInt")
+     getlocal3
+     pushstring          "errorcode"
+     getproperty         MultinameL([PrivateNamespace(null, "Playtomic:PRequest"), PrivateNamespace(null, "Playtomic:PRequest/class"), PackageNamespace(""), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:PRequest"), StaticProtectedNs("Playtomic:PRequest"), StaticProtectedNs("flash.net:URLLoader"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+     callproperty        QName(PackageNamespace(""), "parseInt"), 1
+     convert_i
+     setlocal            5
+
+     getlocal2
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "callback")
+     getlocal2
+     getproperty         QName(PrivateNamespace(null, "Playtomic:PRequest"), "postdata")
+     getlocal3
+     findpropstrict      QName(PackageNamespace("Playtomic"), "Response")
+     getlocal            4
+     getlocal            5
+     constructprop       QName(PackageNamespace("Playtomic"), "Response"), 2
+     callpropvoid        QName(PrivateNamespace(null, "Playtomic:PRequest"), "complete"), 4
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait slot QName(PrivateNamespace(null, "Playtomic:PRequest"), "Pool") slotid 1 type TypeName(QName(PackageNamespace("__AS3__.vec"), "Vector")<QName(PackageInternalNs("Playtomic"), "PRequest")>) end
+ trait slot QName(PrivateNamespace(null, "Playtomic:PRequest"), "URLStub") slotid 3 type QName(PackageNamespace(""), "String") end
+ trait slot QName(PrivateNamespace(null, "Playtomic:PRequest"), "URLTail") slotid 4 type QName(PackageNamespace(""), "String") end
+end ; class

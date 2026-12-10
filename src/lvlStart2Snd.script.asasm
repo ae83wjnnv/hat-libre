@@ -1,0 +1,37 @@
+script
+ sinit
+  refid "lvlStart2Snd/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("lvlStart2Snd", [PackageNamespace("")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    newclass            "lvlStart2Snd"
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace(""), "lvlStart2Snd")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace(""), "lvlStart2Snd")
+  #include "lvlStart2Snd.class.asasm"
+ end ; trait
+end ; script

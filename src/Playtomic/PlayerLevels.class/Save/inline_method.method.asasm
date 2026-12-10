@@ -1,0 +1,55 @@
+method
+ refid "Playtomic:PlayerLevels/class/Save/inline_method"
+ param QName(PackageNamespace(""), "Object")
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 5
+  localcount 2
+  initscopedepth 4
+  maxscopedepth 4
+  code
+   getlex              QName(PackageInternalNs("Playtomic"), "level")
+   getlocal1
+   pushstring          "id"
+   getproperty         MultinameL([PrivateNamespace(null, "Playtomic:PlayerLevels/class#0"), PackageNamespace(""), PackageInternalNs("Playtomic"), PrivateNamespace(null, "Playtomic:PlayerLevels/class#1"), PackageNamespace("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:PlayerLevels"), StaticProtectedNs("Playtomic:PlayerLevels"), StaticProtectedNs("Object")])
+   setproperty         QName(PackageNamespace(""), "LevelId")
+
+   getlex              QName(PackageInternalNs("Playtomic"), "level")
+   getlocal1
+   pushstring          "permalink"
+   getproperty         MultinameL([PrivateNamespace(null, "Playtomic:PlayerLevels/class#0"), PackageNamespace(""), PackageInternalNs("Playtomic"), PrivateNamespace(null, "Playtomic:PlayerLevels/class#1"), PackageNamespace("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:PlayerLevels"), StaticProtectedNs("Playtomic:PlayerLevels"), StaticProtectedNs("Object")])
+   setproperty         QName(PackageNamespace(""), "Permalink")
+
+   getlex              QName(PackageInternalNs("Playtomic"), "level")
+   getlocal1
+   pushstring          "name"
+   getproperty         MultinameL([PrivateNamespace(null, "Playtomic:PlayerLevels/class#0"), PackageNamespace(""), PackageInternalNs("Playtomic"), PrivateNamespace(null, "Playtomic:PlayerLevels/class#1"), PackageNamespace("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:PlayerLevels"), StaticProtectedNs("Playtomic:PlayerLevels"), StaticProtectedNs("Object")])
+   setproperty         QName(PackageNamespace(""), "Name")
+
+   getlex              QName(PackageInternalNs("Playtomic"), "callback")
+   pushnull
+   ifeq                L32
+
+   findpropstrict      QName(PackageInternalNs("Playtomic"), "callback")
+   getlex              QName(PackageInternalNs("Playtomic"), "level")
+   findpropstrict      QName(PackageNamespace("Playtomic"), "Response")
+   getlocal1
+   pushstring          "success"
+   getproperty         MultinameL([PrivateNamespace(null, "Playtomic:PlayerLevels/class#0"), PackageNamespace(""), PackageInternalNs("Playtomic"), PrivateNamespace(null, "Playtomic:PlayerLevels/class#1"), PackageNamespace("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:PlayerLevels"), StaticProtectedNs("Playtomic:PlayerLevels"), StaticProtectedNs("Object")])
+   iffalse             L27
+
+   pushbyte            1
+   jump                L28
+
+L27:
+   pushbyte            0
+L28:
+   pushbyte            0
+   constructprop       QName(PackageNamespace("Playtomic"), "Response"), 2
+   callproplex         QName(PackageInternalNs("Playtomic"), "callback"), 2
+   pop
+L32:
+   returnvoid
+  end ; code
+ end ; body
+end ; method

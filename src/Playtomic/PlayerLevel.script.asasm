@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "Playtomic:PlayerLevel/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("PlayerLevel", [PackageNamespace("Playtomic")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "Playtomic:PlayerLevel"
+    popscope
+    initproperty        QName(PackageNamespace("Playtomic"), "PlayerLevel")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("Playtomic"), "PlayerLevel")
+  #include "PlayerLevel.class.asasm"
+ end ; trait
+end ; script

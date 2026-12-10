@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "Playtomic:Data/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("Data", [PackageNamespace("Playtomic")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "Playtomic:Data"
+    popscope
+    initproperty        QName(PackageNamespace("Playtomic"), "Data")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("Playtomic"), "Data")
+  #include "Data.class.asasm"
+ end ; trait
+end ; script

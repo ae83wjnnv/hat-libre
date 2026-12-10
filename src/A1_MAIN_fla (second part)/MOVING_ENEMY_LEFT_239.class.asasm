@@ -1,0 +1,462 @@
+class
+ refid "A1_MAIN_fla:MOVING_ENEMY_LEFT_239"
+ instance QName(PackageNamespace("A1_MAIN_fla"), "MOVING_ENEMY_LEFT_239")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239")
+  iinit
+   refid "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance/init"
+   body
+    maxstack 5
+    localcount 1
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     findpropstrict      QName(PackageNamespace(""), "addFrameScript")
+     pushbyte            0
+     getlocal0
+     getproperty         QName(PackageInternalNs("A1_MAIN_fla"), "frame1")
+     pushbyte            16
+     getlocal0
+     getproperty         QName(PackageInternalNs("A1_MAIN_fla"), "frame17")
+     callpropvoid        QName(PackageNamespace(""), "addFrameScript"), 4
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "lastX") end
+  trait slot QName(PackageNamespace(""), "lastY") end
+  trait slot QName(PackageNamespace(""), "movingCollision") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageNamespace(""), "fryerBehaviour") end
+  trait slot QName(PackageNamespace(""), "theBehaviour") type QName(PackageNamespace("flash.text"), "TextField") end
+  trait slot QName(PackageNamespace(""), "theDirection") type QName(PackageNamespace("flash.text"), "TextField") end
+  trait slot QName(PackageNamespace(""), "init") end
+  trait method QName(PackageNamespace(""), "remove")
+   method
+    refid "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance/remove"
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      findproperty        QName(PackageNamespace(""), "x")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "startX")
+      initproperty        QName(PackageNamespace(""), "x")
+
+      findproperty        QName(PackageNamespace(""), "y")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "startY")
+      initproperty        QName(PackageNamespace(""), "y")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "theDirection")
+      getproperty         QName(PackageNamespace(""), "text")
+      pushstring          ""
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.display"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushstring          "R"
+      ifne                L23
+
+      getlocal0
+      pushstring          "RIGHT"
+      initproperty        QName(PackageNamespace(""), "moveDirection")
+
+      jump                L61
+
+L23:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "theDirection")
+      getproperty         QName(PackageNamespace(""), "text")
+      pushstring          ""
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.display"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushstring          "L"
+      ifne                L36
+
+      getlocal0
+      pushstring          "LEFT"
+      initproperty        QName(PackageNamespace(""), "moveDirection")
+
+      jump                L61
+
+L36:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "theDirection")
+      getproperty         QName(PackageNamespace(""), "text")
+      pushstring          ""
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.display"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushstring          "U"
+      ifne                L49
+
+      getlocal0
+      pushstring          "UP"
+      initproperty        QName(PackageNamespace(""), "moveDirection")
+
+      jump                L61
+
+L49:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "theDirection")
+      getproperty         QName(PackageNamespace(""), "text")
+      pushstring          ""
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.display"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushstring          "D"
+      ifne                L61
+
+      getlocal0
+      pushstring          "DOWN"
+      initproperty        QName(PackageNamespace(""), "moveDirection")
+
+L61:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "c1")
+      pushbyte            1
+      callpropvoid        QName(PackageNamespace(""), "gotoAndPlay"), 1
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "c2")
+      pushbyte            1
+      callpropvoid        QName(PackageNamespace(""), "gotoAndPlay"), 1
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "bopped")
+      iffalse             L78
+
+      getlocal0
+      pushfalse
+      initproperty        QName(PackageNamespace(""), "bopped")
+
+      findpropstrict      QName(PackageNamespace(""), "gotoAndStop")
+      pushbyte            1
+      callpropvoid        QName(PackageNamespace(""), "gotoAndStop"), 1
+
+L78:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "theSpeed") type QName(PackageNamespace("flash.text"), "TextField") end
+  trait slot QName(PackageNamespace(""), "showType") end
+  trait slot QName(PackageNamespace(""), "bopped") end
+  trait method QName(PackageInternalNs("A1_MAIN_fla"), "frame17")
+   method
+    refid "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance/A1_MAIN_fla:frame17"
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace(""), "stop")
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageInternalNs("A1_MAIN_fla"), "frame1")
+   method
+    refid "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance/A1_MAIN_fla:frame1"
+    body
+     maxstack 5
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlocal0
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         Multiname("init", [PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.display"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushnull
+      ifne                L191
+
+      getlocal0
+      pushtrue
+      initproperty        QName(PackageNamespace(""), "init")
+
+      getlocal0
+      pushstring          "norm"
+      initproperty        QName(PackageNamespace(""), "faceType")
+
+      getlex              QName(PackageNamespace(""), "parent")
+      getlex              QName(PackageNamespace("flash.display"), "MovieClip")
+      astypelate
+      getproperty         Multiname("movingFryerArray", [PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.display"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      getlocal0
+      callpropvoid        Multiname("push", [PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.display"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 1
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "parent")
+      getproperty         QName(PackageNamespace(""), "parent")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      getproperty         Multiname("debugMode", [PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.display"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushtrue
+      ifeq                L44
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "movingCollision")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "theSpeed")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "theDirection")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "theBehaviour")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+L44:
+      getlocal0
+      getlex              QName(PackageNamespace(""), "y")
+      initproperty        QName(PackageNamespace(""), "startY")
+
+      getlocal0
+      getlex              QName(PackageNamespace(""), "x")
+      initproperty        QName(PackageNamespace(""), "startX")
+
+      getlocal0
+      getlex              QName(PackageNamespace(""), "x")
+      initproperty        QName(PackageNamespace(""), "lastX")
+
+      getlocal0
+      getlex              QName(PackageNamespace(""), "y")
+      initproperty        QName(PackageNamespace(""), "lastY")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Number")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "theSpeed")
+      getproperty         QName(PackageNamespace(""), "text")
+      callproperty        QName(PackageNamespace(""), "Number"), 1
+      initproperty        QName(PackageNamespace(""), "moveSpeed")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "theDirection")
+      getproperty         QName(PackageNamespace(""), "text")
+      pushstring          ""
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.display"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushstring          "R"
+      ifne                L76
+
+      getlocal0
+      pushstring          "RIGHT"
+      initproperty        QName(PackageNamespace(""), "moveDirection")
+
+      jump                L114
+
+L76:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "theDirection")
+      getproperty         QName(PackageNamespace(""), "text")
+      pushstring          ""
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.display"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushstring          "L"
+      ifne                L89
+
+      getlocal0
+      pushstring          "LEFT"
+      initproperty        QName(PackageNamespace(""), "moveDirection")
+
+      jump                L114
+
+L89:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "theDirection")
+      getproperty         QName(PackageNamespace(""), "text")
+      pushstring          ""
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.display"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushstring          "U"
+      ifne                L102
+
+      getlocal0
+      pushstring          "UP"
+      initproperty        QName(PackageNamespace(""), "moveDirection")
+
+      jump                L114
+
+L102:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "theDirection")
+      getproperty         QName(PackageNamespace(""), "text")
+      pushstring          ""
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.display"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushstring          "D"
+      ifne                L114
+
+      getlocal0
+      pushstring          "DOWN"
+      initproperty        QName(PackageNamespace(""), "moveDirection")
+
+L114:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "theBehaviour")
+      getproperty         QName(PackageNamespace(""), "text")
+      pushstring          ""
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.display"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushstring          "A"
+      ifne                L127
+
+      getlocal0
+      pushstring          "KILLER"
+      initproperty        QName(PackageNamespace(""), "fryerBehaviour")
+
+      jump                L152
+
+L127:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "theBehaviour")
+      getproperty         QName(PackageNamespace(""), "text")
+      pushstring          ""
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.display"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushstring          "B"
+      ifne                L140
+
+      getlocal0
+      pushstring          "BOP"
+      initproperty        QName(PackageNamespace(""), "fryerBehaviour")
+
+      jump                L152
+
+L140:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "theBehaviour")
+      getproperty         QName(PackageNamespace(""), "text")
+      pushstring          ""
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "split"), 1
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#0"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace(null, "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/instance#1"), PackageNamespace("A1_MAIN_fla"), PackageInternalNs("A1_MAIN_fla"), PackageNamespace("adobe.utils"), PackageNamespace("flash.accessibility"), PackageNamespace("flash.desktop"), PackageNamespace("flash.display"), PackageNamespace("flash.errors"), PackageNamespace("flash.events"), PackageNamespace("flash.external"), PackageNamespace("flash.filters"), PackageNamespace("flash.geom"), PackageNamespace("flash.media"), PackageNamespace("flash.net"), PackageNamespace("flash.printing"), PackageNamespace("flash.profiler"), PackageNamespace("flash.sampler"), PackageNamespace("flash.system"), PackageNamespace("flash.text"), PackageNamespace("flash.text.engine"), PackageNamespace("flash.ui"), PackageNamespace("flash.utils"), PackageNamespace("flash.xml"), ProtectedNamespace("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("A1_MAIN_fla:MOVING_ENEMY_LEFT_239"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushstring          "C"
+      ifne                L152
+
+      getlocal0
+      pushstring          "PLATFORM"
+      initproperty        QName(PackageNamespace(""), "fryerBehaviour")
+
+L152:
+      getlocal0
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      callproperty        QName(PackageNamespace(""), "random"), 0
+      pushbyte            1
+      pushbyte            2
+      add
+      decrement
+      multiply
+      callproperty        QName(PackageNamespace(""), "floor"), 1
+      pushbyte            1
+      add
+      initproperty        QName(PackageNamespace(""), "showType")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "showType")
+      pushbyte            1
+      ifne                L178
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "c1")
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "c2")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      jump                L186
+
+L178:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "c2")
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "c1")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+L186:
+      findpropstrict      QName(PackageNamespace(""), "stop")
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+      getlocal0
+      pushfalse
+      initproperty        QName(PackageNamespace(""), "bopped")
+
+L191:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "moveDirection") end
+  trait slot QName(PackageNamespace(""), "c1") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageNamespace(""), "c2") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageNamespace(""), "startX") end
+  trait slot QName(PackageNamespace(""), "startY") end
+  trait slot QName(PackageNamespace(""), "moveSpeed") end
+  trait slot QName(PackageNamespace(""), "faceType") end
+ end ; instance
+ cinit
+  refid "A1_MAIN_fla:MOVING_ENEMY_LEFT_239/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

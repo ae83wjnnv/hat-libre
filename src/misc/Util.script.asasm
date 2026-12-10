@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "misc:Util/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("Util", [PackageNamespace("misc")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "misc:Util"
+    popscope
+    initproperty        QName(PackageNamespace("misc"), "Util")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("misc"), "Util")
+  #include "Util.class.asasm"
+ end ; trait
+end ; script

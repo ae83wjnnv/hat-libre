@@ -1,0 +1,420 @@
+class
+ refid "com.greensock.core:SimpleTimeline"
+ instance QName(PackageNamespace("com.greensock.core"), "SimpleTimeline")
+  extends QName(PackageNamespace("com.greensock.core"), "TweenCore")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("com.greensock.core:SimpleTimeline")
+  iinit
+   refid "com.greensock.core:SimpleTimeline/instance/init"
+   param QName(PackageNamespace(""), "Object")
+   flag HAS_OPTIONAL
+   optional Null()
+   body
+    maxstack 3
+    localcount 2
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     pushbyte            0
+     getlocal1
+     constructsuper      2
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "autoRemoveChildren") type QName(PackageNamespace(""), "Boolean") end
+  trait getter QName(PackageNamespace(""), "rawTime")
+   method
+    refid "com.greensock.core:SimpleTimeline/instance/rawTime/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTotalTime")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(ProtectedNamespace("com.greensock.core:SimpleTimeline"), "_lastChild") type QName(PackageNamespace("com.greensock.core"), "TweenCore") end
+  trait method QName(PackageNamespace(""), "insert")
+   method
+    refid "com.greensock.core:SimpleTimeline/instance/insert"
+    param QName(PackageNamespace("com.greensock.core"), "TweenCore")
+    param null
+    returns QName(PackageNamespace("com.greensock.core"), "TweenCore")
+    flag HAS_OPTIONAL
+    optional Integer(0)
+    body
+     maxstack 4
+     localcount 3
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "cachedOrphan")
+      not
+      dup
+      iffalse             L11
+
+      pop
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "timeline")
+      convert_b
+L11:
+      iffalse             L17
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "timeline")
+      getlocal1
+      pushtrue
+      callpropvoid        QName(PackageNamespace(""), "remove"), 2
+
+L17:
+      getlocal1
+      getlocal0
+      setproperty         QName(PackageNamespace(""), "timeline")
+
+      getlocal1
+      findpropstrict      QName(PackageNamespace(""), "Number")
+      getlocal2
+      callproperty        QName(PackageNamespace(""), "Number"), 1
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "delay")
+      add
+      setproperty         QName(PackageNamespace(""), "cachedStartTime")
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "gc")
+      iffalse             L35
+
+      getlocal1
+      pushtrue
+      pushtrue
+      callpropvoid        QName(PackageNamespace(""), "setEnabled"), 2
+
+L35:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "cachedPaused")
+      iffalse             L51
+
+      getlocal1
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "cachedStartTime")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "rawTime")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "cachedStartTime")
+      subtract
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "cachedTimeScale")
+      divide
+      add
+      setproperty         QName(PackageNamespace(""), "cachedPauseTime")
+
+L51:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.core:SimpleTimeline"), "_lastChild")
+      iffalse             L59
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.core:SimpleTimeline"), "_lastChild")
+      getlocal1
+      setproperty         QName(PackageNamespace(""), "nextNode")
+
+      jump                L62
+
+L59:
+      getlocal0
+      getlocal1
+      initproperty        QName(ProtectedNamespace("com.greensock.core:SimpleTimeline"), "_firstChild")
+
+L62:
+      getlocal1
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.core:SimpleTimeline"), "_lastChild")
+      setproperty         QName(PackageNamespace(""), "prevNode")
+
+      getlocal0
+      getlocal1
+      initproperty        QName(ProtectedNamespace("com.greensock.core:SimpleTimeline"), "_lastChild")
+
+      getlocal1
+      pushnull
+      setproperty         QName(PackageNamespace(""), "nextNode")
+
+      getlocal1
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "cachedOrphan")
+
+      getlocal1
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "renderTime") flag OVERRIDE
+   method
+    refid "com.greensock.core:SimpleTimeline/instance/renderTime"
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Boolean")
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "void")
+    flag HAS_OPTIONAL
+    optional False()
+    optional False()
+    body
+     maxstack 4
+     localcount 7
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushnan
+      setlocal            5
+
+      pushnull
+      coerce              QName(PackageNamespace("com.greensock.core"), "TweenCore")
+      setlocal            6
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.core:SimpleTimeline"), "_firstChild")
+      coerce              QName(PackageNamespace("com.greensock.core"), "TweenCore")
+      setlocal            4
+
+      getlocal0
+      getlocal1
+      setproperty         QName(PackageNamespace(""), "cachedTotalTime")
+
+      getlocal0
+      getlocal1
+      setproperty         QName(PackageNamespace(""), "cachedTime")
+
+      jump                L89
+
+L18:
+      label
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "nextNode")
+      coerce              QName(PackageNamespace("com.greensock.core"), "TweenCore")
+      setlocal            6
+
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "active")
+      convert_b
+      dup
+      iftrue              L45
+
+      pop
+      getlocal1
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "cachedStartTime")
+      greaterequals
+      dup
+      iffalse             L39
+
+      pop
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "cachedPaused")
+      not
+L39:
+      dup
+      iffalse             L45
+
+      pop
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "gc")
+      not
+L45:
+      iffalse             L86
+
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "cachedReversed")
+      iftrue              L61
+
+      getlocal            4
+      getlocal1
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "cachedStartTime")
+      subtract
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "cachedTimeScale")
+      multiply
+      getlocal2
+      pushfalse
+      callpropvoid        QName(PackageNamespace(""), "renderTime"), 3
+
+      jump                L86
+
+L61:
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "cacheIsDirty")
+      iffalse             L68
+
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "totalDuration")
+      convert_d
+      jump                L71
+
+L68:
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "cachedTotalDuration")
+      convert_d
+L71:
+      convert_d
+      setlocal            5
+
+      getlocal            4
+      getlocal            5
+      getlocal1
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "cachedStartTime")
+      subtract
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "cachedTimeScale")
+      multiply
+      subtract
+      getlocal2
+      pushfalse
+      callpropvoid        QName(PackageNamespace(""), "renderTime"), 3
+
+L86:
+      getlocal            6
+      coerce              QName(PackageNamespace("com.greensock.core"), "TweenCore")
+      setlocal            4
+
+L89:
+      getlocal            4
+      iftrue              L18
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(ProtectedNamespace("com.greensock.core:SimpleTimeline"), "_firstChild") type QName(PackageNamespace("com.greensock.core"), "TweenCore") end
+  trait method QName(PackageNamespace(""), "remove")
+   method
+    refid "com.greensock.core:SimpleTimeline/instance/remove"
+    param QName(PackageNamespace("com.greensock.core"), "TweenCore")
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "void")
+    flag HAS_OPTIONAL
+    optional False()
+    body
+     maxstack 3
+     localcount 3
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "cachedOrphan")
+      iffalse             L6
+
+      returnvoid
+
+L6:
+      getlocal2
+      iftrue              L12
+
+      getlocal1
+      pushfalse
+      pushtrue
+      callpropvoid        QName(PackageNamespace(""), "setEnabled"), 2
+
+L12:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "nextNode")
+      iffalse             L21
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "nextNode")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "prevNode")
+      setproperty         QName(PackageNamespace(""), "prevNode")
+
+      jump                L29
+
+L21:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.core:SimpleTimeline"), "_lastChild")
+      getlocal1
+      ifne                L29
+
+      getlocal0
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "prevNode")
+      initproperty        QName(ProtectedNamespace("com.greensock.core:SimpleTimeline"), "_lastChild")
+
+L29:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "prevNode")
+      iffalse             L38
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "prevNode")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "nextNode")
+      setproperty         QName(PackageNamespace(""), "nextNode")
+
+      jump                L46
+
+L38:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.core:SimpleTimeline"), "_firstChild")
+      getlocal1
+      ifne                L46
+
+      getlocal0
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "nextNode")
+      initproperty        QName(ProtectedNamespace("com.greensock.core:SimpleTimeline"), "_firstChild")
+
+L46:
+      getlocal1
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "cachedOrphan")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "com.greensock.core:SimpleTimeline/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

@@ -1,0 +1,709 @@
+class
+ refid "com.greensock.plugins:TweenPlugin"
+ instance QName(PackageNamespace("com.greensock.plugins"), "TweenPlugin")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("com.greensock.plugins:TweenPlugin")
+  iinit
+   refid "com.greensock.plugins:TweenPlugin/instance/init"
+   body
+    maxstack 2
+    localcount 1
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     newarray            0
+     initproperty        QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "_tweens")
+
+     getlocal0
+     constructsuper      0
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "activeDisable") type QName(PackageNamespace(""), "Boolean") end
+  trait slot QName(PackageNamespace(""), "onInitAllProps") type QName(PackageNamespace(""), "Function") end
+  trait slot QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "_tweens") type QName(PackageNamespace(""), "Array") end
+  trait slot QName(PackageNamespace(""), "onDisable") type QName(PackageNamespace(""), "Function") end
+  trait setter QName(PackageNamespace(""), "changeFactor")
+   method
+    refid "com.greensock.plugins:TweenPlugin/instance/changeFactor/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 2
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal1
+      callpropvoid        QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "updateTweens"), 1
+
+      getlocal0
+      getlocal1
+      initproperty        QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "_changeFactor")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "propName") type QName(PackageNamespace(""), "String") end
+  trait slot QName(PackageNamespace(""), "onEnable") type QName(PackageNamespace(""), "Function") end
+  trait slot QName(PackageNamespace(""), "round") type QName(PackageNamespace(""), "Boolean") end
+  trait method QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "updateTweens")
+   method
+    refid "com.greensock.plugins:TweenPlugin/instance/com.greensock.plugins:TweenPlugin:updateTweens"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 5
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace("com.greensock.core"), "PropTween")
+      setlocal3
+
+      pushnan
+      setlocal            4
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "_tweens")
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_i
+      setlocal2
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "round")
+      iffalse             L64
+
+      jump                L56
+
+L16:
+      label
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "_tweens")
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      coerce              QName(PackageNamespace("com.greensock.core"), "PropTween")
+      setlocal3
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "start")
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "change")
+      getlocal1
+      multiply
+      add
+      convert_d
+      dup
+      setlocal            4
+
+      pushbyte            0
+      ifngt               L46
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "property")
+      getlocal            4
+      pushdouble          0.5
+      add
+      pushbyte            0
+      rshift
+      setproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+      jump                L56
+
+L46:
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "property")
+      getlocal            4
+      pushdouble          0.5
+      subtract
+      pushbyte            0
+      rshift
+      setproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+L56:
+      getlocal2
+      decrement_i
+      dup
+      convert_i
+      setlocal2
+
+      pushbyte            -1
+      ifgt                L16
+
+      jump                L91
+
+L64:
+      jump                L84
+
+L65:
+      label
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "_tweens")
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      coerce              QName(PackageNamespace("com.greensock.core"), "PropTween")
+      setlocal3
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "property")
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "start")
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "change")
+      getlocal1
+      multiply
+      add
+      setproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+L84:
+      getlocal2
+      decrement_i
+      dup
+      convert_i
+      setlocal2
+
+      pushbyte            -1
+      ifgt                L65
+
+L91:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "addTween")
+   method
+    refid "com.greensock.plugins:TweenPlugin/instance/com.greensock.plugins:TweenPlugin:addTween"
+    param QName(PackageNamespace(""), "Object")
+    param QName(PackageNamespace(""), "String")
+    param QName(PackageNamespace(""), "Number")
+    param null
+    param QName(PackageNamespace(""), "String")
+    returns QName(PackageNamespace(""), "void")
+    flag HAS_OPTIONAL
+    optional Null()
+    body
+     maxstack 9
+     localcount 7
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      pushnan
+      setlocal            6
+
+      getlocal            4
+      pushnull
+      ifeq                L47
+
+      getlocal            4
+      typeof
+      pushstring          "number"
+      ifne                L18
+
+      findpropstrict      QName(PackageNamespace(""), "Number")
+      getlocal            4
+      callproperty        QName(PackageNamespace(""), "Number"), 1
+      getlocal3
+      subtract
+      convert_d
+      jump                L22
+
+L18:
+      findpropstrict      QName(PackageNamespace(""), "Number")
+      getlocal            4
+      callproperty        QName(PackageNamespace(""), "Number"), 1
+      convert_d
+L22:
+      convert_d
+      dup
+      setlocal            6
+
+      pushbyte            0
+      ifeq                L47
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "_tweens")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "_tweens")
+      getproperty         QName(PackageNamespace(""), "length")
+      findpropstrict      QName(PackageNamespace("com.greensock.core"), "PropTween")
+      getlocal1
+      getlocal2
+      getlocal3
+      getlocal            6
+      getlocal            5
+      coerce_s
+      dup
+      iftrue              L44
+
+      pop
+      getlocal2
+      coerce_s
+L44:
+      pushfalse
+      constructprop       QName(PackageNamespace("com.greensock.core"), "PropTween"), 6
+      setproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+L47:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "onInitTween")
+   method
+    refid "com.greensock.plugins:TweenPlugin/instance/onInitTween"
+    param QName(PackageNamespace(""), "Object")
+    param null
+    param QName(PackageNamespace("com.greensock"), "TweenLite")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 6
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "propName")
+      getlocal1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "propName")
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      getlocal2
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "propName")
+      callpropvoid        QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "addTween"), 5
+
+      pushtrue
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "changeFactor")
+   method
+    refid "com.greensock.plugins:TweenPlugin/instance/changeFactor/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "_changeFactor")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "priority") type QName(PackageNamespace(""), "int") value Integer(0) end
+  trait slot QName(PackageNamespace(""), "overwriteProps") type QName(PackageNamespace(""), "Array") end
+  trait method QName(PackageNamespace(""), "killProps")
+   method
+    refid "com.greensock.plugins:TweenPlugin/instance/killProps"
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 3
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "overwriteProps")
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_i
+      setlocal2
+
+      jump                L21
+
+L8:
+      label
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "overwriteProps")
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      getlocal1
+      in
+      iffalse             L21
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "overwriteProps")
+      getlocal2
+      pushbyte            1
+      callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "splice"), 2
+
+L21:
+      getlocal2
+      decrement_i
+      dup
+      convert_i
+      setlocal2
+
+      pushbyte            -1
+      ifgt                L8
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "_tweens")
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_i
+      setlocal2
+
+      jump                L50
+
+L34:
+      label
+      findpropstrict      QName(PackageNamespace("com.greensock.core"), "PropTween")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "_tweens")
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      callproperty        QName(PackageNamespace("com.greensock.core"), "PropTween"), 1
+      getproperty         QName(PackageNamespace(""), "name")
+      getlocal1
+      in
+      iffalse             L50
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "_tweens")
+      getlocal2
+      pushbyte            1
+      callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "splice"), 2
+
+L50:
+      getlocal2
+      decrement_i
+      dup
+      convert_i
+      setlocal2
+
+      pushbyte            -1
+      ifgt                L34
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "onComplete") type QName(PackageNamespace(""), "Function") end
+  trait slot QName(ProtectedNamespace("com.greensock.plugins:TweenPlugin"), "_changeFactor") type QName(PackageNamespace(""), "Number") value Integer(0) end
+ end ; instance
+ cinit
+  refid "com.greensock.plugins:TweenPlugin/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    findproperty        QName(PackageNamespace(""), "VERSION")
+    pushdouble          1.4
+    initproperty        QName(PackageNamespace(""), "VERSION")
+
+    findproperty        QName(PackageNamespace(""), "API")
+    pushbyte            1
+    initproperty        QName(PackageNamespace(""), "API")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait method QName(PackageNamespace(""), "activate") flag FINAL dispid 4
+  method
+   refid "com.greensock.plugins:TweenPlugin/class/activate"
+   param QName(PackageNamespace(""), "Array")
+   returns QName(PackageNamespace(""), "Boolean")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     getlocal0
+     pushscope
+
+     pushnull
+     coerce              QName(PackageNamespace(""), "Object")
+     setlocal3
+
+     getlex              QName(PackageNamespace("com.greensock"), "TweenLite")
+     getlex              QName(PackageNamespace("com.greensock.plugins"), "TweenPlugin")
+     getproperty         QName(PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), "onTweenEvent")
+     setproperty         QName(PackageNamespace(""), "onPluginEvent")
+
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "length")
+     convert_i
+     setlocal2
+
+     jump                L37
+
+L14:
+     label
+     getlocal1
+     getlocal2
+     getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+     pushstring          "API"
+     callproperty        Multiname("hasOwnProperty", [PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")]), 1
+     iffalse             L37
+
+     getlocal1
+     getlocal2
+     getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+     getlex              QName(PackageNamespace(""), "Class")
+     astypelate
+     construct           0
+     coerce              QName(PackageNamespace(""), "Object")
+     setlocal3
+
+     getlex              QName(PackageNamespace("com.greensock"), "TweenLite")
+     getproperty         QName(PackageNamespace(""), "plugins")
+     getlocal3
+     getproperty         Multiname("propName", [PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+     getlocal1
+     getlocal2
+     getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+     setproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+L37:
+     getlocal2
+     dup
+     decrement_i
+     setlocal2
+
+     iftrue              L14
+
+     pushtrue
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait const QName(PackageNamespace(""), "VERSION") slotid 1 type QName(PackageNamespace(""), "Number") value Double(1.4) end
+ trait const QName(PackageNamespace(""), "API") slotid 2 type QName(PackageNamespace(""), "Number") value Double(1) end
+ trait method QName(PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), "onTweenEvent") flag FINAL dispid 3
+  method
+   refid "com.greensock.plugins:TweenPlugin/class/com.greensock.plugins:TweenPlugin/onTweenEvent"
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace("com.greensock"), "TweenLite")
+   returns QName(PackageNamespace(""), "Boolean")
+   body
+    maxstack 4
+    localcount 8
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     getlocal0
+     pushscope
+
+     pushfalse
+     setlocal            4
+
+     pushnull
+     coerce              QName(PackageNamespace(""), "Array")
+     setlocal            5
+
+     pushbyte            0
+     setlocal            6
+
+     getlocal2
+     getproperty         QName(PackageNamespace(""), "cachedPT1")
+     coerce              QName(PackageNamespace("com.greensock.core"), "PropTween")
+     setlocal3
+
+     getlocal1
+     pushstring          "onInitAllProps"
+     ifne                L88
+
+     newarray            0
+     coerce              QName(PackageNamespace(""), "Array")
+     setlocal            5
+
+     pushbyte            0
+     setlocal            6
+
+     jump                L37
+
+L22:
+     label
+     getlocal            5
+     getlocal            6
+     dup
+     increment_i
+     setlocal            6
+
+     dup
+     setlocal            7
+
+     getlocal3
+     setproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+     getlocal3
+     getproperty         QName(PackageNamespace(""), "nextNode")
+     coerce              QName(PackageNamespace("com.greensock.core"), "PropTween")
+     setlocal3
+
+     kill                7
+L37:
+     getlocal3
+     iftrue              L22
+
+     getlocal            5
+     pushstring          "priority"
+     getlex              QName(PackageNamespace(""), "Array")
+     getproperty         QName(PackageNamespace(""), "NUMERIC")
+     getlex              QName(PackageNamespace(""), "Array")
+     getproperty         QName(PackageNamespace(""), "DESCENDING")
+     bitor
+     callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "sortOn"), 2
+
+     jump                L70
+
+L48:
+     label
+     findpropstrict      QName(PackageNamespace("com.greensock.core"), "PropTween")
+     getlocal            5
+     getlocal            6
+     getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+     callproperty        QName(PackageNamespace("com.greensock.core"), "PropTween"), 1
+     getlocal            5
+     getlocal            6
+     pushbyte            1
+     add
+     getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+     setproperty         QName(PackageNamespace(""), "nextNode")
+
+     findpropstrict      QName(PackageNamespace("com.greensock.core"), "PropTween")
+     getlocal            5
+     getlocal            6
+     getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+     callproperty        QName(PackageNamespace("com.greensock.core"), "PropTween"), 1
+     getlocal            5
+     getlocal            6
+     decrement
+     getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+     setproperty         QName(PackageNamespace(""), "prevNode")
+
+L70:
+     getlocal            6
+     decrement_i
+     dup
+     convert_i
+     setlocal            6
+
+     pushbyte            -1
+     ifgt                L48
+
+     getlocal2
+     getlocal            5
+     pushbyte            0
+     getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+     dup
+     setlocal            7
+
+     setproperty         QName(PackageNamespace(""), "cachedPT1")
+
+     getlocal            7
+     kill                7
+     coerce              QName(PackageNamespace("com.greensock.core"), "PropTween")
+     setlocal3
+
+L88:
+     jump                L122
+
+L89:
+     label
+     getlocal3
+     getproperty         QName(PackageNamespace(""), "isPlugin")
+     convert_b
+     dup
+     iffalse             L101
+
+     pop
+     getlocal3
+     getproperty         QName(PackageNamespace(""), "target")
+     getlocal1
+     getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+     convert_b
+L101:
+     iffalse             L118
+
+     getlocal3
+     getproperty         QName(PackageNamespace(""), "target")
+     getproperty         Multiname("activeDisable", [PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+     iffalse             L108
+
+     pushtrue
+     setlocal            4
+
+L108:
+     getlocal3
+     getproperty         QName(PackageNamespace(""), "target")
+     dup
+     setlocal            7
+
+     getlocal1
+     getproperty         MultinameL([PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#0"), PackageNamespace(""), PackageNamespace("com.greensock.core"), PrivateNamespace(null, "com.greensock.plugins:TweenPlugin#1"), PackageNamespace("com.greensock.plugins"), PackageInternalNs("com.greensock.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("com.greensock"), ProtectedNamespace("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("com.greensock.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+     getlocal            7
+     call                0
+     pop
+     kill                7
+L118:
+     getlocal3
+     getproperty         QName(PackageNamespace(""), "nextNode")
+     coerce              QName(PackageNamespace("com.greensock.core"), "PropTween")
+     setlocal3
+
+L122:
+     getlocal3
+     iftrue              L89
+
+     getlocal            4
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

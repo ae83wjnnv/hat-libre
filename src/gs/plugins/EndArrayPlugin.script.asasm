@@ -1,0 +1,33 @@
+script
+ sinit
+  refid "gs.plugins:EndArrayPlugin/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("EndArrayPlugin", [PackageNamespace("gs.plugins")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("gs.plugins"), "TweenPlugin")
+    pushscope
+
+    getlex              QName(PackageNamespace("gs.plugins"), "TweenPlugin")
+    newclass            "gs.plugins:EndArrayPlugin"
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("gs.plugins"), "EndArrayPlugin")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("gs.plugins"), "EndArrayPlugin")
+  #include "EndArrayPlugin.class.asasm"
+ end ; trait
+end ; script

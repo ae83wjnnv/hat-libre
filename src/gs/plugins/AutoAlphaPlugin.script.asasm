@@ -1,0 +1,33 @@
+script
+ sinit
+  refid "gs.plugins:AutoAlphaPlugin/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("AutoAlphaPlugin", [PackageNamespace("gs.plugins")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("gs.plugins"), "TweenPlugin")
+    pushscope
+
+    getlex              QName(PackageNamespace("gs.plugins"), "TweenPlugin")
+    newclass            "gs.plugins:AutoAlphaPlugin"
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("gs.plugins"), "AutoAlphaPlugin")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("gs.plugins"), "AutoAlphaPlugin")
+  #include "AutoAlphaPlugin.class.asasm"
+ end ; trait
+end ; script

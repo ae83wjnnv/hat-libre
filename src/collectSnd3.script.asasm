@@ -1,0 +1,37 @@
+script
+ sinit
+  refid "collectSnd3/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("collectSnd3", [PackageNamespace("")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    newclass            "collectSnd3"
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace(""), "collectSnd3")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace(""), "collectSnd3")
+  #include "collectSnd3.class.asasm"
+ end ; trait
+end ; script

@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "Playtomic:SessionID/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("SessionID", [PackageInternalNs("Playtomic")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "Playtomic:SessionID"
+    popscope
+    initproperty        QName(PackageInternalNs("Playtomic"), "SessionID")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageInternalNs("Playtomic"), "SessionID")
+  #include "SessionID.class.asasm"
+ end ; trait
+end ; script

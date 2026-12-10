@@ -1,0 +1,37 @@
+script
+ sinit
+  refid "applause1Snd/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    newclass            "applause1Snd"
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace(""), "applause1Snd")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace(""), "applause1Snd") slotid 1
+  #include "applause1Snd.class.asasm"
+ end ; trait
+end ; script

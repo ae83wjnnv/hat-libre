@@ -1,0 +1,371 @@
+class
+ refid "lvlSel"
+ instance QName(PackageNamespace(""), "lvlSel")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("lvlSel")
+  iinit
+   refid "lvlSel/instance/init"
+   body
+    maxstack 3
+    localcount 1
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     getlex              QName(PackageNamespace("flash.events"), "Event")
+     getproperty         QName(PackageNamespace(""), "ADDED_TO_STAGE")
+     getlocal0
+     getproperty         QName(PrivateNamespace(null, "lvlSel/instance#0"), "beginClass")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     getlex              QName(PackageNamespace("flash.events"), "Event")
+     getproperty         QName(PackageNamespace(""), "ENTER_FRAME")
+     getlocal0
+     getproperty         QName(PrivateNamespace(null, "lvlSel/instance#0"), "eFrame")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "help") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageInternalNs(""), "_root") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(PackageNamespace(""), "lvlSS") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageInternalNs(""), "del") value False() end
+  trait slot QName(PrivateNamespace(null, "lvlSel/instance#0"), "hudHid") value False() end
+  trait slot QName(PackageNamespace(""), "lvlName") type QName(PackageNamespace("flash.text"), "TextField") end
+  trait method QName(PrivateNamespace(null, "lvlSel/instance#0"), "beginClass")
+   method
+    refid "lvlSel/instance/lvlSel/instance/beginClass"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 2
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      getlex              QName(PackageNamespace(""), "root")
+      callproperty        QName(PackageNamespace("flash.display"), "MovieClip"), 1
+      initproperty        QName(PackageInternalNs(""), "_root")
+
+      findproperty        QName(PackageNamespace(""), "x")
+      pushshort           320
+      initproperty        QName(PackageNamespace(""), "x")
+
+      findproperty        QName(PackageNamespace(""), "y")
+      pushshort           240
+      initproperty        QName(PackageNamespace(""), "y")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g1")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g2")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g3")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "creds")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace(null, "lvlSel/instance#0"), "eFrame")
+   method
+    refid "lvlSel/instance/lvlSel/instance/eFrame"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 2
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("lvlSelect", [PrivateNamespace(null, "lvlSel/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PrivateNamespace(null, "lvlSel/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("lvlSel"), StaticProtectedNs("lvlSel"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      not
+      dup
+      iffalse             L12
+
+      pop
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "del")
+      not
+L12:
+      iffalse             L18
+
+      getlocal0
+      callpropvoid        QName(PackageInternalNs(""), "removeThis"), 0
+
+      getlocal0
+      pushtrue
+      initproperty        QName(PackageInternalNs(""), "del")
+
+L18:
+      getlex              QName(PackageNamespace(""), "currentFrame")
+      pushbyte            35
+      equals
+      dup
+      iffalse             L27
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "lvlSel/instance#0"), "scorePlaced")
+      not
+L27:
+      iffalse             L31
+
+      getlocal0
+      pushtrue
+      initproperty        QName(PrivateNamespace(null, "lvlSel/instance#0"), "scorePlaced")
+
+L31:
+      getlex              QName(PackageNamespace(""), "currentFrame")
+      pushbyte            5
+      equals
+      dup
+      iffalse             L40
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "lvlSel/instance#0"), "hudHid")
+      not
+L40:
+      iffalse             L47
+
+      getlocal0
+      pushtrue
+      initproperty        QName(PrivateNamespace(null, "lvlSel/instance#0"), "hudHid")
+
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      callpropvoid        Multiname("hideHud", [PrivateNamespace(null, "lvlSel/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PrivateNamespace(null, "lvlSel/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("lvlSel"), StaticProtectedNs("lvlSel"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 0
+
+L47:
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("grade", [PrivateNamespace(null, "lvlSel/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PrivateNamespace(null, "lvlSel/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("lvlSel"), StaticProtectedNs("lvlSel"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushbyte            0
+      ifne                L64
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g1")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g2")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g3")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+L64:
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("grade", [PrivateNamespace(null, "lvlSel/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PrivateNamespace(null, "lvlSel/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("lvlSel"), StaticProtectedNs("lvlSel"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushbyte            1
+      ifne                L81
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g1")
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g2")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g3")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+L81:
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("grade", [PrivateNamespace(null, "lvlSel/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PrivateNamespace(null, "lvlSel/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("lvlSel"), StaticProtectedNs("lvlSel"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushbyte            2
+      ifne                L98
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g1")
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g2")
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g3")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+L98:
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("grade", [PrivateNamespace(null, "lvlSel/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PrivateNamespace(null, "lvlSel/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("lvlSel"), StaticProtectedNs("lvlSel"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      pushbyte            3
+      ifne                L115
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g1")
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g2")
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "g3")
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "visible")
+
+L115:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "lvlName")
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("lvlName", [PrivateNamespace(null, "lvlSel/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PrivateNamespace(null, "lvlSel/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("lvlSel"), StaticProtectedNs("lvlSel"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      setproperty         QName(PackageNamespace(""), "text")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "lvlScr")
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("lvlScr", [PrivateNamespace(null, "lvlSel/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PrivateNamespace(null, "lvlSel/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("lvlSel"), StaticProtectedNs("lvlSel"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      setproperty         QName(PackageNamespace(""), "text")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "lvlSS")
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("lvlScreen", [PrivateNamespace(null, "lvlSel/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PrivateNamespace(null, "lvlSel/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("lvlSel"), StaticProtectedNs("lvlSel"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      callpropvoid        QName(PackageNamespace(""), "gotoAndStop"), 1
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "lvlScr") type QName(PackageNamespace("flash.text"), "TextField") end
+  trait method QName(PackageInternalNs(""), "removeThis")
+   method
+    refid "lvlSel/instance/removeThis"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageInternalNs(""), "_root")
+      getproperty         Multiname("lvlSelHolder", [PrivateNamespace(null, "lvlSel/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PrivateNamespace(null, "lvlSel/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("lvlSel"), StaticProtectedNs("lvlSel"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")])
+      getlocal0
+      callpropvoid        Multiname("removeChild", [PrivateNamespace(null, "lvlSel/instance#0"), PackageNamespace(""), PackageNamespace("flash.events"), PackageInternalNs(""), PrivateNamespace(null, "lvlSel/instance#1"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("lvlSel"), StaticProtectedNs("lvlSel"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher"), StaticProtectedNs("Object")]), 1
+
+      findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "ENTER_FRAME")
+      getlocal0
+      getproperty         QName(PrivateNamespace(null, "lvlSel/instance#0"), "eFrame")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "creds") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait method QName(PackageNamespace(""), "showCreds")
+   method
+    refid "lvlSel/instance/showCreds"
+    body
+     maxstack 4
+     localcount 1
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "creds")
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      findpropstrict      QName(PackageNamespace(""), "setChildIndex")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "creds")
+      getlex              QName(PackageNamespace(""), "numChildren")
+      decrement
+      callpropvoid        QName(PackageNamespace(""), "setChildIndex"), 2
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "g1") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageNamespace(""), "g2") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageNamespace(""), "g3") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PrivateNamespace(null, "lvlSel/instance#0"), "scorePlaced") value False() end
+ end ; instance
+ cinit
+  refid "lvlSel/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

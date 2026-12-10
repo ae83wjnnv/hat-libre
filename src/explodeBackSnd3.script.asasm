@@ -1,0 +1,37 @@
+script
+ sinit
+  refid "explodeBackSnd3/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("explodeBackSnd3", [PackageNamespace("")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    newclass            "explodeBackSnd3"
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace(""), "explodeBackSnd3")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace(""), "explodeBackSnd3")
+  #include "explodeBackSnd3.class.asasm"
+ end ; trait
+end ; script

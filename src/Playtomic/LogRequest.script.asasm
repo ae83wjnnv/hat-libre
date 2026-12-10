@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "Playtomic:LogRequest/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("LogRequest", [PackageInternalNs("Playtomic")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "Playtomic:LogRequest"
+    popscope
+    initproperty        QName(PackageInternalNs("Playtomic"), "LogRequest")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageInternalNs("Playtomic"), "LogRequest")
+  #include "LogRequest.class.asasm"
+ end ; trait
+end ; script

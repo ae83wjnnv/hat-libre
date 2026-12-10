@@ -1,0 +1,303 @@
+class
+ refid "gs.plugins:TintPlugin"
+ instance QName(PackageNamespace("gs.plugins"), "TintPlugin")
+  extends QName(PackageNamespace("gs.plugins"), "TweenPlugin")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("gs.plugins:TintPlugin")
+  iinit
+   refid "gs.plugins:TintPlugin/instance/init#0"
+   body
+    maxstack 2
+    localcount 1
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     getlocal0
+     pushstring          "tint"
+     initproperty        QName(PackageNamespace(""), "propName")
+
+     getlocal0
+     pushstring          "tint"
+     newarray            1
+     initproperty        QName(PackageNamespace(""), "overwriteProps")
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_target") type QName(PackageNamespace("flash.display"), "DisplayObject") end
+  trait method QName(PackageNamespace(""), "init")
+   method
+    refid "gs.plugins:TintPlugin/instance/init#1"
+    param QName(PackageNamespace("flash.display"), "DisplayObject")
+    param QName(PackageNamespace("flash.geom"), "ColorTransform")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 9
+     localcount 5
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushbyte            0
+      setlocal3
+
+      pushnull
+      coerce_s
+      setlocal            4
+
+      getlocal0
+      getlocal1
+      initproperty        QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_target")
+
+      getlocal0
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_target")
+      getproperty         QName(PackageNamespace(""), "transform")
+      getproperty         QName(PackageNamespace(""), "colorTransform")
+      initproperty        QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_ct")
+
+      getlex              QName(StaticProtectedNs("gs.plugins:TintPlugin"), "_props")
+      getproperty         QName(PackageNamespace(""), "length")
+      decrement
+      convert_i
+      setlocal3
+
+      jump                L62
+
+L22:
+      label
+      getlex              QName(StaticProtectedNs("gs.plugins:TintPlugin"), "_props")
+      getlocal3
+      getproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TintPlugin/instance#0"), PackageNamespace(""), StaticProtectedNs("gs.plugins:TintPlugin"), PackageNamespace("flash.display"), PrivateNamespace(null, "gs.plugins:TintPlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), ProtectedNamespace("gs.plugins:TintPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      coerce_s
+      setlocal            4
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_ct")
+      getlocal            4
+      getproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TintPlugin/instance#0"), PackageNamespace(""), StaticProtectedNs("gs.plugins:TintPlugin"), PackageNamespace("flash.display"), PrivateNamespace(null, "gs.plugins:TintPlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), ProtectedNamespace("gs.plugins:TintPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      getlocal2
+      getlocal            4
+      getproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TintPlugin/instance#0"), PackageNamespace(""), StaticProtectedNs("gs.plugins:TintPlugin"), PackageNamespace("flash.display"), PrivateNamespace(null, "gs.plugins:TintPlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), ProtectedNamespace("gs.plugins:TintPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      ifeq                L59
+
+      getlex              QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_tweens")
+      getlex              QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "_tweens")
+      getproperty         QName(PackageNamespace(""), "length")
+      findpropstrict      QName(PackageNamespace("gs.utils.tween"), "TweenInfo")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_ct")
+      getlocal            4
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_ct")
+      getlocal            4
+      getproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TintPlugin/instance#0"), PackageNamespace(""), StaticProtectedNs("gs.plugins:TintPlugin"), PackageNamespace("flash.display"), PrivateNamespace(null, "gs.plugins:TintPlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), ProtectedNamespace("gs.plugins:TintPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      getlocal2
+      getlocal            4
+      getproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TintPlugin/instance#0"), PackageNamespace(""), StaticProtectedNs("gs.plugins:TintPlugin"), PackageNamespace("flash.display"), PrivateNamespace(null, "gs.plugins:TintPlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), ProtectedNamespace("gs.plugins:TintPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_ct")
+      getlocal            4
+      getproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TintPlugin/instance#0"), PackageNamespace(""), StaticProtectedNs("gs.plugins:TintPlugin"), PackageNamespace("flash.display"), PrivateNamespace(null, "gs.plugins:TintPlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), ProtectedNamespace("gs.plugins:TintPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      subtract
+      pushstring          "tint"
+      pushfalse
+      constructprop       QName(PackageNamespace("gs.utils.tween"), "TweenInfo"), 6
+      setproperty         MultinameL([PrivateNamespace(null, "gs.plugins:TintPlugin/instance#0"), PackageNamespace(""), StaticProtectedNs("gs.plugins:TintPlugin"), PackageNamespace("flash.display"), PrivateNamespace(null, "gs.plugins:TintPlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), ProtectedNamespace("gs.plugins:TintPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+
+L59:
+      getlocal3
+      decrement_i
+      setlocal3
+
+L62:
+      getlocal3
+      pushbyte            -1
+      ifgt                L22
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_ct") type QName(PackageNamespace("flash.geom"), "ColorTransform") end
+  trait method QName(PackageNamespace(""), "onInitTween") flag OVERRIDE
+   method
+    refid "gs.plugins:TintPlugin/instance/onInitTween"
+    param QName(PackageNamespace(""), "Object")
+    param null
+    param QName(PackageNamespace("gs"), "TweenLite")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 3
+     localcount 5
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal1
+      getlex              QName(PackageNamespace("flash.display"), "DisplayObject")
+      istypelate
+      iftrue              L8
+
+      pushfalse
+      returnvalue
+
+L8:
+      findpropstrict      QName(PackageNamespace("flash.geom"), "ColorTransform")
+      constructprop       QName(PackageNamespace("flash.geom"), "ColorTransform"), 0
+      coerce              QName(PackageNamespace("flash.geom"), "ColorTransform")
+      setlocal            4
+
+      getlocal2
+      pushnull
+      equals
+      not
+      dup
+      iffalse             L25
+
+      pop
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "exposedVars")
+      getproperty         Multiname("removeTint", [PrivateNamespace(null, "gs.plugins:TintPlugin/instance#0"), PackageNamespace(""), StaticProtectedNs("gs.plugins:TintPlugin"), PackageNamespace("flash.display"), PrivateNamespace(null, "gs.plugins:TintPlugin/instance#1"), PackageNamespace("gs.plugins"), PackageInternalNs("gs.plugins"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("gs"), ProtectedNamespace("gs.plugins:TintPlugin"), StaticProtectedNs("gs.plugins:TweenPlugin"), StaticProtectedNs("Object")])
+      pushtrue
+      equals
+      not
+L25:
+      iffalse             L31
+
+      getlocal            4
+      findpropstrict      QName(PackageNamespace(""), "uint")
+      getlocal2
+      callproperty        QName(PackageNamespace(""), "uint"), 1
+      setproperty         QName(PackageNamespace(""), "color")
+
+L31:
+      getlocal0
+      pushtrue
+      initproperty        QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_ignoreAlpha")
+
+      getlocal0
+      getlocal1
+      getlex              QName(PackageNamespace("flash.display"), "DisplayObject")
+      astypelate
+      getlocal            4
+      callpropvoid        QName(PackageNamespace(""), "init"), 2
+
+      pushtrue
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_ignoreAlpha") type QName(PackageNamespace(""), "Boolean") end
+  trait setter QName(PackageNamespace(""), "changeFactor") flag OVERRIDE
+   method
+    refid "gs.plugins:TintPlugin/instance/changeFactor/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 3
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace("flash.geom"), "ColorTransform")
+      setlocal2
+
+      findpropstrict      QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "updateTweens")
+      getlocal1
+      callpropvoid        QName(ProtectedNamespace("gs.plugins:TweenPlugin"), "updateTweens"), 1
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_ignoreAlpha")
+      iffalse             L27
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_target")
+      getproperty         QName(PackageNamespace(""), "transform")
+      getproperty         QName(PackageNamespace(""), "colorTransform")
+      coerce              QName(PackageNamespace("flash.geom"), "ColorTransform")
+      setlocal2
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_ct")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "alphaMultiplier")
+      setproperty         QName(PackageNamespace(""), "alphaMultiplier")
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_ct")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "alphaOffset")
+      setproperty         QName(PackageNamespace(""), "alphaOffset")
+
+L27:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_target")
+      getproperty         QName(PackageNamespace(""), "transform")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("gs.plugins:TintPlugin"), "_ct")
+      setproperty         QName(PackageNamespace(""), "colorTransform")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "gs.plugins:TintPlugin/class/init"
+  body
+   maxstack 9
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findproperty        QName(PackageNamespace(""), "VERSION")
+    pushdouble          1.1
+    initproperty        QName(PackageNamespace(""), "VERSION")
+
+    findproperty        QName(PackageNamespace(""), "API")
+    pushbyte            1
+    initproperty        QName(PackageNamespace(""), "API")
+
+    findproperty        QName(StaticProtectedNs("gs.plugins:TintPlugin"), "_props")
+    pushstring          "redMultiplier"
+    pushstring          "greenMultiplier"
+    pushstring          "blueMultiplier"
+    pushstring          "alphaMultiplier"
+    pushstring          "redOffset"
+    pushstring          "greenOffset"
+    pushstring          "blueOffset"
+    pushstring          "alphaOffset"
+    newarray            8
+    setproperty         QName(StaticProtectedNs("gs.plugins:TintPlugin"), "_props")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait slot QName(StaticProtectedNs("gs.plugins:TintPlugin"), "_props") slotid 3 type QName(PackageNamespace(""), "Array") end
+ trait const QName(PackageNamespace(""), "VERSION") slotid 1 type QName(PackageNamespace(""), "Number") value Double(1.1) end
+ trait const QName(PackageNamespace(""), "API") slotid 2 type QName(PackageNamespace(""), "Number") value Double(1) end
+end ; class

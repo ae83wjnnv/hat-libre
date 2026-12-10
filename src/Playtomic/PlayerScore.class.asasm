@@ -1,0 +1,215 @@
+class
+ refid "Playtomic:PlayerScore"
+ instance QName(PackageNamespace("Playtomic"), "PlayerScore")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag FINAL
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("Playtomic:PlayerScore")
+  iinit
+   refid "Playtomic:PlayerScore/instance/init"
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "int")
+   flag HAS_OPTIONAL
+   optional Utf8("")
+   optional Integer(0)
+   body
+    maxstack 2
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     newobject           0
+     initproperty        QName(PackageNamespace(""), "CustomData")
+
+     getlocal0
+     constructsuper      0
+
+     getlocal0
+     getlocal1
+     initproperty        QName(PackageNamespace(""), "Name")
+
+     getlocal0
+     getlocal2
+     initproperty        QName(PackageNamespace(""), "Points")
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "RDate") type QName(PackageNamespace(""), "String") end
+  trait slot QName(PackageNamespace(""), "SDate") type QName(PackageNamespace(""), "Date") end
+  trait slot QName(PackageNamespace(""), "FBUserId") type QName(PackageNamespace(""), "String") end
+  trait slot QName(PackageNamespace(""), "Points") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(PackageNamespace(""), "CustomData") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(PackageNamespace(""), "Name") type QName(PackageNamespace(""), "String") end
+  trait slot QName(PackageNamespace(""), "Rank") type QName(PackageNamespace(""), "int") end
+  trait method QName(PackageNamespace(""), "toString")
+   method
+    refid "Playtomic:PlayerScore/instance/toString"
+    returns QName(PackageNamespace(""), "String")
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      pushstring          "Playtomic.PlayerScore:"
+      pushstring          "\nRank: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "Rank")
+      add
+      pushstring          "\nName: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "Name")
+      add
+      pushstring          "\nPoints: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "Points")
+      add
+      pushstring          "\nFBUserId: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "FBUserId")
+      add
+      pushstring          "\nRDate: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "RDate")
+      add
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "SubmittedOrBest") type QName(PackageNamespace(""), "Boolean") value False() end
+  trait method QName(PackageNamespace(""), "toStringAll")
+   method
+    refid "Playtomic:PlayerScore/instance/toStringAll"
+    returns QName(PackageNamespace(""), "String")
+    body
+     maxstack 4
+     localcount 5
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce_s
+      setlocal2
+
+      pushstring          "Playtomic.PlayerScore:"
+      pushstring          "\nRank: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "Rank")
+      add
+      pushstring          "\nName: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "Name")
+      add
+      pushstring          "\nFBUserId: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "FBUserId")
+      add
+      pushstring          "\nPoints: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "Points")
+      add
+      pushstring          "\nWebsite: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "Website")
+      add
+      pushstring          "\nSDate: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "SDate")
+      add
+      pushstring          "\nRDate: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "RDate")
+      add
+      pushstring          "\nCustomData: "
+      add
+      setlocal1
+
+      pushbyte            0
+      setlocal3
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "CustomData")
+      coerce_a
+      setlocal            4
+
+      jump                L71
+
+L51:
+      label
+      getlocal            4
+      getlocal3
+      nextvalue
+      coerce_s
+      setlocal2
+
+      getlocal1
+      pushstring          "\n  "
+      getlocal2
+      add
+      pushstring          ": "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "CustomData")
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace(null, "Playtomic:PlayerScore/instance/toStringAll#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:PlayerScore/instance/toStringAll#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:PlayerScore"), StaticProtectedNs("Playtomic:PlayerScore"), StaticProtectedNs("Object")])
+      add
+      add
+      coerce_s
+      setlocal1
+
+L71:
+      hasnext2            4, 3
+      iftrue              L51
+
+      kill                4
+      kill                3
+      getlocal1
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "Website") type QName(PackageNamespace(""), "String") end
+ end ; instance
+ cinit
+  refid "Playtomic:PlayerScore/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

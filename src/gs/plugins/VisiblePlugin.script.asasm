@@ -1,0 +1,33 @@
+script
+ sinit
+  refid "gs.plugins:VisiblePlugin/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("VisiblePlugin", [PackageNamespace("gs.plugins")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("gs.plugins"), "TweenPlugin")
+    pushscope
+
+    getlex              QName(PackageNamespace("gs.plugins"), "TweenPlugin")
+    newclass            "gs.plugins:VisiblePlugin"
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("gs.plugins"), "VisiblePlugin")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("gs.plugins"), "VisiblePlugin")
+  #include "VisiblePlugin.class.asasm"
+ end ; trait
+end ; script

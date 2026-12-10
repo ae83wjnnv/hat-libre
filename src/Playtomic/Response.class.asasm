@@ -1,0 +1,298 @@
+class
+ refid "Playtomic:Response"
+ instance QName(PackageNamespace("Playtomic"), "Response")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("Playtomic:Response")
+  iinit
+   refid "Playtomic:Response/instance/init"
+   param QName(PackageNamespace(""), "int")
+   param QName(PackageNamespace(""), "int")
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     getlocal0
+     getlocal1
+     pushbyte            1
+     equals
+     initproperty        QName(PackageNamespace(""), "Success")
+
+     getlocal0
+     getlocal2
+     initproperty        QName(PackageNamespace(""), "ErrorCode")
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "Success") type QName(PackageNamespace(""), "Boolean") value False() end
+  trait slot QName(PackageNamespace(""), "ErrorCode") type QName(PackageNamespace(""), "int") value Integer(0) end
+  trait method QName(PackageNamespace(""), "toString")
+   method
+    refid "Playtomic:Response/instance/toString"
+    returns QName(PackageNamespace(""), "String")
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      pushstring          "Playtomic.Response:"
+      pushstring          "\nSuccess: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "Success")
+      add
+      pushstring          "\nErrorCode: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "ErrorCode")
+      add
+      pushstring          "\nErrorMessage: "
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "ErrorMessage")
+      add
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "ErrorMessage")
+   method
+    refid "Playtomic:Response/instance/ErrorMessage/getter"
+    returns QName(PackageNamespace(""), "String")
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "ErrorCode")
+      getproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "Playtomic:Response/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    findproperty        QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    findpropstrict      QName(PackageNamespace(""), "Object")
+    constructprop       QName(PackageNamespace(""), "Object"), 0
+    initproperty        QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushbyte            0
+    pushstring          "Nothing went wrong!"
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushbyte            1
+    pushstring          "General error, this typically means the player is unable to connect to the Playtomic servers"
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushbyte            2
+    pushstring          "Invalid game credentials. Make sure you use your SWFID and GUID from the `API` section in the dashboard."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushbyte            3
+    pushstring          "Request timed out."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushbyte            4
+    pushstring          "Invalid request."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushbyte            100
+    pushstring          "GeoIP API has been disabled. This may occur if your game is faulty or overwhelming the Playtomic servers."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           200
+    pushstring          "Leaderboard API has been disabled. This may occur if your game is faulty or overwhelming the Playtomic servers."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           201
+    pushstring          "The source URL or name weren't provided when saving a score. Make sure the player specifies a name and the game is initialized before anything else using the code in the `Set your game up` section."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           202
+    pushstring          "Invalid auth key. You should not see this normally, players might if they tamper with your game."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           203
+    pushstring          "No Facebook user id on a score specified as a Facebook submission."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           204
+    pushstring          "Table name wasn't specified for creating a private leaderboard."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           205
+    pushstring          "Permalink structure wasn't specified: http://website.com/game/whatever?leaderboard="
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           206
+    pushstring          "Leaderboard id wasn't provided loading a private leaderboard."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           207
+    pushstring          "Invalid leaderboard id was provided for a private leaderboard."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           208
+    pushstring          "Player is banned from submitting scores in your game."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           209
+    pushstring          "Score was not the player's best score.  You can notify the player, or circumvent this by pecifying 'allowduplicates' to be true in your save options."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           300
+    pushstring          "GameVars API has been disabled. This may occur if your game is faulty or overwhelming the Playtomic servers."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           400
+    pushstring          "Level sharing API has been disabled. This may occur if your game is faulty or overwhelming the Playtomic servers."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           401
+    pushstring          "Invalid rating value (must be 1 - 10)."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           402
+    pushstring          "Player has already rated that level."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           403
+    pushstring          "The level name wasn't provided when saving a level."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           404
+    pushstring          "Invalid image auth. You should not see this normally, players might if they tamper with your game."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           405
+    pushstring          "Invalid image auth (again). You should not see this normally, players might if they tamper with your game."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           406
+    pushstring          "The level already exists. This is determined via a hash of the game id, level name, player ip address and name, and source url."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           500
+    pushstring          "Data API has been disabled. This may occur if the Data API is not enabled for your game, or your game is faulty or overwhelming the Playtomic servers."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           600
+    pushstring          "You have not configured your Parse.com database.  Sign up at Parse and then enter your API credentials in your Playtomic dashboard."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           601
+    pushstring          "No response was returned from Parse.  If you experience this a lot let us know exactly what you're doing so we can sort out a fix for it."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushshort           6021
+    pushstring          "Parse's servers had an error."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushint             602101
+    pushstring          "Object not found.  Make sure you include the classname and objectid and that they are correct."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushint             602102
+    pushstring          "Invalid query.  If you think you're doing it right let us know what you're doing and we'll look into it."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushint             602103
+    pushstring          "Invalid classname."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushint             602104
+    pushstring          "Missing objectid."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushint             602105
+    pushstring          "Invalid key name."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushint             602106
+    pushstring          "Invalid pointer."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushint             602107
+    pushstring          "Invalid JSON."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    getlex              QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS")
+    pushint             602108
+    pushstring          "Command unavailable."
+    setproperty         MultinameL([PrivateNamespace(null, "Playtomic:Response#0"), PackageNamespace(""), PrivateNamespace(null, "Playtomic:Response#1"), PackageNamespace("Playtomic"), PackageInternalNs("Playtomic"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("Playtomic:Response"), StaticProtectedNs("Playtomic:Response"), StaticProtectedNs("Object")])
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PrivateNamespace(null, "Playtomic:Response#0"), "ERRORS") slotid 1 type QName(PackageNamespace(""), "Object") end
+end ; class

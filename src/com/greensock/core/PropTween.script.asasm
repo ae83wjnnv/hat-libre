@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "com.greensock.core:PropTween/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("PropTween", [PackageNamespace("com.greensock.core")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "com.greensock.core:PropTween"
+    popscope
+    initproperty        QName(PackageNamespace("com.greensock.core"), "PropTween")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("com.greensock.core"), "PropTween")
+  #include "PropTween.class.asasm"
+ end ; trait
+end ; script
